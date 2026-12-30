@@ -1,0 +1,17 @@
+Customer_ID,Age,Gender,City,Annual_Income_INR,Spending_Score,Membership_Tier,Purchased
+101,25.0,Male,Mumbai,450000.0,65.0,Silver,No
+102,32.0,Female,Delhi,720000.0,82.0,Gold,Yes
+103,,Female,Surat,510000.0,45.0,Bronze,No
+104,45.0,Male,Bangalore,,30.0,Silver,No
+105,28.0,Male,Surat,480000.0,78.0,Gold,Yes
+106,52.0,,Mumbai,1250000.0,91.0,Platinum,Yes
+107,36.0,Female,Delhi,680000.0,55.0,Silver,No
+108,,Male,Bangalore,890000.0,40.0,Bronze,No
+109,41.0,Female,Surat,,60.0,Gold,Yes
+110,29.0,Female,Mumbai,540000.0,,Silver,No
+111,135.0,Male,Delhi,610000.0,50.0,Bronze,No
+112,33.0,Male,Surat,495000.0,72.0,Gold,Yes
+113,27.0,,Bangalore,530000.0,68.0,Silver,Yes
+114,48.0,Female,Mumbai,1100000.0,88.0,Platinum,Yes
+115,39.0,Male,Delhi,760000.0,49.0,Gold,No
+105,28.0,Male,Surat,480000.0,78.0,Gold,Yes

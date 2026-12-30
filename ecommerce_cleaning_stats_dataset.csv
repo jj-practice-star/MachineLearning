@@ -1,0 +1,1591 @@
+order_id,order_date,city,category,channel,customer_age,quantity,discount_pct,order_value,delivery_days,satisfaction_score,returned
+ORD-10587,2025-06-18,Jaipur,Home & Kitchen,App,18,2,18.5,2530.21,4,4.2,0
+ORD-10697,2026-01-18,Ahmedabad,Electronics,App,63,4,27.9,5307.38,3,3.5,0
+ORD-11215,21/04/2025,Mumbai,Home & Kitchen,Web,66,2,29.4,1708.92,5,3.9,0
+ORD-10815,15-May-2025, ahmedabad,Sports,WEB,,5,0.7,3836.23,6,4.3,0
+ORD-10742,19/10/2024,Ahmedabad,BEAUTY,Web,45,2,1.4,750000.0,4,4.4,1
+ORD-10074,2026-05-20, hyderabad ,Home & Kitchen, Web ,68,3,33.1,1767.77,4,3.5,No
+ORD-11435,2024-10-23,Delhi,Beauty,app,63,3,34.8,858.02,4 days,4.0,0
+ORD-10336,19/07/2024,Hyd,Apparel,Mobile App,26,5,31.5%,2187.65,3,5.0,0
+ORD-11266,2024-03-03,Jaipur,Electronics,App,52,7,12.3,11831.27,4,3.9,0
+ORD-11271,2025-99-99, jaipur ,Beauty,App,61,1,22.1,565.54,6,,0
+ORD-11267,07/06/2024,PUNE,Sports,App,19,7,5.6,4953.56,2,4.8,0
+ORD-10436,2026-01-05, pune ,Beauty,WEB,,7,29.2,1981.72,4,3.8,0
+ORD-10802,2026-01-21, bengaluru ,Apparel,Web,51,1,29.8,862.85,4,3.9,0
+ORD-10799,11/03/2026,Mumbai,Home & Kitchen,App,999,3,24.2,missing,2 days,4.8,0
+ORD-11460,2025-12-12,Pune,Apparel,Web,27,3,4.3,1419.35,2,4.2,0
+ORD-10769,,Surat, Electronics ,Web,64,7,34.7,"₹7,441.39",5,4.9,No
+ORD-10687,2024-10-24, hyderabad ,Apparel,App,61,1,3.7,1352.75,3,5.0,0
+ORD-11394,2026-03-19, mumbai,Home & Kitchen,Mobile App,47,2,12.4,,,3.2,0
+ORD-11292,2024-08-09,Ahmedabad,Electronics,WEB,43,3,15.1,6502.38,3,,0
+ORD-11462,2026-12-27,Mumbai,Apparel,APP,52,two,34.9,1428.67,5,4.2,0
+ORD-10222,12-May-2025, mumbai,Home & Kitchen,Web,44,999,10.4,3162.98,6,3.1,0
+ORD-11289,05/02/2025,Surat,Home & Kitchen ,App,2,5,25.7%,3588.91,1,4.1,0
+ORD-10757,2024-06-07,Delhi,Beauty,Web,37,1.0,16.1,864.05,3,4.7,0
+ORD-10163,24/05/2025,Jaipur,Home & Kitchen,App,31,two,,4219.84,2,,0
+ORD-11244,09/12/2025,Jaipur,Home & Kitchen,web,66,3.0,29.8,1838.19,2,4.1,0
+ORD-10763,2025-99-99,Jaipur,Cosmetics,App,63,5,none,1258.49,4,3.6,0
+ORD-10461,08/04/2026,BLR, Electronics ,Website,33,1,11.3,3972.22,3,4.5,0
+ORD-10805,2024-04-20,Jaipur,Sports,App,18,7,34.9,3167.63,4,4.2,0
+ORD-10578,2025-09-25,BENGALURU,Sports,Mobile App,46,4,15.6,2925.61,1,4.5,1
+ORD-10310,17-Aug-2025,Ahmedabad,Elec,App,,6,18.8,-8530.08,3,5.0,0
+ORD-10643,08/02/2024,Pune,Beauty,Web,33,6,26.4,1400.12,6,4.6,0
+ORD-10168,2025-02-17,Hyderabad,Sports,App,29,6,25.7,2693.06,6,,0
+ORD-10292,21/05/2024,Jaipur,Fitness,web,39,4,,1875.25,2,5.0,0
+ORD-10971,28/03/2026,Jaipur,Sports,Web,36 yrs,7,16.5,3779.59,3,,0
+ORD-10662,,Delhi,Home & Kitchen,App,62,3,30.9,1969.27,3,,0
+ORD-10382,2026-10-01,Jaipur,Electronics,Web,37,2,20.1,499999.0,0,4.5,0
+ORD-10282,26/02/2025,Surat,Apparel,web,43,4.0,13.7,2460.74,7,4.6,0
+ORD-11197,23/03/2026,Mumbai,Electronics, App ,26,2,18.5,"₹4,165.66",2,,0
+ORD-10480,2025-99-99,BENGALURU,apparel,App,36,5,7.5,750000.0,1,4.7,0
+ORD-10938,20/03/2025,Hyderabad,Beauty,App,30 yrs,6,34.5,1321.64,3,4.6,0
+ORD-10307,2024-11-06,Delhi,Sports,WEB,19,5,27.0,2760.45,2,4.2,0
+ORD-10329,,Surat,Home & Kitchen,App,28,3,12.9,2174.17,3,4.1,1
+ORD-10810,2026-02-20,Ahmedabad,H&K,App,63,2,20.6,"₹2,282.00",120,4.4,0
+ORD-10191,2024-12-01,Bengaluru,Home & Kitchen, Web ,39,7,32.2,2733.2,6,4.0,0
+ORD-11065,05-Mar-2025,Pune,Electronics,Web,39,1,33.4,"₹2,248.38",4,4.5,
+ORD-10786,03-Mar-2024,Delhi,Home & Kitchen,App,50,4,4.4%,999999.0,4,4.9,0
+ORD-10285,27/05/2026,Bangalore,Beauty,App,26,7,,-1983.58,4,,0
+ORD-10182,13/11/2025,Delhi,Electronics,App,51 yrs,7,9.9,-12888.1,4,3.7,0
+ORD-10081,23/03/2026,New Delhi,Home & Kitchen,App,52,3,34.2,"₹2,116.88",3,4.1,0
+ORD-10158,2024-06-27,Mumbai ,ELECTRONICS,App,32,4,23.7,6413.87,2,3.7,0
+ORD-10032,2025-03-18,Surat,Apparel, Web ,53,6,21.5%,999999.0,3,4.7,0
+ORD-11381,26-Mar-2026,Pune,Apparel,Web,46,,34.0,1007.72,3,4.0,0
+ORD-10392,2024-11-23, delhi ,Electronics,WEB,23,3,13.4,4984.03,5,4.1,0
+ORD-10231,2024-04-12,Bengaluru,Electronics,App,52 yrs,1,11.1,3873.56,4,3.7,0
+ORD-10463,, surat ,Electronics,App,,6,7.5,9673.88,2,4.8,0
+ORD-10628,2026-09-06,Hyderabad,Apparel, App ,50,7,13.9,2886.97,2,4.4,0
+ORD-10260,2024-12-17,Bengaluru,Beauty,Web,42,4,34.5,1000.27,2,5.0,0
+ORD-10141,2026-10-04,BLR,Beauty,Web,33,3,1.1,1262.76,4,4.6,0
+ORD-10304,2024-05-27,Ahmedabad,Electronics, App ,31,4,15.8,6980.01,5,3.9,0
+ORD-10172,TBD,Hyderabad,Beauty,App,38,999,30.4,977.39,-3,3.8,0
+ORD-11467,23/08/2024,Pune,Electronics, App ,39,6,-10,"₹8,545.50",4,5.0,
+ORD-10594,2025-01-27, ahmedabad,Beauty, App ,59,2,3.6,864.73,1,4.7,0
+ORD-10018,14/05/2024,Surat,Home & Kitchen,App,31,6,21.1,NULL,4,3.9,0
+ORD-11294,2025-02-20,Pune,Electronics,App,35,1,19.8,3624.43,5,4.2,0
+ORD-10789,N/A,Hyderabad,Sports,app,63,3,24.0,1749.48,6 days,3.7,0
+ORD-10042,22/12/2025,Delhi,Electronics,App,33,6,29.3,7759.04,120,4.3/5,1
+ORD-10885,26/04/2025,Delhi, Electronics ,Website,50,3,23.7,3647.68,4,3.8,0
+ORD-11360,14/03/2025,Jaipur,Home & Kitchen,web,69,2.0,23.1,1445.58,2,4.3,0
+ORD-10829,11-Mar-2026,Mumbai,Elec,app,55,2,14.5,NULL,6,4.1,0
+ORD-11202,2026-11-07,Pune,Apparel,Web,31,6,17.7,2489.8,3,4.7,0
+ORD-10136,2025-02-24,Bengaluru,Apparel,APP,35,3,10.1,1398.42,4,4.9,0
+ORD-10579,14-Nov-2026,Surat,Beauty,App,38,4,2.0,1841.16,3,3.5,0
+ORD-10701,2026-10-10, jaipur ,Electronics,Web,66,7,15.3,11422.41,2,4.3,No
+ORD-10581,2025-99-99,New Delhi,Cosmetics,Web,45,6,14.3%,"₹2,063.54",3,4.7,No
+ORD-10002,02/06/2025,Jaipur,Apparel,APP,65,6,13.9,3260.78,4,4.9,0
+ORD-11411,2024-07-19,HYDERABAD,Electronics,App,2,3,20.2%,5273.78,5,3.7,0
+ORD-10996,26-Dec-2024,Ahmedabad,Cosmetics,App,18,4,none,1513.23,4,5.0/5,0
+ORD-10818,13/02/2025,Hyderabad,electronics,App,29,5,8.9,,2,4.0/5,0
+ORD-11195,11/04/2025, bengaluru ,Electronics,Web,40,7,12.7,8734.44,2,5.0,0
+ORD-10057,20-Jan-2025, pune , Electronics ,App,21,1,33.3,2876.68,5,4.2,0
+ORD-11390,2025-05-21,Mumbai,Beauty,Web,57,3,30.6,819.03,6,3.6,0
+ORD-10107,2024-04-04,Hyderabad,SPORTS,Web,36,4.0,32.0,2192.92,5,5.0,1
+ORD-10596,03-Nov-2025, delhi ,Elec,App,48 yrs,,30.1,7222.2,3,4.8,0
+ORD-10758,25/07/2026, mumbai,Electronics,Web,31,2,11.6,missing,3,4.4,0
+ORD-10756,2026-02-01,Delhi,BEAUTY,App,41,3,8.9,1293.65,5,3.6,0
+ORD-10086,2025-99-99,Surat,Electronics,Web,35,3,11.4,6059.51,4,3.7,0
+ORD-11495,05-Nov-2026,Bengaluru,Apparel,Mobile App,57,2,24.5,INR 1066.36,4,4.8,0
+ORD-10333,16-Jun-2024,Hyderabad,Sports,Web,2,2,22.5,1720.73,2,,0
+ORD-10615,2026-04-04,bengaluru,Home & Kitchen,WEB,19,6,30.6,2894.87,2,5.0,0
+ORD-10003,21/12/2024,AHMEDABAD,Home & Kitchen,Web,55,2,9.9,2383.06,4,4.7,0
+ORD-10500,2026-09-05,Bombay,Electronics,Website,52,7,16.7,10221.39,2,4.0,0
+ORD-10896,2026-11-04,Surat,BEAUTY,App,999,6,19.0,-1918.31,3,,No
+ORD-11517,2026-01-07,Hyderabad,Home & Kitchen,Web,37,4,4.4,2181.53,4,3.8,0
+ORD-11123,2024-02-05,Delhi,Fitness,App,46,6,,3124.22,1,4.6,0
+ORD-11286,2026-05-10,Hyderabad,Beauty,App,49,two,29.5,₹717.40,120,4.5,0
+ORD-11178,invalid_date,Ahmedabad,beauty,App,,-2,33.0,1389.69,4,4.7,0
+ORD-10820,27/09/2024,Mumbai,Beauty,Web,67,2,10.1,838.9,3,3.6,0
+ORD-10600,2024-10-03,Hyderabad,Beauty,Mobile App,,2,16.5,1120.87,4,3.6,No
+ORD-11186,2025-12-16,Delhi,Beauty,App,140,6,19.5,1892.37,-3,4.9,0
+ORD-10645,2025-05-09,Amdavad,Electronics, Web ,32,999,13.8,5749.82,6,2.8,No
+ORD-11432,2024-04-09,Delhi, Sports ,Web,20,4,20.2,2536.75,2,8.5,0
+ORD-11098,2024-02-22,Bangalore,Home & Kitchen,Mobile App,31,5,25.3,4577.69,3,3.4,0
+ORD-10655,23/10/2025,Delhi,Home & Kitchen,web,46,2,27.7,INR 1673.61,6,3.6,0
+ORD-10617,2025-11-18,Delhi,Home and Kitchen,Web,62,1,31.9,"₹1,142.38",6,3.0,0
+ORD-11356,2026-07-03,Ahmedabad,Electronics,Website,57,6.0,34.2,4440.08,5,4.8,1
+ORD-11047,13/03/2025,Bangalore,Home & Kitchen,App,24,6,22.2,4916.87,5,8.5,0
+ORD-10217,01/10/2024, pune ,Home & Kitchen,App,63,4,22.6,3399.44,3,4.1,1
+ORD-10202,2025-05-03,Surat,Beauty,App,2,6,30.5,"₹1,381.88",5,3.6,
+ORD-11146,2024-04-02,Delhi,Apparel,APP,30,7,32.9,2023.75,,4.0,0
+ORD-11518,2024-04-16,Bengaluru,Sports,Web,51,1.0,34.0,885.15,1,5.0,0
+ORD-10684,2025-01-20,Ahmedabad,electronics,App,62,6,24.2,9367.79,5,3.8,0
+ORD-11212,19-Sep-2025,Ahmedabad,Electronics,Web,51,5,4.1,8705.87,5,3.9,0
+ORD-10878,28/02/2024,Delhi,Apparel,Web,23,7,-10,-3020.21,2,4.9,0
+ORD-10632,,Mumbai,sports, App ,34,7,23.8,2964.99,4,N/A,No
+ORD-10651,2024-12-23,Mumbai, Electronics ,App,60,3,0.5,,2,4.5,0
+ORD-10724,16-Jul-2024,Mumbai,Sports,Web,54,1,10.7,1236.44,3,4.7,0
+ORD-10766,2026-07-22,Pune,Electronics,web,66,2,20.5,"₹3,400.50",4,4.5,1
+ORD-10585,03-Dec-2026,Hyderabad,Home & Kitchen,Web,23,6,13.0,3351.43,1,5.0,0
+ORD-10881,2026-11-18,Hyderabad,Electronics,App,27,3,16.6,6569.53,,3.9/5,0
+ORD-11096,2026-11-23,Hyderabad,Apparel,Web,69,7,27.0,2576.57,5,5.0,0
+ORD-11376,2026-08-11,Delhi,Electronics,App,45,6,0.2%,11404.96,3,5.0,0
+ORD-10160,2026-07-16,Bengaluru,electronics,APP,30,1,32.8,2946.72,,4.2,0
+ORD-10371,27-Mar-2026,Pune,Home & Kitchen,Web,38,,22.6%,4586.26,3,,0
+ORD-10030,2024-01-06,Jaipur,Home and Kitchen,App,28,5,3.1,-4899.5,4,4.6,0
+ORD-10525,2024-12-28,Hyderabad,Apparel,App,31,5,25.4,INR 2088.48,3,,0
+ORD-11018,2025-08-12,PUNE,Apparel,App,34,5,18.1,-2022.15,2,4.7,No
+ORD-10308,2026-08-01,Ahmedabad,Home & Kitchen,App,31,7,5.4,4848.37,4,3.9,0
+ORD-10419,2026-12-14,Pune,Home & Kitchen,App,59,4,2.5%,2978.73,2,3.6,0
+ORD-10978,10/09/2026,Delhi,Home & Kitchen, Web ,46,2,20.6,2327.42,2,4.8,0
+ORD-10610,2026-04-25,HYDERABAD,Apparel,Web,54,1,13.7,₹733.30,5,3.0,0
+ORD-11206,,Delhi,Beauty,App,,4,26.0,,4,5.0,0
+ORD-10389,12/02/2025,Bengaluru,Beauty,App,44,2,19.9%,935.72,5,4.1,0
+ORD-10669,2025-10-17,Bengaluru,Beauty,Mobile App,22,2,26.3%,1237.46,3,-1.0,0
+ORD-10233,16/02/2024,Ahmedabad,Home & Kitchen,App,32,-2,24.5,3121.97,4,4.1,0
+ORD-10156,2024-11-11,HYDERABAD,Electronics,Mobile App,36,5,25.9%,7550.19,4,4.3,0
+ORD-10636,2025-11-07,Bangalore,Apparel,APP,39,2,25.3,1253.65,3,4.4,0
+ORD-11380,2026-12-27,JAIPUR,Apparel,App,45,4,29.4,"₹1,725.13",5,3.7,0
+ORD-11165,2024-06-03,Delhi,Home & Kitchen,Website,0,6,4.6,5099.82,3,3.6,0
+ORD-10130,2025-07-19,Hyderabad,Home & Kitchen, Web ,47,1,21.1,"₹1,375.58",4,5.0/5,0
+ORD-10287,2026-08-18,Bengaluru,Home & Kitchen,Mobile App,0,1,22.7,1884.09,7,2.7,No
+ORD-11366,12-Jul-2025,Mumbai,Electronics,WEB,39,4,10.5,499999.0,6,4.8,0
+ORD-10569,2025-05-18,BENGALURU,SPORTS,Web,26,,none,3885.27,6,4.3,1
+ORD-11228,2025-09-19,Bengaluru,APPAREL,Web,2,2,3.2,1602.47,3,5.0,0
+ORD-10825,2024-07-24,Surat,Fitness,App,39,4,5.5,3271.26,3,4.5,0
+ORD-10722,05-Dec-2026,Hyd,Electronics,Web,42,2,6.2,4289.06,5,4.4,0
+ORD-10982,2025-08-14,Surat,Beauty,App,26,6,12.6,1979.58,4,3.2,0
+ORD-11008,2024-07-13,BENGALURU,Beauty,Web,52,3,8.0,1270.36,3,3.6,0
+ORD-10043,,Pune,Electronics,Website,68,6,3.8,INR 10517.97,4,3.2,0
+ORD-10654,22-Jul-2024, bengaluru ,Sports,Website,53,6,-10,2082.39,3,4.9,No
+ORD-11337,,Mumbai, Sports ,App,46,4,10.6,2857.54,5,3.9,1
+ORD-10201,11/01/2024,Delhi,Electronics,App,35,1,14.7,3288.21,3,4.6,1
+ORD-10653,15/02/2026,Surat,Beauty,App,49,2,15.3,977.32,6 days,-1.0,0
+ORD-11391,27-Feb-2024,JAIPUR,Beauty,Web,54,1,0.0,840.63,2,5.0/5,0
+ORD-10970,2026-10-28,AHMEDABAD, Electronics ,Web,19,2,30.1,4145.02,3 days,4.6,0
+ORD-10666,09-Jan-2025,Hyderabad,Apparel,app,33,6,17.6,2474.37,4,5.0,0
+ORD-10529,2026-12-06,Jaipur,Apparel,Web,140,3,34.8,1446.39,5,4.1,No
+ORD-10447,2025-99-99, mumbai,Beauty,APP,30,1,3.5,-750.7,4,,1
+ORD-10576,2025-99-99,Hyderabad,Electronics,App,28,5,29.8,6368.71,120,5.0,0
+ORD-10211,2026-05-22,Amdavad, Electronics ,App,37,2,3.3,6337.9,1,5.0,0
+ORD-10680,15-Oct-2025,Bengaluru,Electronics,App,67,4,6.6,8541.16,8,3.9,0
+ORD-10908,TBD,Surat,Fitness,App,2,7,24.0,3261.6,5,5.0,0
+ORD-10696,2025-07-19,Delhi,Apparel,App,29,5,10.5,2831.34,3 days,5.0,0
+ORD-10718,2024-08-10,Bengaluru,Electronics,App,47,3,7.8,"₹6,553.43",120,4.2,1
+ORD-10784,2024-04-01,PUNE,Sports, App ,19,6,30.3,3577.01,3,4.4,0
+ORD-10234,2026-11-27, delhi ,electronics,Web,48,6,29.1,5777.31,120,4.4,0
+ORD-10443,2025-07-09,Surat,Apparel,App,45,2,30.1,1272.89,3,4.9/5,0
+ORD-10083,2024-08-13,pune,Sports,WEB,35,2,33.6,-1190.37,4,4.2,0
+ORD-10203,2025-03-08,Pune,electronics,App,-4,-2,22.3,5371.35,2,4.8,0
+ORD-10207,16/11/2025,Jaipur,Apparel,App,66,1,27.0,980.03,4,3.6,0
+ORD-10412,,Jaipur, Electronics ,App,26,3,10.9,3884.77,3,4.6,0
+ORD-10997,19/06/2025,Bengaluru,Home & Kitchen,Web,26,3,30.9,INR 2124.32,4,4.0,0
+ORD-10317,2025-08-23,Bengaluru,apparel,App,62,1,25.5,875.71,4,4.6,0
+ORD-10014,28/03/2024,Bombay,Apparel,Mobile App,,2,28.0,1125.77,3,5.0,0
+ORD-10126,03/11/2025,Surat, Electronics ,Web,27,6,23.3,7955.66,4,4.0,0
+ORD-11214,2024-12-22,Surat,Electronics,Web,39,2,17.9,3454.48,5,3.7,0
+ORD-10253,28/03/2026,Jaipur,Sports,Web,18,7,11.9,3500.54,1,5.0,0
+ORD-11276,2025-11-08,Ahmedabad,Apparel, App ,32,4,32.4%,1686.86,3,4.4,0
+ORD-10625,2026-01-17,Bengaluru,H&K,App,36 yrs,5,3.8,4321.12,3,5.0,1
+ORD-10986,2025-03-21,Jaipur,BEAUTY,Web,41,7,1.0,"₹1,938.30",5,3.7,0
+ORD-10273,2025-05-10,Bengaluru,Apparel,App,60,4,25.7,1576.25,3,4.6,0
+ORD-11473,2025-11-22,Ahmedabad,beauty,App,57,3,13.5,1683.6,2,4.1,0
+ORD-10261,15-Aug-2024,Jaipur,Sports,App,35,,22.1%,3612.18,8,3.9,0
+ORD-10932,27/06/2026,Hyderabad,electronics,Web,37,3,26.7,4258.98,1,5.0,
+ORD-10704,2024-11-19,Surat,Electronics,WEB,20,7,,6698.36,5,4.1,
+ORD-11218,04-Aug-2024,Mumbai,Apparel,Web,59,6,13.3,2593.95,4,3.9,0
+ORD-10519,2026-01-15,Mumbai,Beauty,App,29,6,8.7,1736.38,4,,0
+ORD-11042,2024-12-02,JAIPUR,Home & Kitchen,Web,59,7,30.8,3307.24,,4.0,0
+ORD-11367,2024-10-03,Hyderabad,Sports,App,38,6,13.4,3406.18,4,3.6,0
+ORD-11201,08-Apr-2025,Ahmedabad,Apparel,Web,22,2,9.3%,1499.3,4,4.1,0
+ORD-10542,10/08/2024, surat ,Home & Kitchen,Mobile App,64,7,31.7,3421.45,4,4.3,0
+ORD-11073,2025-03-05,Amdavad,Electronics,App,66,1,none,3176.71,3,4.9,0
+ORD-10401,23/11/2025,Delhi,Sports,App,,3,5.5,INR 1778.27,6 days,4.3,0
+ORD-10808,2026-07-17,Pune,Electronics,App,33,7,1.3,11620.44,4,3.8,0
+ORD-11299,21/07/2026, mumbai,Home & Kitchen,App,35,2,24.0,2398.97,3,4.8,0
+ORD-11049,02-Oct-2025,Delhi,Electronics,Web,55,5,2.7,7184.46,3,8.5,0
+ORD-10131,19/01/2024,DELHI, Beauty ,App,49,3,2.9,INR 1609.03,,4.0,0
+ORD-10673,2026-04-02,Delhi,Beauty,App,,1,18.5,682.1,6,3.7,0
+ORD-11090,12-Sep-2025,Surat,Apparel, Web ,53,1,8.5,1092.93,5,4.1,0
+ORD-11135,2026-08-26,MUMBAI,Home & Kitchen ,Web,40,4,33.5%,2845.12,1,4.4,0
+ORD-11057,2024-03-15,Jaipur,Home & Kitchen,Web,40,3,0.7,2959.03,5,3.5,0
+ORD-10351,2026-04-26,Ahmedabad,sports,App,35,7,7.5%,750000.0,120,5.0,0
+ORD-11320,10/10/2024,Hyderabad,Home and Kitchen,Web,2,6,19.0,3258.19,4,4.9/5,No
+ORD-10730,16/12/2026,Hyderabad,Electronics,Web,54,7,17.6,8240.36,6,3.9,0
+ORD-11357,2025-04-21,Hyderabad,Electronics,Web,65,4,9.3,5920.7,2,4.7,0
+ORD-10062,28-Jun-2026,Surat,Home & Kitchen,App,54,2,31.3,2403.93,4,4.7,0
+ORD-10478,19/02/2026,Delhi,Electronics,Web,44,6,30.6,"₹6,556.41",4,4.3,0
+ORD-10975,2025-03-10,Bengaluru,Clothing,Web,53,3,5.3,999999.0,4,4.3,0
+ORD-10338,15/11/2026,Pune,Beauty,Web,23,,12.9,2034.72,3,4.7/5,0
+ORD-10993,26/10/2025, surat ,Sports,App,2,4,32.5%,2037.96,4,-1.0,0
+ORD-11420,2025-99-99,Bengaluru,Home & Kitchen,App,51,6,14.0,4953.3,5,4.5,0
+ORD-10044,2024-03-06,DELHI,Electronics,App,19,5,14.1%,8647.75,5,4.3,0
+ORD-10372,2024-05-25,Mumbai,Electronics,Mobile App,-4,6,150,,120,5.0,0
+ORD-10887,18-Oct-2024,Pune,Home & Kitchen,Web,,4,,4044.16,1,5.0,0
+ORD-10224,2024-06-26,surat,Home & Kitchen,App,24,7,,5775.77,3,,0
+ORD-10962,2024-07-13,PUNE,Sports,App,27,5,6.9,INR 3019.58,5 days,8.5,0
+ORD-10342,N/A, delhi ,Beauty,App,27,5,20.1,1246.63,5,4.1/5,0
+ORD-11233,2024-10-02,Ahmedabad,Sports,Web,29,1,21.9,963.49,4,4.7,0
+ORD-10028,2024-07-17,Pune,Home & Kitchen,Web,66,2,0.8,2691.22,5,3.8,0
+ORD-10879,2024-11-04,Ahmedabad,Electronics, Web ,62,5,,7815.04,3,5.0,0
+ORD-10396,2024-06-12,Delhi,Electronics,Web,999,6,9.5,9274.58,3,4.7,0
+ORD-10800,2025-05-26,Jaipur,Apparel,Web,49,6,15.9%,2891.47,4,-1.0,No
+ORD-10119,22-Jan-2026,Amdavad,Beauty,App,57,7,33.6,1679.72,6,3.0,1
+ORD-11285,,Delhi,Clothing,Mobile App,47,6,32.2%,"₹2,412.65",3,4.6,0
+ORD-11158,2026-09-10,MUMBAI,Home & Kitchen,App,49,6,2.9,INR 5406.04,3,3.9,0
+ORD-10431,2024-11-27,Ahmedabad,Apparel,App,140,2,,1162.02,2,4.2,0
+ORD-10876,23/10/2024,PUNE,Apparel,Mobile App,30,7,30.0,2447.73,4,5.0,0
+ORD-11293,21/03/2024,Bengaluru,Apparel,Web,64,7,11.2,3278.13,2,5.0,0
+ORD-10640,2024-03-25,Ahmedabad,electronics,APP,64,1,2.8,4689.68,3,4.3,No
+ORD-10369,22/01/2025,surat,Apparel,WEB,40,2,29.8,1124.88,,4.7,0
+ORD-11318,2026-07-21,Pune,electronics,App,44,7,25.5,6904.25,6,3.9,0
+ORD-11241,2025-09-03,Pune,Beauty,App,53 yrs,5,11.7,2430.38,4,4.7,0
+ORD-10107,2024-04-04,Hyderabad,SPORTS,Web,36,4.0,32.0,2192.92,5,5.0,1
+ORD-11179,13-Nov-2024,Pune,Beauty,App,53,1,27.8,526.1,4,4.3,0
+ORD-10006,13/02/2026,Surat,Apparel,App,32,5,24.4,1952.49,2,4.7,0
+ORD-11355,2024-07-23, bengaluru ,Apparel,App,32,3,9.2,-2325.5,7,3.6,1
+ORD-10648,TBD,Mumbai,Home & Kitchen,Web,23,4,none,999999.0,1,4.9/5,0
+ORD-11017,2026-03-20,Ahmedabad,Home & Kitchen,App,22,6,33.3,3451.32,1,5.0,0
+ORD-10146,2026-04-10,PUNE,Apparel,App,19,1,,1034.11,7,5.0,0
+ORD-10819,2024-05-22,Delhi,Sports,App,27,2,12.1,1825.7,2,5.0,1
+ORD-10889,2025-06-26,Mumbai,Beauty,App,2,6,13.7,1913.63,5,4.0,
+ORD-11388,25/01/2026,Bengaluru, Electronics ,App,,5.0,,9223.83,4,4.7,0
+ORD-10703,2025-99-99,Mumbai , Electronics ,App,69,7,,13803.53,2,4.2,0
+ORD-10278,03/10/2024,Ahmedabad,Apparel,app,43,1,23.1,998.44,4,4.9,0
+ORD-11160,06-Feb-2025,DELHI,Electronics,App,54,3,30.5%,4544.76,3,4.8,No
+ORD-10360,24-Nov-2026,Hyderabad,Apparel,App,56,4,0.7,2794.5,5,3.7,0
+ORD-10266,2025-12-13, hyderabad ,Apparel,Web,48,6,150,2615.31,3,3.6,0
+ORD-10012,23-Sep-2024,SURAT,electronics,WEB,65,,29.2,5021.52,5,4.4,0
+ORD-10129,2026-11-13,New Delhi,ELECTRONICS,App,24,2,18.2,4243.83,,4.3,
+ORD-10598,2024-12-23,Ahmedabad,Apparel,App,33,4,26.8,1855.79,2,4.7,0
+ORD-11257,08-Aug-2024,Hyderabad,Electronics,App,54,1,24.5,INR 3575.87,3,4.1,0
+ORD-11487,2025-04-13,Jaipur,apparel,App,48,0,-10,1061.25,4,4.9,1
+ORD-10152,2025-99-99,"Surat, GJ",Beauty,Web,53,3,28.1,766.18,3,3.8,0
+ORD-10319,16/02/2026,Jaipur,Electronics,App,,6,33.2,7774.22,5,3.6,0
+ORD-11263,2026-04-08, mumbai,Apparel,Mobile App,47,3,33.7,1101.14,3,5.0,0
+ORD-10442,2024-01-15,Jaipur,BEAUTY,Web,23,7,31.4,1528.41,5,4.4,0
+ORD-10063,2026-06-18,Delhi,Beauty,App,35 yrs,2,20.3,799.2,5,,No
+ORD-11021,2026-04-17,Mumbai,Apparel,App,39,-2,11.2,3669.1,5,0.0,0
+ORD-10208,2025-03-04,Mumbai,Apparel,Web,28,2.0,26.3,1250.98,5,3.3,0
+ORD-11340,2024-06-18,Jaipur, Electronics , Web ,54,4,23.2%,4339.14,0,4.6,0
+ORD-11470,01/07/2024,Pune,Apparel,Web,27,1,10.2,1176.23,3 days,3.4,0
+ORD-10852,2024-09-20,Ahmedabad,Apparel,app,67,3,16.5,1654.76,2,4.5,
+ORD-11343,2026-06-03, mumbai,Home & Kitchen ,Web,56,4,15.6,2890.06,5,3.9,0
+ORD-10313,2024-06-13,Delhi,Beauty,Web,48,5,6.9,1482.49,5,3.9,No
+ORD-10657,18/06/2024,Pune,Sports,App,57,5,12.6,3170.92,4,,0
+ORD-10038,02-Jul-2025,Ahmedabad,Apparel,App,30,1.0,8.5,₹975.81,3,,0
+ORD-10144,28-Apr-2025,Jaipur,Apparel,App,28 yrs,1,24.6,1034.14,5,-1.0,0
+ORD-11032,10/01/2026, hyderabad ,H&K,Web,63,6,12.8,5005.19,3 days,4.9,0
+ORD-11277,,Mumbai,Electronics,App,39,4,15.3,5149.46,6,3.7,0
+ORD-10076,2024-04-18,Pune,Elec,App,67,1,9.1,3951.93,1,5.0/5,1
+ORD-10115,2024-12-17,Delhi,Home & Kitchen,App,68,1,34.6,1454.03,120,4.1,0
+ORD-10570,07-Mar-2024,Pune,beauty,App,48,2,22.7,₹756.50,5,4.2,0
+ORD-11243,07/05/2024, pune ,Sports,WEB,61,1,20.0,,4,4.0,0
+ORD-10300,15-Sep-2025, delhi ,Electronics,WEB,42,6,13.7,6537.19,6,4.0,0
+ORD-10768,13-Jun-2024,Delhi,Fitness,App,49,,15.8,"₹2,876.92",6,3.4,0
+ORD-10495,20-Aug-2024,Hyd,Apparel, App ,55,4,8.1,2057.12,120,5.0/5,0
+ORD-10239,,Ahmedabad,Apparel,Web,26,4,16.8,1375.79,5,4.2,0
+ORD-11419,17/01/2026,Delhi, Apparel , Web ,24,5,9.3,2229.98,3,5.0,
+ORD-10214,28-Apr-2026,Delhi,H&K,Web,44,2,22.6,1600.14,4 days,4.5,0
+ORD-11095,04/01/2024,New Delhi,Apparel,Web,32,4,,2059.71,4,4.0,0
+ORD-11469,2024-04-14,Surat,Home and Kitchen, App ,22,5,11.8,3895.99,4 days,3.4,0
+ORD-11283,25/05/2024,Mumbai,Beauty,App,46,2,23.5,957.21,3,4.5,
+ORD-10624,2024-03-27,Delhi,Electronics,App,21 yrs,999,24.3,8294.86,4,3.4,0
+ORD-10522,18-Aug-2025,Delhi,Electronics,Mobile App,44,6,19.6,7442.65,3,4.6,0
+ORD-10759,23/08/2025,Bengaluru,Apparel,Web,61,1,5.3,1500.58,1,3.8,No
+ORD-10679,26/01/2026,Hyderabad,Beauty,Web,2,4,,1317.16,6,2.9,0
+ORD-11268,2025-04-09,Bengaluru,Beauty,Web,67,6.0,30.1,1496.63,1,5.0,0
+ORD-11397,17/07/2025,Ahmedabad,Clothing,Web,62,3,21.4,1471.18,4,4.1,0
+ORD-11088,18/03/2024,Jaipur,APPAREL,App,40,2,17.3,1834.25,3,4.5,1
+ORD-10116,invalid_date,Jaipur,Apparel,Web,30,2,17.2,1519.19,2,4.8,0
+ORD-11342,2025-99-99,Mumbai,Sports,Web,43,4.0,-10,2818.11,3,5.0,0
+ORD-11102,2025-08-07,Pune,Clothing,WEB,52,,24.2,1669.8,4,4.2,1
+ORD-11488,20-Jul-2024,Ahmedabad,Beauty,App,31,4,,1666.23,0,5.0,0
+ORD-10502,2025-12-11,Surat,home & kitchen,WEB,69,4,29.6,"₹2,189.35",4,3.7,Yes
+ORD-10816,25/08/2025,Jaipur,ELECTRONICS,App,21,1,33.5,3005.54,6 days,3.7,0
+ORD-10945,08/08/2025,Ahmedabad,Home & Kitchen,App,55,6,14.7,4678.47,4,4.4,
+ORD-10995,2026-02-18,Mumbai,Home & Kitchen,Mobile App,55,7,9.0,5019.63,1,3.3,0
+ORD-11168,2024-03-18,Jaipur,Home & Kitchen,web,45,7,20.1,3734.94,1,5.0,0
+ORD-10405,16/07/2024,Surat,Electronics,App,53,2,24.6,4644.8,4,3.9,0
+ORD-11103,2024-04-08,JAIPUR,Apparel, App ,31,3,10.2,1672.16,2,5.0,No
+ORD-10153,2025-01-04,Bangalore,ELECTRONICS,Web,66,5,5.4,7889.72,7,3.3,0
+ORD-10407,28/02/2026, jaipur ,Cosmetics,WEB,68,6,9.0,1809.44,5,0.0,No
+ORD-10791,2025-12-02,Hyderabad,Apparel,web,20,7,13.8,3494.26,8,3.5,0
+ORD-10572,2026-09-12,AHMEDABAD,Beauty, App ,2,1,33.6,999999.0,6,3.6,0
+ORD-10128,2024-07-09, surat ,Home & Kitchen,App,69,3,27.0,2551.2,4,3.4,1
+ORD-10534,18/11/2024,Bengaluru,Apparel, App ,31,4,27.1,1861.15,5,5.0,0
+ORD-10960,2024-04-04,Jaipur,APPAREL,web,,1,19.4,984.98,5,4.1,0
+ORD-10659,05-Oct-2025,Jaipur,Beauty,APP,,6,24.8,1922.61,2,5.0,1
+ORD-10548,2026-04-16,HYDERABAD,Electronics, App ,140,2,3.0%,4947.7,2,N/A,0
+ORD-10547,07/03/2025,Jaipur,Sports,APP,26,7,14.4,4800.12,6,4.4,No
+ORD-10040,15/03/2024,Delhi, Apparel ,Web,53,1,3.8,1130.4,4,3.5,0
+ORD-10855,2024-04-20,Delhi,Home & Kitchen,web,48,4,32.4,2914.66,3,5.0,0
+ORD-10365,17-Apr-2024,Hyderabad,Home & Kitchen,web,56,7,none,missing,5,,0
+ORD-11392,2024-04-13,surat,Electronics,Web,43,5,27.8,4433.36,6 days,3.4,0
+ORD-10295,28/02/2024,Ahmedabad,Electronics,WEB,32,7,none,8780.73,3,4.2,0
+ORD-10177,2026-06-08,DELHI,Home & Kitchen,App,42 yrs,6,22.3,4144.33,3,5.0,0
+ORD-10123,2025-05-04,Pune,Sports,App,37,7,11.7,3634.2,3,4.5,No
+ORD-11045,2025-04-28,Mumbai,Apparel,App,53,4,16.7,2313.15,6,3.4,No
+ORD-10124,05-Apr-2024,Hyderabad,Sports,WEB,31,2,17.1,1666.87,3,4.5,0
+ORD-11330,05/11/2026,Surat,Electronics,App,,4,10.9,7677.45,5,N/A,0
+ORD-10752,,Hyderabad,Apparel,Web,21,3,30.5,1334.81,3,4.4,0
+ORD-10472,TBD,Surat,Electronics,App,65,2,28.7,2929.58,4,4.6,0
+ORD-10719,2024-12-19,Pune,Electronics,App,49,2,none,4953.28,4,4.2/5,0
+ORD-10512,27/06/2025,Jaipur,Electronics,Web,30,3,10.2,6997.92,2,4.2,0
+ORD-11260,05/11/2024,Bengaluru,Home & Kitchen,App,2,7,7.4,"₹6,474.46",3,4.1,0
+ORD-10990,2024-12-12,Delhi,Home & Kitchen,Web,53,6.0,4.9,4210.3,4,4.5,0
+ORD-10968,2024-10-03,Jaipur,ELECTRONICS,Web,69,1,19.8,missing,6,3.4,0
+ORD-11457,2025-06-10,Ahmedabad,Sports,web,0,,23.3,1107.62,4,4.5,0
+ORD-10958,2026-02-08,Hyderabad,apparel,Web,65,3,25.1,1264.11,2,4.4,0
+ORD-11085,2024-01-28,AHMEDABAD,Apparel,web,21,1,26.4,INR 686.11,4,3.2,0
+ORD-11116,2026-10-14,Bengaluru,Electronics,Web,66,4,32.3,5034.33,6,N/A,0
+ORD-10714,01/10/2024,Hyderabad,Apparel,App,22,7,14.3%,2825.22,3,4.5,0
+ORD-10649,19/04/2025,Mumbai,Home & Kitchen,Web,62,-2,4.7,1903.79,4,3.8,No
+ORD-11336,2025-03-11,Ahmedabad,Apparel,Web,66,7,30.7,2526.46,5,4.6,0
+ORD-10806,26-Apr-2024, ahmedabad,Beauty,Web,64,2,12.6,923.64,,4.2,0
+ORD-11234,,Ahmedabad,H&K,Web,45,7,11.4,-4216.9,5 days,4.6,0
+ORD-10916,2026-11-13, hyderabad ,Apparel,Web,55,2,17.1,889.01,2,4.5,0
+ORD-10485,2025-10-24,BENGALURU,Electronics,App,63,7,28.0,9488.25,1,4.5,0
+ORD-10316,12-Nov-2026,Ahmedabad,Beauty,App,36,7,25.5,1387.43,4,4.1,0
+ORD-10195,2024-09-25,Pune,Apparel,App,0,4,21.9,INR 1524.2,4,,0
+ORD-11226,TBD,Hyderabad,Apparel,App,36 yrs,4,12.6,2295.27,4,4.5,0
+ORD-10383,2024-08-20,Pune,Home & Kitchen,App,32,7,24.3,INR 4031.4,4,4.3,0
+ORD-11300,2025-04-11,Mumbai,Beauty,APP,19,6,8.2,2429.99,3,4.7,0
+ORD-10717,2025-02-05,Delhi,Home and Kitchen,App,140,1,7.4,2019.18,6 days,3.9,0
+ORD-10853,16/12/2026, mumbai,Beauty,Web,34,5,16.3,1283.76,2,N/A,0
+ORD-11287,2026-04-04,Bengaluru,Beauty, App ,23,5,27.3%,INR 1464.9,6,3.6/5,0
+ORD-10257,2026-08-15,Pune,Sports, App ,46,7,8.6,3308.0,3,4.7,0
+ORD-10619,12-Feb-2025,Hyderabad,Elec,App,37,3,30.8,3903.07,,4.0,0
+ORD-10456,24/02/2024,Bengaluru,home & kitchen,Web,26,4,3.6,3384.33,6,4.1,0
+ORD-11077,2026-02-22,Ahmedabad,Apparel,Web,31,4,,"₹2,191.14",3 days,3.4,0
+ORD-10195,2024-09-25,pune,Apparel,APP,0,4,21.9,INR 1524.2,4,,0
+ORD-11211,23/03/2025,Surat,Home & Kitchen ,App,68,5,20.4,3112.88,4,4.0,0
+ORD-10565,02-Sep-2024,JAIPUR,Electronics,Web,35,5,14.3,7300.43,3,5.0,0
+ORD-11429,2026-06-20,Hyderabad,Electronics,Web,,6,0.9,8194.56,4,3.1,0
+ORD-10667,10-Mar-2025,JAIPUR,Apparel,app,,2,29.9,1291.37,7,3.4,0
+ORD-10259,TBD,HYDERABAD,Electronics,WEB,,1,23.8,3155.01,4,3.8,0
+ORD-10262,, hyderabad ,Electronics,Web,41,3,8.5,5148.02,4,4.4,0
+ORD-11389,2025-01-27,surat,Home & Kitchen,App,46 yrs,4,8.6,3614.2,4,3.8,0
+ORD-10520,24/10/2024,Hyderabad,home & kitchen,App,45,,20.9,INR 4248.58,4,3.2,0
+ORD-10612,06/04/2026,Delhi,Electronics,web,23,3,18.4,5809.51,5,3.3,0
+ORD-10016,2025-07-25,Delhi,Electronics,App,66,1,8.3,3869.91,3,-1.0,0
+ORD-11370,27-Oct-2026,Ahmedabad,Home and Kitchen,Web,56,6,24.3,499999.0,3,4.2,0
+ORD-10080,11-Sep-2026, hyderabad ,Home & Kitchen,Mobile App,33,5,20.6,3835.52,5,-1.0,0
+ORD-10385,05/06/2025,Delhi,Electronics,Web,65,4,12.0,"₹5,604.43",3 days,5.0,0
+ORD-10678,2024-06-03,Mumbai,Electronics,App,-4,6,9.3,750000.0,2,4.3,No
+ORD-10015,2024-09-06,Jaipur,Home & Kitchen,App,27,3,17.3,3202.34,5,4.0,0
+ORD-11329,2026-11-11,JAIPUR,Beauty,Web,46,4,14.9,1439.28,4 days,4.5,0
+ORD-10950,12/12/2026,Mumbai,Beauty,App,36,4,21.6%,1391.89,3,4.1,0
+ORD-11007,27-May-2025,Jaipur,Sports,app,23,2.0,,1808.55,4,5.0,0
+ORD-10487,2024-11-08,Hyderabad,Fitness,Web,23,1,10.3,1165.84,3,4.3,0
+ORD-11402,2026-08-27,Amdavad,Apparel,Web,33,6,16.6,2573.07,8,4.5,0
+ORD-10065,2024-05-11,Delhi,Electronics,App,28,3,150,7616.79,3,4.5,0
+ORD-11111,04-Dec-2025,Delhi,Electronics,Web,22,3,11.6,"₹5,441.80",5,3.5,0
+ORD-10961,20/02/2025,HYDERABAD,Apparel,Web,66,1,7.6,986.99,5,3.8,0
+ORD-10980,2025-08-11,Hyd,Apparel,App,23,7,2.4,NULL,4,-1.0,0
+ORD-11509,2025-09-28,Hyderabad,apparel,APP,58,2,13.5,1686.89,1,5.0,0
+ORD-10597,2025-09-07,Hyderabad,Home & Kitchen,Web,18,999,10.4,2414.95,1,4.8,0
+ORD-10058,18-Jul-2025,Delhi,Clothing,Web,,7,17.0,2972.3,3,3.9,Yes
+ORD-10846,2026-11-12,Bengaluru,Apparel,Web,63,1,4.4,1237.72,6,,0
+ORD-11073,2025-03-05,amdavad,Electronics,APP,66,1,none,3176.71,3,4.9,0
+ORD-10088,17-Sep-2024, bengaluru ,Apparel,App,59,2.0,8.8,1517.98,1,5.0,0
+ORD-10053,24/01/2024,Ahmedabad,Electronics,App,54,6,27.4,missing,3,4.1,0
+ORD-10025,22-Jan-2025,Bangalore,Sports,Website,67,7,20.3,3151.82,6,3.1,No
+ORD-10356,24/04/2024,Surat, Apparel ,App,53,2,none,1645.41,4,-1.0,0
+ORD-10871,2024-11-28,Bengaluru,Apparel,App,48,3,15.4,1529.48,4,4.0,0
+ORD-10254,17-Nov-2025,Surat,Beauty,Mobile App,45,0,21.6,-497.21,2,5.0,No
+ORD-11132,2024-05-01,AHMEDABAD,Apparel,App,57,2,10.1,INR 1397.95,3,4.5/5,0
+ORD-11417,22-Oct-2026,JAIPUR,beauty, App ,2,3,18.1,1152.95,4,3.2,1
+ORD-11325,13-Feb-2024,Ahmedabad,Apparel,App,59,5,150,-2341.5,4,,0
+ORD-10017,invalid_date,BENGALURU,Home & Kitchen,Website,33,7,30.3,3441.31,5,4.5,0
+ORD-10837,10/09/2026, delhi ,Apparel,WEB,,5,34.4,1767.69,5,4.1,0
+ORD-10580,28/11/2025,Jaipur,Apparel, App ,37,4,8.9,2590.74,2 days,4.7,0
+ORD-10985,2025-04-21,Ahmedabad,Electronics,Web,64,7,-10,"₹9,499.42",4,4.3,0
+ORD-10602,27-Jun-2026, ahmedabad,Beauty,App,28,5,26.4,1266.84,4,5.0/5,No
+ORD-11004,27/03/2026,Pune,Apparel,App,67,6,22.2,missing,3,5.0,No
+ORD-10898,2024-03-02,Surat,Apparel,App,48,3,10.8,1810.24,6,3.9,0
+ORD-11501,13-Mar-2026, pune ,H&K,Website,39 yrs,5.0,0.8,4643.94,5,3.7,0
+ORD-10363,16-Jan-2025,JAIPUR,Elec,Web,31,2,10.2,4365.78,1,4.0,0
+ORD-10637,2026-09-07,Jaipur,BEAUTY,Web,41,5,10.6,1763.56,5,4.1,1
+ORD-11002,2024-01-22,Bengaluru,Electronics,App,23,6,18.9,7464.92,2,5.0,0
+ORD-10036,2024-12-05,Surat,Apparel,App,25,5,30.9,1879.62,1,5.0,0
+ORD-10096,2025-99-99,Mumbai,Home & Kitchen,Web,45 yrs,4,0.3,4201.55,3,3.7,0
+ORD-11498,09/04/2025,Hyderabad,Electronics,APP,44,5,29.6,5518.7,,5.0,0
+ORD-11080,2025-05-06,Ahmedabad,Home & Kitchen,Web,43,6,12.4,4578.36,3,4.2,No
+ORD-10498,2026-04-28,Ahmedabad,electronics,Web,45,7,32.0,8519.96,3,4.5,0
+ORD-10134,2025-10-14,MUMBAI,Beauty,APP,-4,4,1.3,1310.97,5 days,3.7,No
+ORD-10504,19/04/2024,Mumbai,Home & Kitchen,web,51,3,26.2,1812.46,4,4.1,0
+ORD-10781,2026-12-27,Ahmedabad,Home & Kitchen,app,25,1,6.1,INR 1418.11,5,8.5,0
+ORD-10350,28/05/2026,Pune,Beauty, Web ,35,1,4.2,874.11,,-1.0,0
+ORD-10482,2025-03-09,Delhi, Apparel ,APP,67,3,4.4%,"₹2,319.23",6,4.6,0
+ORD-10787,,Bengaluru,ELECTRONICS,App,56,2,5.3,"₹5,633.03",1,4.9,0
+ORD-11463,2024-08-01,Bengaluru,Apparel,Web,-4,5,8.4,2608.83,4,3.8,0
+ORD-10137,invalid_date, surat ,Electronics,Web,36,1,27.5,2702.12,3,5.0,0
+ORD-10681,03/05/2026,Bengaluru,Home & Kitchen,Mobile App,51,2,32.4,1601.65,3,4.6,0
+ORD-10386,2024-10-22,Pune,Apparel,App,22 yrs,3,5.4,1926.21,1 days,4.2,1
+ORD-10249,2026-06-04,Mumbai ,Home & Kitchen ,App,51,2,0.1,2733.69,5,3.8,0
+ORD-11200,12/10/2026,Hyderabad,home & kitchen,App,31,6.0,,4224.07,,,0
+ORD-11308,2024-02-28,Ahmedabad,Apparel,Web,0,1,14.7,993.11,4,4.2,0
+ORD-10939,26-Apr-2026,Bangalore,Apparel,App,33,4,32.4,1623.11,4,5.0,0
+ORD-10099,2024-10-14,Surat,Sports,Web,140,1,19.4,₹949.23,4,4.6,1
+ORD-10560,2026-08-25,Hyderabad,Apparel,Web,59,6,12.9,2132.14,5,5.0/5,0
+ORD-10294,2025-10-02,Delhi,Apparel,App,25,1,14.6,1085.09,2,5.0,0
+ORD-10935,17/08/2025,AHMEDABAD,Home & Kitchen ,Web,56,1,4.1,1139.11,3,3.6,0
+ORD-10223,2026-12-28,BENGALURU,Beauty,App,19,4,31.0,641.53,6,4.5,0
+ORD-10154,21/12/2024,Pune,apparel,Web,57,3,12.4,1586.67,1,5.0,0
+ORD-11252,2024-12-08,Mumbai,Sports,App,67,1.0,25.1,1292.72,4,4.8,0
+ORD-11339,2025-06-22,Hyderabad,Home & Kitchen, App ,23,5.0,6.9,INR 3731.82,3,5.0,0
+ORD-10400,2025-01-08,Mumbai,Apparel,App,39,7,34.5%,2194.49,4,4.1,0
+ORD-10523,2026-12-27,Pune,Electronics,Mobile App,67,,15.3%,3180.09,6,4.4,0
+ORD-11131,2025-07-19,PUNE,Electronics,Web,,6,6.8,7905.3,6,3.6,0
+ORD-11375,2024-12-02, bengaluru ,Home & Kitchen,Web,57,-2,25.2,"₹1,526.83",1,4.2,0
+ORD-11124,24-Mar-2024,Delhi,Electronics,Web,21,5,23.9,6998.94,3 days,4.5,0
+ORD-11436,2025-03-26, pune ,Apparel,App,52,1,1.3,1258.86,7,4.1,0
+ORD-11423,2024-12-15,Mumbai,Electronics, Web ,24,3,3.0,6390.82,4,4.1,0
+ORD-11386,2024-04-26,Mumbai,Home & Kitchen,Web,35,1,7.6,2139.24,2,4.5,0
+ORD-11437,2025-06-21,Jaipur,Apparel, Web ,39,5,30.6,1777.6,5,3.7,
+ORD-10562,2026-05-22,JAIPUR,Home & Kitchen,App,25,3,34.1,2033.53,0,4.2,0
+ORD-10167,2024-06-14,Pune,Apparel,App,140,3,20.0,1660.37,,4.5,0
+ORD-10754,2025-01-05,Pune,Apparel,Web,19,2,32.4,879.8,4,4.1,0
+ORD-10835,18/01/2025,AHMEDABAD,Beauty,App,35,,28.4,1073.67,7,3.4,No
+ORD-10536,2024-02-01,Delhi,Sports,App,27,7,7.4,3709.27,3,4.8,0
+ORD-10023,05-Apr-2024,Pune,BEAUTY,web,47,6,10.3,750000.0,,4.9,0
+ORD-10644,2025-02-11,Delhi,Apparel,App,25,7,11.0,750000.0,5,4.9,
+ORD-10199,2025-11-21,Ahmedabad,Electronics,App,64,1,16.3,2388.33,5,4.3,1
+ORD-10671,05-Sep-2025,Bengaluru,Electronics,Website,18,1,9.6,3303.32,4,3.6,0
+ORD-10245,2026-12-16,MUMBAI,BEAUTY,Web,52,6,20.7,,4,4.0,0
+ORD-10467,11/03/2024,Ahmedabad,Sports,App,41,5,0.5,,6,3.9,0
+ORD-11026,2025-05-08,Surat,Home & Kitchen,App,20,7,13.9,"₹4,760.19",4,3.8,0
+ORD-10509,2024-07-17,Bengaluru, Apparel ,App,52,2,5.0,1693.62,3,4.7,1
+ORD-10143,2026-04-17,Hyderabad,H&K,Web,28 yrs,5,26.1,INR 3323.01,3,4.2,0
+ORD-10917,2026-12-03,Hyderabad,Home & Kitchen,App,45,1,0.4,"₹1,741.55",4,0.0,0
+ORD-10491,01-May-2025,Mumbai,Sports,Web,140,2,32.3,1306.66,1,4.9,0
+ORD-10377,14/06/2024,Hyderabad,Sports,Website,34,5,,2571.43,2,4.4,0
+ORD-10390,15-Nov-2025, bengaluru ,apparel,Web,29,7,8.6,3502.79,3,4.5,0
+ORD-11240,2026-10-17,Surat,Home & Kitchen ,Web,,2,21.3,1786.72,5,3.4,0
+ORD-11347,28/11/2025,Mumbai ,Apparel,Web,32,5,3.2,2655.67,1,5.0,0
+ORD-10481,2026-01-18,Hyderabad,Electronics,App,37,6,18.1,-8447.56,5,3.7,1
+ORD-11020,19-Oct-2026,PUNE,Electronics,App,59,2,27.4,4326.93,2,4.8,No
+ORD-10403,01-Mar-2024,Ahmedabad,Apparel,App,63,4,13.6,"₹2,171.75",4,4.4,0
+ORD-10883,,Bengaluru,Elec, App ,24,1,6.4,3706.38,4,3.3,0
+ORD-10225,10/10/2024,Mumbai,Sports,web,20,5,18.8,,2,4.8,0
+ORD-10712,27-Jan-2026,Amdavad,Home & Kitchen ,Web,33,2,,1963.64,4,5.0,0
+ORD-10664,10-Oct-2025,Bombay,Home & Kitchen,Web,26,4,20.9%,3026.28,2,4.3,No
+ORD-10271,2025-12-09,Delhi,Apparel,App,,7,24.1%,INR 2905.22,3,3.9,0
+ORD-11153,2024-03-18,"surat, gj",Beauty,APP,43,4.0,19.1,1159.34,3,3.6,1
+ORD-10801,2024-11-02,Surat,Electronics,Web,62,5,4.3,6421.99,3,4.0,0
+ORD-10788,2024-02-24,Surat,Sports,WEB,41,4,16.9,2641.93,4,4.1,No
+ORD-10778,2026-03-11,SURAT,Home & Kitchen ,App,22,6,32.0,3633.47,3,5.0,0
+ORD-11137,2024-03-19,Bombay,Sports,App,27,5,31.0,3026.92,4,3.4,0
+ORD-10903,27-Apr-2026,Delhi,Electronics,Website,56,4,4.8,-8348.41,3,4.1,0
+ORD-10042,22/12/2025,delhi,Electronics,APP,33,6,29.3,7759.04,120,4.3/5,1
+ORD-10248,22/10/2025,AHMEDABAD,Electronics,App,45,-2,27.6,7247.37,3,4.1,0
+ORD-11461,07-Feb-2026,Delhi,apparel,App,42 yrs,7,11.9%,2328.08,2,4.8,0
+ORD-11307,25/08/2024,Jaipur,Electronics,Web,41,3,30.3%,4572.49,2,4.2,0
+ORD-10817,24/08/2024, mumbai,Home & Kitchen,Web,49,2,25.8,1898.48,5,4.8,0
+ORD-10305,2025-05-06,JAIPUR,Apparel,web,40,6,6.7,2455.06,3,4.3/5,0
+ORD-10453,2026-03-25,Hyderabad,Beauty,App,30,7,11.8,2098.27,7,2.8,1
+ORD-11074,04/07/2026,Hyd,Electronics,Web,54,two,2.6,5550.98,2,4.6,1
+ORD-10541,2025-09-24,Delhi, Electronics , Web ,41,,4.6,5748.89,5,4.2,0
+ORD-11248,2026-03-09,Jaipur, Electronics , App ,58,,34.1,,6,2.7,1
+ORD-11126,03/02/2026,Hyderabad,Home & Kitchen,App,56 yrs,3.0,32.3%,2238.07,3,4.7,0
+ORD-10376,16-Aug-2026,Pune,Home & Kitchen,Web,33,7,31.7,3159.3,7,3.7,0
+ORD-10301,12-Dec-2024,Jaipur,Home & Kitchen, Web ,65,6,,2636.38,4,4.9,0
+ORD-11364,2026-03-03, hyderabad ,Apparel,Web,51,1,none,801.99,4,4.0,0
+ORD-10213,2025-06-16,Hyderabad,Sports,Web,55 yrs,4,25.8,2618.5,3,4.9/5,0
+ORD-10616,2025-07-13, mumbai,Apparel,Web,31,4,8.6,2211.86,3,3.6,0
+ORD-10854,2026-05-17,Delhi,Home and Kitchen, App ,41,4,none,499999.0,3,4.7,0
+ORD-10362,2025-12-11, pune ,Home & Kitchen,App,65,2,16.4,2446.05,5,,0
+ORD-10951,2024-12-11,Delhi,Home & Kitchen,APP,-4,3,14.7,3085.96,4 days,3.5,0
+ORD-10314,2025-02-11,delhi,Apparel,APP,36 yrs,5,6.3,3286.1,5,-1.0,0
+ORD-10101,20/07/2026,Jaipur, Electronics ,Web,50,1,26.8,2177.24,3,5.0,0
+ORD-11005,2025-01-04,Surat,Electronics,App,999,3,32.9,4020.75,6 days,3.3,0
+ORD-10020,2025-05-26,Ahmedabad,Apparel,App,52,2,34.2,820.3,2,4.5,0
+ORD-10022,N/A,Bengaluru,Electronics,Web,39,6,12.0,9604.67,5,3.3,Yes
+ORD-11478,2025-02-24,Bengaluru,Apparel,App,38,6,31.6%,2313.99,-3,4.3,0
+ORD-10736,2024-12-01,Surat,Apparel,App,61,4,25.6,1945.74,4 days,4.2,0
+ORD-10707,19/10/2024,Pune,apparel,App,37,7,34.8,2466.37,4,4.8,0
+ORD-10433,2025-04-05,Mumbai,Sports,Web,56,6,13.3,3132.08,1,,0
+ORD-10236,01/06/2026,Mumbai,Electronics,App,58,3,32.1,"₹2,831.81",4,4.3,0
+ORD-11354,2024-07-18,Ahmedabad,Electronics,App,48,,34.4,5266.47,4,3.6,No
+ORD-11034,2024-07-01,Jaipur,Apparel,Web,51,6,5.6,2251.25,7,4.1,0
+ORD-10894,2026-07-24,Bengaluru,Elec,Web,-4,3,16.1,5932.03,3,5.0,0
+ORD-10954,2025-11-12,JAIPUR,Electronics,Web,26,2,34.6,3679.27,3,4.5,0
+ORD-10171,25-Feb-2026,Pune,Apparel,App,66,4,22.9,2039.99,120,4.0/5,0
+ORD-10656,03/02/2024,Ahmedabad,Cosmetics,Mobile App,31,2,21.4,869.14,5,4.0,0
+ORD-11361,2024-01-08,Mumbai,Electronics,App,25,6,10.9,9500.76,4,4.4,0
+ORD-10670,2026-12-22,Delhi,Beauty,App,45,1,33.0,INR 414.52,1,5.0,0
+ORD-11070,2024-10-22,Amdavad,Electronics,Mobile App,45,3,16.5,5753.52,-3,3.9,0
+ORD-10603,2024-07-07,Jaipur,Beauty,App,39,5,23.6,1392.67,5,3.8,0
+ORD-10822,2025-02-03,Delhi,Cosmetics,Web,29,4,9.9,1040.53,5,4.2,0
+ORD-11505,2024-02-19,Mumbai,Home & Kitchen,App,,3,,2641.79,120,3.9,0
+ORD-10828,2024-10-26,Delhi,Home & Kitchen, Web ,63,2,150,1440.71,6,4.4,
+ORD-11027,2026-09-25,Delhi,Apparel,Website,31,7,24.8,INR 3019.09,5,4.2,0
+ORD-11399,01/03/2025,JAIPUR,Apparel,Web,62,1,,1022.58,4,4.9,0
+ORD-10685,19/12/2024, pune ,Electronics,App,45,1,0.5,4199.42,3,3.9,0
+ORD-10367,2024-04-10,PUNE,Electronics,App,61,2,13.1,4387.87,3,4.1,0
+ORD-11414,2025-02-06,Mumbai ,Apparel,App,33,7,2.3,3759.67,4,,0
+ORD-10615,2026-04-04,Bengaluru,Home & Kitchen,web,19,6,30.6,2894.87,2,5.0,0
+ORD-10299,02/04/2025,JAIPUR,Home & Kitchen,App,55,1.0,18.7%,1668.59,5,4.0,1
+ORD-10048,02-Sep-2026,Amdavad, Beauty ,Web,42,5,none,1232.32,1,5.0,0
+ORD-10147,2024-08-01,Ahmedabad,Beauty,App,56,4,6.8,"₹1,802.35",3,,0
+ORD-11404,2026-08-19,Jaipur,Electronics,App,25,1,3.2,NULL,5,3.9,0
+ORD-10070,2024-09-16,Hyderabad,Apparel,Web,28,2,34.6,NULL,,3.4,No
+ORD-10378,09/04/2025, delhi ,Home & Kitchen,App,34,2,15.3,2058.89,5,4.1,0
+ORD-10193,19-Feb-2025,Pune,Apparel,Web,63,7,15.8,2327.77,4,3.9,1
+ORD-11143,TBD,Jaipur,Apparel,Web,41,1,0.3,1057.99,3,4.3,1
+ORD-10515,2025-07-28,Bengaluru,Beauty,App,64,1.0,7.0,692.07,3,4.8,0
+ORD-11013,17/02/2025,Pune,Beauty,Web,,1,7.1,810.02,1,N/A,No
+ORD-11438,2025-07-16,Delhi,Electronics,Web,,1,11.3,3610.95,2,4.3,0
+ORD-10904,10-Aug-2026,Hyderabad,Apparel,Web,32,1,23.0,"₹1,016.89",5,3.6,0
+ORD-10077,18-Nov-2026,Delhi,Sports, Web ,21,1,6.9,,3,-1.0,1
+ORD-10331,07/01/2025, pune ,Beauty,App,25,3,none,750000.0,4,4.5,0
+ORD-10827,16-Oct-2025,JAIPUR,Home & Kitchen,App,25,3,13.9,2859.53,1 days,4.2,0
+ORD-11326,05/10/2025,Mumbai,Home & Kitchen,Web,40,4,24.2,3132.25,3,4.4,No
+ORD-11496,2025-08-07, mumbai,Electronics,Web,46,3.0,8.3,"₹5,945.43",1,5.0,1
+ORD-10693,2026-12-04,Ahmedabad,Apparel,APP,69,6,31.9,1972.81,1,5.0,0
+ORD-10528,04-Nov-2024,Ahmedabad,Apparel,APP,61,4,8.5,2333.35,3 days,N/A,0
+ORD-11166,2024-10-03,Jaipur,Home & Kitchen,App,41,6,14.7,NULL,6,8.5,0
+ORD-10140,11/04/2025,Jaipur,Beauty,App,29,1,15.0,778.85,4,4.5,0
+ORD-10831,2024-03-27, surat ,Electronics,Web,65,1,17.7,INR 2737.02,,4.2,1
+ORD-10981,21/05/2026,Jaipur,Home & Kitchen,App,56,2,29.1,1567.37,3,4.7,0
+ORD-11396,13-Oct-2025,Mumbai,Apparel,App,22,6,0.4%,1908.37,4,4.7,1
+ORD-10946,19-Feb-2024,Amdavad,Beauty,App,,5,4.8,-2013.69,5,5.0,
+ORD-10162,2026-10-11,Delhi,Home & Kitchen,Web,52,1,-10,-1573.99,3,5.0,No
+ORD-10113,2026-07-23,Surat,Sports,App,56,4,17.0,NULL,4,4.3,0
+ORD-10803,2024-03-07,Delhi,Electronics,App,36,1,28.9,2525.49,1,5.0,0
+ORD-11016,2025-02-23,BENGALURU,Home & Kitchen, Web ,21,4,12.9,3509.18,7,4.7,No
+ORD-10559,2026-06-26,BLR,Cosmetics,App,53,4,4.3,"₹1,453.96",2,4.5,0
+ORD-11317,2025-04-10,Hyd,Home & Kitchen,Web,42,1,10.8,2031.46,5,3.6,0
+ORD-10530,2024-04-07,Pune,Apparel, App ,42,7,23.5,3344.6,2,5.0,0
+ORD-10847,13/11/2026,Hyderabad,home & kitchen,App,,6,35.0,3035.57,3,4.0,No
+ORD-11335,18/05/2025,Bengaluru,Home & Kitchen,Mobile App,0,1.0,8.0,1766.86,3,4.7,0
+ORD-10454,12-May-2025, hyderabad ,Home & Kitchen,Web,69,4,30.9,2771.02,4,4.5,0
+ORD-10430,2026-11-14,Surat,Beauty,Mobile App,66,5,18.3,1522.06,3,4.8,0
+ORD-11148,2025-03-20,Delhi,Home & Kitchen,Web,53,6,3.6,"₹4,575.58",1,4.3,0
+ORD-10476,15-Mar-2025,Pune,Sports,App,55 yrs,5,23.6,4110.87,4,4.3,0
+ORD-11311,14/10/2024,Bengaluru,apparel,App,49,2,10.7,1570.25,6 days,3.6,0
+ORD-10614,2024-02-28,Ahmedabad,home & kitchen,Web,21,1,7.9%,"₹1,782.25",1,5.0,0
+ORD-11187,2025-12-24,Surat,Electronics,App,57,2,19.0,5693.42,3,4.4,0
+ORD-10005,2026-03-15,Surat,Home & Kitchen,App,50 yrs,4.0,,2761.13,-3,3.3,0
+ORD-10568,2024-10-23,Hyderabad,Apparel,Website,18,1,30.7,744.77,4,,0
+ORD-10420,2026-07-09,Surat,Apparel,App,22,1,14.2,1485.06,5,4.7,0
+ORD-11332,2026-11-05,HYDERABAD, Apparel ,Mobile App,63,4,5.7,2416.02,5,3.8,0
+ORD-10369,22/01/2025,Surat,Apparel,Web,40,2,29.8,1124.88,,4.7,0
+ORD-10272,26/11/2026,Bengaluru,Home & Kitchen,App,25,3,-10,"₹2,572.87",5 days,4.1,0
+ORD-10102,2026-03-22, bengaluru ,Sports,Web,55,2,29.5,1117.74,2,,0
+ORD-10275,25-Aug-2025,Hyderabad,Apparel,App,20,4,4.6,-2027.31,2,4.0,0
+ORD-10269,24-Mar-2024,Delhi,apparel,Web,46,2,13.3,1410.94,4,3.5,0
+ORD-10353,07-Dec-2026,Mumbai,Beauty,WEB,45,4,19.6,"₹1,309.27",1,4.9,0
+ORD-10325,2026-03-16,Delhi,Home & Kitchen,Web,-4,7,33.4,3007.01,1,3.9,0
+ORD-11295,2025-04-18,Mumbai,Beauty,Web,36,5,-10,1195.13,3,,0
+ORD-10070,2024-09-16,Hyderabad,Apparel,Web,28,2,34.6,NULL,,3.4,No
+ORD-10466,12-Jan-2024,PUNE,Beauty,Mobile App,22,5,28.6,1138.08,2,4.4,0
+ORD-10046,18/09/2026,Delhi,Electronics,App,0,4,15.1,5257.67,3 days,5.0,0
+ORD-10983,,Mumbai,Apparel,Web,39,6,3.1%,2950.04,5,2.8,0
+ORD-11014,invalid_date,Mumbai,Sports,Web,31,7,0.4,4929.68,5,3.1,0
+ORD-10397,2024-09-21,Ahmedabad,Electronics,App,42,5,6.2,6586.21,1,5.0,0
+ORD-10050,2025-01-24,Pune,Apparel,App,61,6,24.4,2030.9,2,4.3,0
+ORD-10408,2026-05-05,Delhi,Electronics,App,47,4,20.9,7934.7,6 days,5.0,0
+ORD-11037,09/02/2025,Hyderabad,BEAUTY,App,50,4,20.4,1260.02,3,4.5,0
+ORD-10539,2024-11-15,Surat,Apparel, App ,30,2,28.5,1169.34,5,3.2,0
+ORD-10004,2024-09-17,Mumbai,Electronics,App,36,3,16.2,4981.29,4,3.9,0
+ORD-10516,2024-02-03,New Delhi, Apparel ,Web,25,1,11.0,INR 954.83,120,5.0,0
+ORD-11519,01-Jun-2025, ahmedabad,Home & Kitchen, Web ,59,999,0.5,3377.94,5,3.7,0
+ORD-10994,12-Oct-2026,Ahmedabad,Home & Kitchen ,app,45,3,24.0,2398.39,4,4.0,
+ORD-11424,25/08/2026,Ahmedabad,Home & Kitchen,App,66,two,14.9,5022.56,4,3.9,0
+ORD-10532,26/03/2024,Pune,Apparel,Web,44,7,15.5,999999.0,5,4.4,0
+ORD-10726,2026-11-28,Bombay,apparel, Web ,19,4,9.5,1367.38,2,5.0,0
+ORD-10668,07-Mar-2025,Surat,Home & Kitchen,Web,35,5,20.1,2442.96,3 days,4.6,0
+ORD-10272,26/11/2026,Bengaluru,Home & Kitchen,App,25,3,-10,"₹2,572.87",5 days,4.1,0
+ORD-11510,2025-06-05,Surat,Electronics,WEB,41,,20.8,5886.94,4,N/A,0
+ORD-10474,04/07/2025,Ahmedabad,Electronics,Web,,5,18.6,8057.59,3,5.0/5,0
+ORD-11216,2025-03-07,Ahmedabad,Apparel,Web,25,7,27.1,2311.45,6 days,-1.0,Yes
+ORD-11162,16/02/2026,Ahmedabad,H&K,Web,60,4,16.0,2790.99,4 days,4.5/5,0
+ORD-10774,2026-12-06,Jaipur,Apparel,App,64,6,10.5,3556.73,4,4.5,0
+ORD-10358,2026-04-15,Jaipur,Home & Kitchen,Web,55,6,9.1,4810.36,5,3.7,0
+ORD-10967,22/06/2026,New Delhi,Beauty,App,2,,30.8,855.35,2,4.7,0
+ORD-10434,,Jaipur,Apparel,Web,47,4,17.8,2091.28,4,4.7,
+ORD-10965,2025-11-25,Delhi,Electronics,App,,1,30.9,INR 2958.44,,3.5,0
+ORD-11515,2024-09-10,Hyderabad,Home & Kitchen,WEB,53,6,17.9,"₹4,087.44",2 days,4.1,0
+ORD-11119,04-Feb-2024,delhi,Sports,WEB,23,5,24.0,2864.09,4,4.2,0
+ORD-10947,2026-11-22,Bengaluru,Electronics,App,19,7,,"₹7,814.49",4,,0
+ORD-10838,2024-02-11,Hyd,Apparel,App,46,,17.8,,4,4.8,No
+ORD-10968,2024-10-03,Jaipur,ELECTRONICS,Web,69,1,19.8,missing,6,3.4,0
+ORD-11454,2026-05-17, jaipur ,Fitness,App,40,6,4.4,2756.02,3,-1.0,0
+ORD-10725,2026-04-08,Ahmedabad,Apparel,Web,140,1,28.2,769.37,2,4.3,0
+ORD-11235,05/11/2025,Hyderabad, Beauty ,app,35,7,13.8,"₹2,393.00",4,,0
+ORD-11056,2024-06-23,DELHI,Electronics,App,28,5,6.1,9519.17,3,4.6,0
+ORD-10957,2024-05-18, bengaluru ,Home & Kitchen,Web,35 yrs,1,22.4,1441.61,5,4.7,0
+ORD-10953,2025-99-99,Delhi,Home & Kitchen, App ,64,,14.3,5483.56,4,,0
+ORD-10188,17-Mar-2026,Ahmedabad, Beauty ,App,28,4.0,14.7,1691.49,8,2.4,0
+ORD-11316,28/04/2025,Delhi,Sports,Web,47,5,9.3,2073.53,4,4.5,0
+ORD-10862,26-Nov-2026,Ahmedabad,Electronics, Web ,36,5,28.1,"₹5,744.17",6,4.1,0
+ORD-10618,25/07/2025,Mumbai,Apparel,Web,22,7,29.3,2569.18,5,4.1,0
+ORD-11486,2024-03-14,Delhi,Sports,App,27,5,5.1,3518.4,1,3.8,0
+ORD-10343,18/07/2026,Pune,Cosmetics, App ,40,7,24.5,1734.49,,4.0,0
+ORD-10851,,Delhi, Beauty ,app,26,1,5.0,₹834.59,5,4.5,0
+ORD-10007,2024-12-19,Delhi,Apparel,Web,30,1,-10,missing,4,3.8,0
+ORD-10880,2026-06-15,Jaipur,Elec,Web,,2,8.8,"₹4,456.03",5,4.2/5,0
+ORD-11105,TBD,Bengaluru,Electronics,Web,63,5,150,10901.98,,4.2,0
+ORD-10215,2025-08-19,Mumbai, Electronics ,Web,23,3.0,2.3,INR 4918.14,4,5.0,0
+ORD-10109,2026-08-24,Ahmedabad,Electronics,App,68,1,27.3,3575.8,7,4.1,1
+ORD-10219,N/A,Surat,Electronics,Website,40,4,23.1,5534.98,4,4.3,0
+ORD-10923,17-Nov-2026,Hyderabad,ELECTRONICS,App,43,3,31.0,3984.51,5,4.0,0
+ORD-10689,2024-02-18,Hyderabad,Home & Kitchen,WEB,47,2,33.4,1110.84,3,4.0,0
+ORD-11282,26/07/2026,Ahmedabad,Apparel,Web,140,3,18.2,1103.44,,,0
+ORD-10991,2024-04-14, delhi ,Beauty,WEB,57,2,10.2,897.73,3 days,4.5,1
+ORD-10027,2024-05-14,Surat,Home & Kitchen,Web,21,7,23.3,5264.21,3,4.2/5,0
+ORD-10230,2026-03-14,Bengaluru,Apparel,App,33 yrs,7,34.7,2461.69,2,4.3,0
+ORD-10675,2026-03-12,Mumbai,beauty,App,44,6.0,32.1,1554.2,5,2.9,1
+ORD-10506,10-Jun-2024,JAIPUR,Electronics,App,999,1,32.8,2336.29,6,3.7,0
+ORD-10415,2026-01-27,Jaipur,Electronics,WEB,35,2,1.5,4071.43,2,4.6,0
+ORD-10052,10/05/2025,Surat,Electronics,Web,69,4,17.7,5990.29,2,4.7,0
+ORD-11395,2025-08-09,Surat,Beauty,App,60,3.0,6.1,1060.63,5,4.3,0
+ORD-11010,,Mumbai,Home & Kitchen ,Web,999,4,6.9,3673.53,5,4.7,0
+ORD-10623,14-Feb-2026,Mumbai, Apparel ,App,69,4,15.7,2252.56,8,2.4,0
+ORD-10586,2025-11-01,Pune,Electronics,App,32,,32.2,7103.47,5,4.6,0
+ORD-11466,23/12/2024,Delhi,Sports,Web,36,2,26.2,1561.69,4,3.8,0
+ORD-10558,22/09/2024,Jaipur,Home & Kitchen,Web,22,6,17.1,NULL,5,4.1,0
+ORD-10196,2026-11-05,Surat,sports,Web,27,5,4.2,3204.81,2,4.7,No
+ORD-10832,28/02/2025,Mumbai,APPAREL,Web,53,5,15.0,2559.44,1,4.6,1
+ORD-11079,2026-11-06,Delhi,Home & Kitchen,App,36,4,0.5,4096.11,6 days,4.5,0
+ORD-10638,01/10/2025,Delhi,Electronics,App,-4,7,2.5,"₹11,031.35",2,5.0,0
+ORD-11033,2024-03-05,Ahmedabad,Electronics,Web,30,4,29.1,-5959.46,-3,4.1,0
+ORD-10064,invalid_date,Ahmedabad,Apparel,App,41,4,16.1,-1549.21,5,3.9/5,0
+ORD-10700,2024-03-24,Pune,Electronics,app,40,5,5.4,6316.71,3,3.7,0
+ORD-10069,2024-04-06,Mumbai,Electronics,Web,29,7,24.3,8303.14,6,4.0,0
+ORD-10836,2025-01-02,Ahmedabad,BEAUTY,App,47,1,3.9%,824.44,6 days,2.8,
+ORD-11254,2024-06-03,Jaipur,Home & Kitchen,App,,5,20.2,3433.91,3,4.0/5,0
+ORD-11087,2026-01-27,Bengaluru,Electronics,Web,140,5,7.6,5914.31,8,2.3,1
+ORD-10379,2024-12-24,Mumbai,Beauty,Web,51,5,17.3,1354.52,4,4.4,0
+ORD-10267,16/01/2026, delhi ,electronics, App ,41,6.0,11.0,11264.12,2,5.0,Yes
+ORD-11114,03-Nov-2026,Pune,Electronics,Web,40,6,22.8,INR 5782.14,3,,0
+ORD-11199,2026-09-05,Delhi,electronics,WEB,35,3,28.1,3891.19,4,4.8,0
+ORD-10138,TBD,Surat,Home & Kitchen,Web,69,6,2.2,4344.7,3,4.2,1
+ORD-10574,2026-03-22,Ahmedabad,Fitness,App,29,4,8.1,2582.05,3,,
+ORD-10218,2026-01-23,Delhi,Home & Kitchen,Web,38,1.0,1.7,1523.91,6,3.8,0
+ORD-10686,15/01/2025,Jaipur,Electronics,app,43,,2.6,7782.53,2,4.6,1
+ORD-10357,2024-09-02,Delhi,Apparel,App,18,7.0,150,3622.36,6,3.2,0
+ORD-10483,24/10/2024, bengaluru ,Home & Kitchen,Mobile App,68,6,27.9%,-2608.83,2,4.0,0
+ORD-11434,2026-06-19,Hyderabad,apparel,app,57,3,28.2,1460.14,4,4.2,0
+ORD-10235,01/07/2025,Delhi,Electronics,Web,45,2,34.0,INR 2455.75,5 days,-1.0,0
+ORD-11451,2026-01-15, jaipur , Beauty ,Website,59,5,18.8,1903.68,3,4.3,0
+ORD-10237,08/03/2024,Pune,Electronics,App,26,1,1.7,-3424.19,5,4.4,No
+ORD-10840,22/10/2025,Pune,Sports,App,49,5,150,3402.4,5,4.6,0
+ORD-11176,09/10/2024,Surat,Electronics,WEB,57,4,12.0,-6207.45,1,5.0,0
+ORD-11255,2026-06-14, hyderabad ,Home & Kitchen,Web,32,6,25.7,3760.69,1,4.7,0
+ORD-11072,20-Apr-2026,Jaipur,Apparel,App,68,,27.5,1324.99,4,3.8,0
+ORD-11099,14/11/2025,Bengaluru,Apparel, Web ,26,,6.0,499999.0,1,4.3,No
+ORD-10776,2026-04-01,Ahmedabad,Electronics,App,43,4,18.5,6524.31,4 days,5.0,0
+ORD-10930,2025-08-27,Hyderabad,H&K,Web,19,7,12.2,4373.17,2,0.0,0
+ORD-10100,26-Sep-2026,Pune,Electronics,Web,46,2,20.7,4168.72,3,5.0,0
+ORD-10590,04-Jul-2024,Pune,Sports,App,47,7,12.4,3968.83,5,4.3,0
+ORD-10332,2024-10-18,Mumbai,home & kitchen,WEB,25,6,15.8,missing,2,5.0,0
+ORD-10175,2026-08-12,Jaipur,Home & Kitchen,App,51,3,27.0,2301.9,0,3.3,0
+ORD-10674,2025-08-09,Mumbai,Apparel,Web,57,5,13.4,1982.63,5 days,3.2,0
+ORD-10606,2025-02-14,Hyderabad,Electronics,App,61,2,29.1,3842.03,5,3.3,0
+ORD-10440,14/01/2024,Mumbai,Apparel,WEB,55,7,25.8,2153.75,3,4.7,0
+ORD-10780,2025-11-06,Hyderabad,Apparel,Web,38,5,4.8,2371.47,6,3.4/5,0
+ORD-11129,22/07/2026,Ahmedabad,Sports,Web,62,5,15.6,2499.68,3,5.0,
+ORD-10258,2024-04-08,Hyd,SPORTS,Mobile App,,4,0.1,3690.45,4,4.4,0
+ORD-11456,2025-05-11,Jaipur,Apparel,App,59,6,-10,1976.74,2,5.0,0
+ORD-10813,2025-01-05,Mumbai, Electronics ,App,31,1,12.5,,5,2.5,0
+ORD-11433,2025-05-20, hyderabad ,Apparel,app,29,1,29.4,883.79,1,N/A,Yes
+ORD-10942,2025-08-24,surat,Apparel,App,,7,20.2,2139.57,3,4.9,1
+ORD-11480,2026-08-23,Delhi,Home and Kitchen,App,,7,3.1,6539.45,4,4.1,0
+ORD-11168,2024-03-18,Jaipur,Home & Kitchen,web,45,7,20.1,3734.94,1,5.0,0
+ORD-10437,26-Dec-2024,Hyderabad,Home & Kitchen, Web ,35,4,17.6,2158.87,3 days,4.2,0
+ORD-10552,17/10/2025,PUNE,Cosmetics,Web,41,4,33.5%,844.77,3,5.0,0
+ORD-10849,05/08/2026,Ahmedabad,Apparel,App,30,2,21.3,1394.82,4,3.2,0
+ORD-10072,13-Dec-2025,Pune,electronics,Web,39,6,4.7,7552.74,6,4.1,0
+ORD-10874,N/A,Hyderabad,beauty,Web,25,7,1.4,2121.01,3,4.4/5,0
+ORD-10084,2024-11-14,Pune,Home & Kitchen,Web,22,5,3.5,2953.79,5,3.7,0
+ORD-10544,2026-05-10,Jaipur, Electronics ,App,20,3,9.4,6533.26,2,4.9,0
+ORD-10870,07-Sep-2026,Delhi,Elec,Website,45,6,,9006.42,3,5.0,0
+ORD-11430,TBD,surat, Electronics ,App,24,5,,7592.95,6,3.7,0
+ORD-10812,invalid_date,AHMEDABAD, Electronics ,App,35,6,25.2,8047.6,6,3.5,0
+ORD-11081,2025-03-24,Jaipur,H&K,App,20,4,21.5,"₹3,074.39",0,4.3,0
+ORD-11066,2025-08-26,Jaipur,Home and Kitchen,App,37,7,28.3,4504.25,3,4.7,0
+ORD-11421,2026-09-16,Jaipur,Beauty,Web,49 yrs,7,15.5,1628.41,5,3.5,
+ORD-11408,2026-01-04,Surat,Elec,App,48,6,11.8,7924.4,4,4.0,0
+ORD-10976,2025-06-16,Delhi,Beauty,App,37,4,6.4%,1781.79,4,3.8,0
+ORD-10368,2025-01-09,Pune,Home & Kitchen,App,55,1,18.8,2112.98,3,4.9,0
+ORD-10450,03/02/2025,Mumbai,Elec,Web,,1,6.9,3366.45,4,0.0,No
+ORD-10277,17-Dec-2026,Surat,Apparel,Web,41,7,10.8,"₹2,380.57",5,4.3,0
+ORD-10771,2024-05-04,Surat,Apparel,App,19,6,27.1,3075.45,1,4.3,0
+ORD-11511,,Mumbai,Beauty,APP,67,2,26.2,846.46,3 days,4.2,0
+ORD-10977,27-Jul-2026,Pune,Home & Kitchen,Web,69,5,0.2,4651.28,6,4.0,0
+ORD-10921,2026-09-24,Amdavad,Beauty, Web ,54,1,13.8,777.3,2 days,-1.0,No
+ORD-10571,N/A,Hyderabad,Apparel,Web,34,3,150,1477.49,3,4.0,1
+ORD-10676,2026-12-19, bengaluru ,Beauty,App,0,1,33.3,746.14,7,3.8,No
+ORD-11204,27/12/2026,Mumbai,Electronics,App,31,4,25.9,6173.33,6,3.2,0
+ORD-10553,14-May-2024,"Surat, GJ",Electronics,Mobile App,59,4,28.4,5568.24,2 days,4.2/5,0
+ORD-10132,2024-08-21, pune ,Apparel,Web,41,4,19.3%,1445.85,3,,0
+ORD-10091,2026-02-06,Pune,Home & Kitchen,App,40,3,8.4,3743.55,1,3.9,0
+ORD-11446,2025-08-09,Delhi,Electronics,App,0,5,28.3,"₹6,722.04",5,3.3,0
+ORD-10593,N/A,Hyderabad,Electronics,Web,54,3,2.4,5091.25,3,5.0,0
+ORD-10627,2026-09-09,Jaipur,Electronics,Web,26,5,10.5,missing,6,2.5,1
+ORD-10428,2025-07-05,Delhi,Home & Kitchen,Web,45,5,34.7,2103.05,4,4.7,0
+ORD-11110,2026-09-03,Pune,Home and Kitchen,App,45,7,28.5,3860.6,1,4.3,0
+ORD-11223,20-Sep-2025,Pune,Electronics,App,51,1,24.1,3080.2,6 days,5.0,0
+ORD-10720,2026-06-06, surat ,Electronics,Web,59,1,2.5,3562.94,4,4.2,0
+ORD-10344,2024-05-20,Hyderabad,Beauty,App,51,6,7.3,2014.44,4,4.5,0
+ORD-11369,2025-06-22,Hyderabad,H&K,app,33,4,24.9,3540.81,4,4.8,0
+ORD-10886,2026-06-09,Surat,Apparel,Web,36,5,33.9,2069.37,5,3.5,0
+ORD-10738,26/11/2026,Ahmedabad,Beauty,web,20,3.0,5.8,1553.52,5,4.1,0
+ORD-10425,11-Jul-2026,Bengaluru,Home & Kitchen,Web,49,3,11.1,2071.87,3 days,,0
+ORD-11310,2024-01-19,DELHI,Apparel,App,53,2,none,1898.82,2,4.7,0
+ORD-11304,24/07/2026,Jaipur,Beauty,Web,63,0,4.4,2147.29,2,4.3,0
+ORD-10180,2024-06-18,Bengaluru,Sports,Web,,1,34.2,939.71,3,,0
+ORD-11181,2026-03-04,Delhi,Sports,Web,2,0,22.5,1431.75,9,3.7,0
+ORD-11054,19-Dec-2025,Pune,Electronics,App,34,1,1.7,4443.97,2,5.0,0
+ORD-10895,2025-04-14,Jaipur,Electronics,Web,,2,1.1,5455.85,6 days,,0
+ORD-10106,24/09/2025,Pune,electronics,Mobile App,63,1,2.0,3447.24,4,4.3,1
+ORD-10716,2026-05-18,Mumbai,Sports,WEB,63,6,6.1,2940.87,2,4.3,0
+ORD-10518,2024-04-03,Pune,Elec,App,35,4,,missing,4,4.0,0
+ORD-11450,2026-06-15,Jaipur,Fitness,Web,67,1,6.3,"₹1,664.88",4,4.5,0
+ORD-10094,22/12/2025,Delhi,Sports,Web,37,7,2.2,3965.63,9,,No
+ORD-10821,2024-03-23, pune ,Sports,App,26,6,22.8,3674.16,4,3.8,0
+ORD-10907,2024-09-19,MUMBAI,APPAREL,Web,47,5,26.5,1578.26,4,4.3,0
+ORD-11346,2024-12-17,Mumbai,apparel,App,60,7,13.6,3585.05,0,4.6/5,0
+ORD-10375,2025-03-12,Jaipur,Sports,App,45,1,32.5,1305.19,4,4.2,0
+ORD-10944,2024-10-22,Bengaluru,Beauty,Web,47,3,30.2,900.08,5,3.5,0
+ORD-10026,2024-10-24,BENGALURU,Sports,App,53,0,12.9,1256.61,5,5.0,0
+ORD-10764,2026-06-24,Jaipur,Apparel,App,45,3,23.4,1525.13,3,-1.0,No
+ORD-11334,05/07/2024,DELHI,Beauty,WEB,18,,17.2,1901.09,4,4.3,0
+ORD-11439,2026-09-26,Delhi,Apparel,Website,19,2,18.4,1316.28,3,4.4,0
+ORD-11506,17-Dec-2024,AHMEDABAD, Electronics ,Web,55,5,22.0,7704.68,5,3.7/5,0
+ORD-11322,2026-05-27,Pune,Apparel,WEB,46,2,none,1484.06,5,3.8,0
+ORD-10345,2025-09-15,MUMBAI,SPORTS,App,55,2,-10,,5,5.0,No
+ORD-11476,2026-05-08,Bengaluru,Electronics, Web ,65,2,19.6,3785.73,-3,4.3,0
+ORD-11384,2024-01-27,Hyderabad,H&K,App,58,3,-10,2977.31,2,5.0/5,0
+ORD-10232,22-May-2025,DELHI,BEAUTY,Web,56,7,13.8,2125.13,4,8.5,0
+ORD-11475,23-Feb-2025,Ahmedabad,Home & Kitchen,Web,57,4,6.4,3336.94,3,4.5,0
+ORD-11046,2026-06-08,Hyderabad,Electronics,App,39,5,33.6,6544.38,4,3.8,1
+ORD-10566,2026-03-08,Delhi,Electronics,App,53,2,32.3,750000.0,6,4.0,No
+ORD-11428,18/11/2024,Pune,Home & Kitchen,Web,54,2,12.0,missing,3,4.1,No
+ORD-10695,05/11/2025,Delhi,Home & Kitchen,App,45,2,10.8%,-2286.55,1,4.7,0
+ORD-10122,2024-06-25,mumbai,Electronics,APP,55,1,6.9,3745.79,3,5.0,0
+ORD-11167,2024-06-08,Surat,Home & Kitchen,App,39,6,31.3,4001.99,3 days,4.5,0
+ORD-10288,05/02/2024,Ahmedabad,Sports,App,66,1,32.8,1387.99,3,3.8,0
+ORD-10309,2026-01-25,Jaipur, Beauty ,Web,21,,19.3,954.02,1,4.0,0
+ORD-11125,18/07/2025,surat,Home & Kitchen,Web,42 yrs,1,10.8,1324.11,120,3.4,0
+ORD-10792,2025-01-11,Bombay,Sports,Web,67,4,-10,3070.43,5,4.5,0
+ORD-10364,11/10/2024, surat ,Home & Kitchen,app,69,7,21.0%,5017.83,1,4.4,0
+ORD-10283,26/03/2025,Mumbai, Apparel ,APP,69,1,8.9,1389.74,4,3.9,0
+ORD-10865,2026-07-07,Pune,Elec,Web,29,7,13.9,8059.73,3,5.0,0
+ORD-11368,2026-05-13,HYDERABAD,Electronics,Web,,3,19.1,5433.14,4,4.3,0
+ORD-10078,08/08/2026,Jaipur,Electronics,Web,,6,3.2,8829.68,5,3.4,0
+ORD-11156,18/08/2026,Surat,Home & Kitchen,App,2,1,17.4,2095.8,7,4.5,0
+ORD-10501,03-May-2024,Jaipur,Home & Kitchen,App,47,4,32.6,2183.7,5,4.3,0
+ORD-11274,2025-12-07,Hyderabad, Sports ,Web,25 yrs,6,4.2,2821.57,5,4.8,0
+ORD-10988,2024-09-27,Pune,Home & Kitchen,App,34,3,17.3,2695.32,4,3.5,0
+ORD-10527,2026-04-18,Ahmedabad,Cosmetics,App,30,2,27.8,775.45,6,4.9,0
+ORD-10221,15-Sep-2024,Ahmedabad,sports,Web,52,1,27.8,"₹1,008.74",5,4.1,0
+ORD-11141,20-Jul-2024,Surat,ELECTRONICS,App,999,7,23.9,"₹5,152.61",3,4.4,0
+ORD-10857,2025-12-12,Amdavad,Home & Kitchen,Web,48,1,7.1,"₹1,413.45",2,4.3/5,0
+ORD-10948,2026-12-02,Bengaluru,Home and Kitchen, Web ,,1,33.9,NULL,5,0.0,0
+ORD-10499,18/04/2026,Ahmedabad,BEAUTY, Web ,41,1,15.5,,120,4.4,0
+ORD-10281,2024-11-25,Mumbai ,Electronics,Mobile App,28,3,24.4,"₹4,853.38",3,5.0,0
+ORD-10494,TBD,Bangalore,Electronics,App,34,1.0,7.4,4742.65,3,4.0,0
+ORD-11412,2025-06-22,Mumbai ,home & kitchen, App ,32,2,7.4,2870.35,2 days,4.9,0
+ORD-10037,2024-03-07,Amdavad,Apparel,Web,20,2,10.1,698.33,5 days,4.9,0
+ORD-10706,2025-07-17,Bengaluru,Sports,Web,47,3,29.1,"₹1,733.85",,,0
+ORD-11051,2024-03-15,Mumbai,Sports,Web,54,7,5.4,"₹4,572.72",4,-1.0,No
+ORD-10488,2026-10-13,Bengaluru,Electronics,Web,46,1,6.0,3845.25,3,4.8,0
+ORD-11246,2025-06-11,Surat, Beauty ,App,51,1,19.3,819.67,,4.2,0
+ORD-10114,N/A,hyderabad,Electronics,APP,25,2,0.2,5588.27,5,3.8,0
+ORD-10646,19/07/2025,Delhi,Fitness,App,44,7,29.8,3623.85,5,4.4/5,0
+ORD-10105,15-Mar-2025,surat,ELECTRONICS,Web,43,3,6.0,5560.89,4 days,4.3,
+ORD-10040,15/03/2024,delhi, Apparel ,WEB,53,1,3.8,1130.4,4,3.5,0
+ORD-10733,07/10/2025,Hyderabad,Apparel,App,40,3,33.0,-1504.64,4,4.7,0
+ORD-11150,27/10/2025,Jaipur,Sports,App,63,6,30.8,3051.15,120,4.2/5,0
+ORD-10125,2025-12-01,DELHI,Home & Kitchen,App,19,1,150,"₹1,779.38",7,2.9,0
+ORD-11468,2026-04-09,Surat,Electronics,App,29,3,22.1,INR 4771.82,1,,0
+ORD-11078,2024-06-04,Mumbai,BEAUTY,Web,31,4,25.2,₹964.99,3,4.6/5,0
+ORD-11006,13/04/2024,Bengaluru,Home & Kitchen,Web,33,5,18.3,2653.42,4,8.5,No
+ORD-11084,19/02/2025, ahmedabad,Home & Kitchen,App,65,6,3.5,4611.82,2,5.0,0
+ORD-10384,2024-12-25,Pune,Home & Kitchen,App,41,6,,4015.49,5,4.1,0
+ORD-11031,2026-11-03, pune ,Electronics,App,55,6,26.5,7847.89,1,4.8,0
+ORD-10161,2024-04-04,Delhi,H&K,App,43,,,2389.5,4,2.8,1
+ORD-11250,25/08/2026,Pune,Sports,Web,23,7,34.8%,2268.74,3,4.2,0
+ORD-10489,06/04/2025,Mumbai,Electronics,App,65,2,3.1,5009.04,4,N/A,0
+ORD-10711,2025-06-07,Ahmedabad,Apparel,Web,40,5.0,28.7,1895.2,5,3.8,1
+ORD-10858,2026-07-01,Pune, Electronics , App ,40,7,33.9,INR 6982.7,4,3.9,0
+ORD-11319,2024-01-06,Surat,Beauty,App,23 yrs,2,0.9,1116.04,2,4.8,0
+ORD-10373,2024-01-25,Ahmedabad,Sports,App,42,4,23.8,2129.76,7,4.3,0
+ORD-10441,2024-08-28,Pune,APPAREL,App,,,5.1,-3057.76,2,4.7,0
+ORD-10631,2025-11-04,Delhi,electronics,Mobile App,41,3,15.3,6444.67,4,4.4,1
+ORD-10875,10/05/2025,Ahmedabad,Electronics,Mobile App,41,6,11.6,-8563.2,5,-1.0,0
+ORD-11210,2024-10-26,HYDERABAD,Electronics,Web,43,5.0,24.4,6594.17,2,4.8,0
+ORD-10639,TBD,Pune,beauty,App,69,6,17.1,2286.55,5,4.3,0
+ORD-11071,20/09/2024,Jaipur,Beauty,App,49,999,5.1,1274.12,5,,0
+ORD-11306,2025-10-27,Hyderabad,Apparel,App,67,7,,"₹2,791.91",1,5.0,0
+ORD-10374,10-Nov-2024,Pune,Cosmetics,App,42 yrs,2,24.5,610.94,2,4.9,0
+ORD-10723,20-Nov-2025,Ahmedabad,Home & Kitchen,Website,56,3,3.1,INR 2801.39,2,,0
+ORD-11483,2026-07-12,Bengaluru,Electronics,APP,19,1,10.4,"₹3,855.45",6,4.1,No
+ORD-10824,2026-09-18,Hyderabad,H&K,App,37,2,1.6,INR 3617.49,5,4.8,0
+ORD-10713,2025-01-19,Delhi,Apparel,Web,32 yrs,2,6.5,1443.45,3,,0
+ORD-10118,2026-07-09,Delhi,Apparel, Web ,64,2,23.1,1238.2,2,4.9,0
+ORD-10973,15-Oct-2024,Mumbai,Home & Kitchen ,App,140,4,10.8,3566.78,2,4.3,0
+ORD-10871,2024-11-28,Bengaluru,Apparel,App,48,3,15.4,1529.48,4,4.0,0
+ORD-10163,24/05/2025,Jaipur,Home & Kitchen,App,31,two,,4219.84,2,,0
+ORD-11258,2025-99-99, mumbai,sports,App,64,6,30.9,3634.51,5,4.4,0
+ORD-11514,09/04/2026,Hyderabad,Clothing,WEB,42,4,17.1,1603.17,7,4.1,1
+ORD-10414,,Hyderabad,Electronics,Website,37,5,13.4,"₹7,750.95",5,3.0,0
+ORD-11207,20-Apr-2024,New Delhi,Apparel,Web,59,3,-10,1151.32,5,3.9,0
+ORD-11177,2025-07-05,Bombay,sports, Web ,-4,6,33.5,2453.95,2,4.4,0
+ORD-10770,2025-09-12,Hyderabad,Home & Kitchen,Web,56,4,11.9,4215.93,4,3.8,0
+ORD-10804,03-Sep-2025,Surat,Sports,Web,59,,26.2,1824.32,2,4.9,0
+ORD-10783,2026-12-06,Amdavad,Home & Kitchen,App,55,,29.6,1304.27,5,4.8,0
+ORD-10127,2026-04-27,Delhi,Electronics,App,57,3,22.1,5464.05,5,3.5/5,1
+ORD-11305,05/08/2026,Ahmedabad, Electronics ,Web,65,5,31.7,4969.56,1,4.8,0
+ORD-11113,23/06/2026,Bengaluru,Elec,WEB,46,3,34.7,"₹3,936.80",4,4.2,0
+ORD-10572,2026-09-12,AHMEDABAD,Beauty, App ,2,1,33.6,999999.0,6,3.6,0
+ORD-11142,12/02/2024,Mumbai,Electronics,App,42,3,6.8,6811.49,2,4.9,0
+ORD-11012,2026-12-09,Surat,Electronics,App,-4,6,9.6,11394.3,4,4.6/5,0
+ORD-10798,2025-02-11,Ahmedabad,Apparel,Web,67,6,20.8,2136.28,4,4.2,0
+ORD-10672,03/11/2024,Surat,Electronics,Web,56 yrs,6,20.1,9261.6,5,4.5,0
+ORD-11203,2025-07-20,Bengaluru,electronics,App,34,5,0.5,10035.68,2,4.4,0
+ORD-10399,2026-10-27,Mumbai,Sports,Website,28,,11.4,1683.52,4,4.3,0
+ORD-11061,27/05/2024,Jaipur,Home and Kitchen,App,41,7,1.8,5239.19,5,4.5,0
+ORD-10551,12/09/2025,New Delhi,Electronics,App,61,5,30.7,6302.1,3,4.7,0
+ORD-10564,2025-01-16,JAIPUR,Elec,App,38,6,34.2,6924.24,4,5.0,0
+ORD-10174,2025-01-15,Bangalore, Apparel ,app,61,6,16.1,1703.8,4,4.3,0
+ORD-10320,2026-04-06,Ahmedabad,Electronics,App,35,5,0.3,"₹9,191.54",6,3.8,0
+ORD-10524,2025-02-27,Hyderabad,Apparel,App,39,2,6.3,2064.84,5,5.0/5,0
+ORD-10469,2026-08-14,Surat,Home & Kitchen,WEB,45,6,29.1,2989.03,6,4.2,0
+ORD-11393,,BENGALURU,Apparel,App,35 yrs,3,150,1456.97,7,3.4,0
+ORD-11494,05/06/2025,HYDERABAD,electronics,App,49 yrs,7,18.5,9607.18,4,4.9,0
+ORD-10910,11-Apr-2024,Ahmedabad,Apparel, Web ,21,6,31.7,"₹1,505.50",3,3.9,
+ORD-10079,09-Dec-2026,Surat,ELECTRONICS,Mobile App,22,6,7.5,8836.37,3,4.6,0
+ORD-10533,2025-08-02,Surat,Sports,Web,33,5,23.9,2762.37,5,4.4,0
+ORD-11089,2026-09-26,Pune,Home & Kitchen, App ,52,7,5.6,4917.63,3,4.2,No
+ORD-10457,26/03/2026,Ahmedabad,Electronics,WEB,23,5,,-6220.26,5,4.2,0
+ORD-10290,08-Jul-2025,Delhi,Apparel,Web,69,2,16.4,1553.08,5,4.4,0
+ORD-10370,2024-05-19,"Surat, GJ",ELECTRONICS,Web,58,,32.9,4531.4,1,4.6,0
+ORD-10265,2026-02-23,Bengaluru,H&K,Web,59,3,31.8,2016.86,3,0.0,0
+ORD-10588,2024-02-10,Hyderabad,Electronics,Web,48,4,11.7,,6 days,4.3,0
+ORD-10477,2026-02-06, pune , Electronics ,app,35,7,27.9,missing,1,5.0,0
+ORD-10164,26-Jun-2025,Jaipur,Electronics,Web,32,2,30.4,3195.64,3,3.7,0
+ORD-11345,2025-05-08,Delhi,Home & Kitchen,Web,61,5,5.6,3867.93,3,3.2,0
+ORD-10093,2024-11-04,Mumbai,Apparel,App,53,2,1.9,1701.91,5,8.5,0
+ORD-10473,18-Jun-2026,Bengaluru,Electronics,APP,51,6,0.7,12076.95,5,3.7,0
+ORD-10197,22-Aug-2025,Jaipur,Home & Kitchen,Web,45,999,4.4,"₹4,273.47",3,5.0,0
+ORD-10185,10/03/2026,Pune,Apparel,Web,42,6,26.2,INR 2248.5,5,5.0,
+ORD-11053,2025-99-99,Hyderabad,Sports,App,,6,32.6,3493.56,1,4.6,0
+ORD-10421,25-Feb-2024,Surat,Apparel,APP,27,5.0,30.6,1971.61,2,,1
+ORD-10451,2025-01-24,Delhi,Home and Kitchen,WEB,28,3,7.4,3345.03,4,3.3,0
+ORD-10256,2025-12-27,Ahmedabad,Apparel,app,37,7,18.8,2766.21,3,4.3,0
+ORD-10135,,Bengaluru,Apparel,Web,42,5,21.2,2031.96,3,4.6,0
+ORD-10036,2024-12-05,Surat,Apparel,App,25,5,30.9,1879.62,1,5.0,0
+ORD-11298,2025-02-12,Hyderabad,Apparel,App,43,3.0,7.8,2085.14,5,4.4,0
+ORD-11219,11/11/2026,Delhi,Apparel,App,28,7,29.3,2072.91,120,4.9,0
+ORD-10051,,Hyderabad,Home & Kitchen,App,38,7,14.3,5213.85,5,3.7,No
+ORD-11136,2026-06-12,Mumbai,Apparel,App,66,6,14.3,2687.2,4,3.8,0
+ORD-11431,2025-02-25,Pune, Electronics ,Website,66,2,9.6,4118.7,4,3.4,0
+ORD-10583,invalid_date,Hyderabad,Electronics,App,29,3,20.9,5593.8,3,4.6,No
+ORD-10866,2026-12-23,Mumbai,Apparel,App,33 yrs,2,2.1%,1485.78,7,3.7,1
+ORD-11155,10/05/2024,Jaipur,H&K,Web,64,2,16.6,"₹2,047.91",6,4.1,0
+ORD-11416,2026-02-12,Hyderabad,Beauty, Web ,,2,0.5,741.04,5,5.0,0
+ORD-11464,2026-04-22,Surat,electronics,App,46,7,6.4%,10231.9,4,3.9,0
+ORD-10505,28/09/2025,Ahmedabad,Apparel,App,46,,,999999.0,5,4.7,0
+ORD-10049,2024-03-18,Delhi,Apparel, Web ,32,6,24.9%,,2,4.9,0
+ORD-10341,2026-11-15,Pune,Beauty,App,31,6,31.9,"₹1,708.75",8,,
+ORD-10797,2026-07-14,Delhi,Electronics,App,20,4,3.5,7492.32,6 days,4.2,0
+ORD-10992,28/02/2026,Hyderabad,Apparel,Web,38,3,14.9,1222.76,5,,0
+ORD-10526,,Hyderabad,Beauty,App,39,two,3.1,1589.54,5,,0
+ORD-10452,2026-05-07,Surat,Electronics,web,52,3,,"₹5,318.92",6,8.5,0
+ORD-11312,2024-12-10,Ahmedabad,Beauty,APP,24,5,25.0,1529.82,4,4.2,0
+ORD-10682,2024-04-11,Jaipur, Apparel ,Web,25,3,11.5,1576.43,5,3.9,0
+ORD-10462,16-Sep-2024,Jaipur,Home & Kitchen,Web,26,4,3.6,3977.14,7,4.4,0
+ORD-10959,11/11/2025,Mumbai,Electronics,App,46,4,2.2,7820.18,3,4.0,0
+ORD-11030,invalid_date,Hyderabad,Apparel,Web,42,5,12.0,2538.51,1,,0
+ORD-11348,2024-06-07,Ahmedabad,Sports,app,36,3,6.4,3254.64,6,4.2,0
+ORD-10468,,Pune, Sports ,App,47,-2,23.0,4539.77,5,3.0,0
+ORD-10647,2026-02-15,Surat,Beauty,Web,28,5,9.8,1510.52,4,3.8,0
+ORD-11230,14/04/2024,Jaipur,Sports,Web,34,1.0,4.7,"₹1,311.17",,4.2,0
+ORD-10033,2024-07-25,Delhi,Home & Kitchen,Web,999,7,5.7,5799.31,5,4.3,0
+ORD-10416,2026-03-05,Hyderabad,Home & Kitchen,web,41,two,6.4,4376.17,3,4.6,0
+ORD-10809,08-Jun-2026,Pune,Home & Kitchen,Web,20,0,2.3,3927.16,3,3.6,1
+ORD-10859,05/05/2026,Surat,ELECTRONICS,Web,69,1,28.9,2288.55,4,5.0,0
+ORD-10247,2025-11-28,Pune,Electronics,Web,69,5.0,33.3,6825.92,3,4.2,No
+ORD-10937,TBD,Jaipur,Electronics,App,55 yrs,5,28.4,6297.31,3,5.0,0
+ORD-10912,2025-03-22,Hyderabad,Electronics,Website,61,4,9.3,7020.27,6,4.3,0
+ORD-10439,2025-08-04,Ahmedabad,Sports, Web ,56,1,22.4,965.62,1,5.0,0
+ORD-11403,2025-10-24, delhi ,apparel, Web ,45,2,12.3,1604.53,5 days,4.2,0
+ORD-11198,,HYDERABAD,Electronics,Web,,two,23.1,3292.57,0,4.5,0
+ORD-10216,2026-04-18, bengaluru ,Home & Kitchen,Web,40,3,9.5,2768.92,3,4.9,0
+ORD-10292,21/05/2024,Jaipur,Fitness,web,39,4,,1875.25,2,5.0,0
+ORD-11352,2025-11-18,Delhi,Home & Kitchen,App,,1,7.4%,1370.7,3,4.2,0
+ORD-10543,2025-08-10,Hyderabad,Home & Kitchen,Web,18,2,22.6,2315.97,2 days,3.7,0
+ORD-11172,invalid_date,Hyderabad,Sports,Web,34,,4.0,1960.38,1 days,4.3,0
+ORD-11190,2025-12-23,Pune,Electronics,App,31,6,11.7,499999.0,6,4.0,0
+ORD-11413,25/12/2024,Mumbai,Electronics,Web,62,2,0.8,"₹3,522.39",5,4.0,0
+ORD-10493,TBD,Bengaluru,Sports,App,68,1,15.6%,INR 1383.09,3,4.4,0
+ORD-11256,2025-01-09,AHMEDABAD,ELECTRONICS,App,54,1,4.5,3216.08,6,3.9,1
+ORD-10464,,Jaipur, Apparel ,app,56,7,32.0,,4,3.7,0
+ORD-10391,2025-08-18,New Delhi,Elec,Web,26,5,16.3,6826.83,2,5.0,0
+ORD-11372,2025-99-99,Mumbai,Beauty,Mobile App,68,6,1.6,2721.51,5,4.3/5,0
+ORD-10438,2024-04-09,Delhi,Clothing,Web,67,4,17.8,-1958.35,3,4.2,0
+ORD-11487,2025-04-13,Jaipur,apparel,App,48,0,-10,1061.25,4,4.9,1
+ORD-10582,14/01/2026,Surat,ELECTRONICS,App,,4,6.5,8848.72,4,3.7,0
+ORD-10392,2024-11-23, delhi ,Electronics,WEB,23,3,13.4,4984.03,5,4.1,0
+ORD-10860,2026-12-24,Delhi,Apparel,App,25,3,25.3,1118.36,6,,0
+ORD-10326,25/10/2026,Delhi,Apparel,App,,6,10.6,"₹3,324.84",3,5.0,0
+ORD-10226,10/04/2024,Mumbai,Home & Kitchen,Web,27,6.0,34.0,2553.77,4,3.9/5,0
+ORD-11315,2025-04-13,BLR,Fitness,App,2,5,16.3,3113.1,2,3.7,0
+ORD-10465,2026-04-18,Surat,Beauty, Web ,58,2,3.4,786.4,2,4.0,0
+ORD-10553,14-May-2024,"Surat, GJ",Electronics,Mobile App,59,4,28.4,5568.24,2 days,4.2/5,0
+ORD-10061,2026-12-15,Hyd,Apparel,Web,54,7,18.6,,4,,0
+ORD-11341,19-Oct-2024,Jaipur,Electronics,App,34,6,3.8,13212.79,3,,0
+ORD-10418,2024-06-03,Surat,Electronics,App,24,4,10.6,6912.16,3,4.5,0
+ORD-11161,2026-03-14,Mumbai,H&K,WEB,37,1,29.3,1603.41,7,2.9,1
+ORD-10708,23/08/2025,Hyderabad,Apparel,Website,49,,0.3,2831.58,6,4.3,0
+ORD-11415,2024-11-16,PUNE, Apparel ,App,27,2,23.9,499999.0,4,4.4,0
+ORD-10538,2024-09-18,Ahmedabad,Apparel,App,31,6,3.5,2466.78,3,4.0,0
+ORD-11284,2025-04-18,Jaipur,Home and Kitchen, App ,22,2,none,2550.08,3,5.0,0
+ORD-10155,2026-07-04,Mumbai,Electronics, App ,68,4,1.2,6710.15,3,4.3,0
+ORD-10796,24/05/2025,AHMEDABAD,Sports,App,48,7,,2689.57,0,4.1,0
+ORD-11275,2025-07-10,New Delhi,Electronics,App,999,,12.7,INR 12077.05,5,5.0,0
+ORD-11035,22-Jul-2025,Surat,BEAUTY,Web,35,6,20.2,1511.68,3,4.1,0
+ORD-11249,2025-05-12,Surat,Home & Kitchen,App,40,7,3.9,3830.0,4,4.5,0
+ORD-10082,13-Nov-2025,Pune,Sports,WEB,,999,14.6,INR 2945.48,4,,0
+ORD-10998,TBD,Mumbai,Beauty,Web,21,2,6.9,923.14,3,3.9,0
+ORD-10123,2025-05-04,Pune,Sports,App,37,7,11.7,3634.2,3,4.5,No
+ORD-10366,10-Jun-2025,Mumbai,Sports,Web,18,two,12.5,2994.34,4,3.9,0
+ORD-11104,2024-01-20,Mumbai,Sports,APP,66,3,10.8,NULL,3,3.8,No
+ORD-10861,2024-05-15,Delhi,Apparel,App,58,4,9.8,1867.64,3,4.8,0
+ORD-11296,2025-02-24,Bengaluru,Home & Kitchen,Web,63,2,5.3,2065.22,3,3.7,0
+ORD-10611,2026-11-15,Bengaluru,Sports,App,50,5,2.3,3317.76,5,4.3,No
+ORD-10348,2026-04-04,Delhi,Electronics,WEB,61,5,7.8,6959.42,7,-1.0,0
+ORD-11259,2026-10-04,Hyderabad,Home & Kitchen,App,62,1,15.0,1590.9,0,4.7,0
+ORD-11427,09/11/2026,Pune,Apparel,App,54,2,16.5%,992.83,4,3.9,0
+ORD-10166,15-Jan-2025,Ahmedabad,Electronics,web,58,5,7.3%,"₹7,525.46",4,,0
+ORD-10856,2025-07-19,Delhi,Home & Kitchen,Web,32 yrs,3,19.7,-2898.97,1,4.7,0
+ORD-11253,2026-03-08,Mumbai ,Beauty,App,63,7,none,1945.94,6,4.0,0
+ORD-10943,14/02/2026,Bengaluru,Clothing,Web,50,5,13.8,"₹2,159.57",4,3.4,Yes
+ORD-11493,2025-05-16,Ahmedabad, Sports ,App,23,6,27.0,2648.71,4,3.6,0
+ORD-10546,2026-09-21,JAIPUR,Apparel,Web,56,7,15.3,999999.0,3,3.3,0
+ORD-10204,2025-05-15, hyderabad , Electronics ,Web,24,4,30.7,4342.55,3,4.0,0
+ORD-11232,2024-06-03,JAIPUR,Beauty,App,,3,32.8,₹797.67,4,4.1,0
+ORD-10709,01-Oct-2026,Mumbai,Home & Kitchen,App,2,6,6.3,3655.85,3,4.2,0
+ORD-10906,2024-09-08, delhi ,Sports,Website,53,5,33.8,2196.36,4,4.2,0
+ORD-10913,2025-07-01,Delhi,Electronics,App,28,7,29.2,"₹10,066.44",3,4.1,0
+ORD-10605,2026-03-05,Bengaluru,Apparel,Web,-4,7,33.3,2180.17,3,4.9,0
+ORD-11449,2024-12-20,Bangalore,Apparel,Web,59,1,11.4,1085.57,6,4.6,0
+ORD-10186,2026-06-11,Surat,Beauty,APP,67,1,26.6,778.06,2,4.8,Yes
+ORD-10777,27/05/2025,Jaipur,Beauty,App,65,7,14.7,2428.34,3,3.9,1
+ORD-10544,2026-05-10,Jaipur, Electronics ,App,20,3,9.4,6533.26,2,4.9,0
+ORD-11333,03-Oct-2026,Bengaluru,Home & Kitchen ,App,32,2,11.3,3230.26,5,4.3,0
+ORD-10009,2026-06-09,Mumbai,Sports,APP,28 yrs,2,32.4,1430.19,5,3.1,0
+ORD-10010,11/04/2026,Hyderabad,Apparel,App,,2,12.6,1740.8,4 days,4.0,0
+ORD-10445,2026-07-22,bengaluru,Home & Kitchen, WEB ,49,2,150,750000.0,5,3.5,0
+ORD-11194,24/06/2026,Mumbai,Clothing,Web,46,0,7.0,2739.04,4,3.3,0
+ORD-10721,2025-02-10, jaipur ,Apparel,APP,63,4,,1607.7,5,4.1,0
+ORD-10630,06-Jul-2026,Bengaluru,Electronics,App,48,7,8.5,12780.45,5,3.8,0
+ORD-11039,2026-08-13,Delhi,Apparel,Web,32,1,,1156.85,1,5.0,1
+ORD-10746,invalid_date,Ahmedabad,Apparel,Mobile App,33 yrs,7,25.6,2296.17,6,4.7,0
+ORD-11327,N/A,Hyderabad,Home & Kitchen,Mobile App,,1,27.2,1518.57,4,3.4,0
+ORD-10972,2025-06-17,Delhi,Apparel,WEB,53,3,29.1,1290.62,4,4.5,0
+ORD-10555,,Jaipur,Sports,Web,56,1,1.6,"₹1,755.49",1,4.9,0
+ORD-10289,03/05/2024,Delhi,Apparel,Web,39,6,-10,,3,3.5,0
+ORD-10728,13/05/2026,Bengaluru,home & kitchen,Web,47,4,,2673.87,5,4.3,0
+ORD-10427,2025-09-02, bengaluru ,Apparel,App,28,,14.7,,5,3.5,0
+ORD-10561,2026-08-02,Mumbai,Apparel,App,,4,23.7,2037.6,3,4.7,0
+ORD-10793,2025-06-28,Ahmedabad,Fitness,Web,64,7,,3262.97,1 days,4.7/5,0
+ORD-11170,,Ahmedabad,Electronics, App ,46,,32.5,499999.0,1,5.0,0
+ORD-11052,24-Apr-2026,Mumbai, Apparel ,Web,34,2,-10,"₹1,733.45",4,5.0,0
+ORD-11492,2025-04-19,Delhi,Electronics,App,53,2,,"₹4,806.03",2 days,4.1,0
+ORD-10763,2025-99-99,Jaipur,Cosmetics,App,63,5,none,1258.49,4,3.6,0
+ORD-10121,2025-01-17,Ahmedabad,Beauty, App ,63,5,0.4,499999.0,4,5.0,0
+ORD-10656,03/02/2024,Ahmedabad,Cosmetics,Mobile App,31,2,21.4,869.14,5,4.0,0
+ORD-11164,2025-09-09,AHMEDABAD,Beauty,App,42,5,0.5,2245.95,4,3.0,0
+ORD-10767,invalid_date,New Delhi,Cosmetics,App,29,5,none,1660.2,6,4.2,0
+ORD-10151,15-May-2025,Surat,Beauty,Web,,6,26.2,1543.76,5,4.0,0
+ORD-11213,2026-10-08,Surat,Sports,Web,33,3,20.4,2533.09,4,8.5,0
+ORD-10112,2026-05-01,JAIPUR,Home & Kitchen,App,52,3,16.6,"₹1,800.32",3,3.9,0
+ORD-10833,2025-11-22,Surat,Beauty,APP,37,,1.7,1197.28,4,4.5,0
+ORD-11153,2024-03-18,"Surat, GJ",Beauty,App,43,4.0,19.1,1159.34,3,3.6,1
+ORD-10423,14/11/2024,surat,Apparel,web,39,7,27.7%,"₹2,458.38",0,3.2,0
+ORD-10872,2024-07-19,Surat,Sports,Web,65,-2,25.2,2330.79,,4.6,0
+ORD-10914,18-Dec-2026,Jaipur,Electronics,Web,44,1,15.6,3374.72,3 days,4.3,0
+ORD-10918,16/05/2026,Delhi,Sports,Web,25,4,28.8,"₹2,604.52",3,3.4,1
+ORD-11405,17-Feb-2026,BLR,Beauty,APP,63,1,19.3,1010.76,,4.8,0
+ORD-10130,2025-07-19,Hyderabad,Home & Kitchen, Web ,47,1,21.1,"₹1,375.58",4,5.0/5,0
+ORD-10461,08/04/2026,BLR, Electronics ,Website,33,1,11.3,3972.22,3,4.5,0
+ORD-11041,11/08/2025,Ahmedabad,Electronics,Web,22,5,7.2,7542.14,3,4.4,No
+ORD-10850,2026-03-05,Pune,Beauty,App,21,5,18.3,1063.8,2,4.7,0
+ORD-10133,2026-01-01,Surat,Apparel,app,56,3,6.8,INR 1958.18,5,3.7,0
+ORD-10000,05-Feb-2025,Surat,SPORTS,App,2,6.0,3.1,4317.89,2,,0
+ORD-11139,08/06/2024,Mumbai,Electronics,Web,51,3,11.3,5046.28,3,3.5,No
+ORD-11261,,MUMBAI,Electronics,App,49,7,33.5,7456.17,120,4.3,0
+ORD-11502,2024-08-04,Ahmedabad,Apparel,APP,59,3,12.2,1532.71,5,4.2,0
+ORD-11251,2024-11-04,Hyd,Home & Kitchen,Web,26,3,22.8,1964.47,4,3.3,0
+ORD-10699,2026-01-19,AHMEDABAD,Beauty,web,60,6,19.2%,1820.93,3,4.3,0
+ORD-10127,2026-04-27,Delhi,Electronics,App,57,3,22.1,5464.05,5,3.5/5,1
+ORD-11043,N/A,Bengaluru,Apparel,App,47,4,34.6,1282.07,5,3.5,0
+ORD-11050,26/01/2024, surat ,beauty,Web,36,5,16.0,"₹1,587.33",4,4.8,0
+ORD-11358,19/09/2025,Bombay,Apparel,Web,63,4,6.6,2559.55,2,4.6,0
+ORD-10411,19-Jun-2025,Mumbai,Sports,App,57,7,30.4,2402.97,6,4.9,0
+ORD-10322,2024-08-12,Delhi,Apparel,App,51,7,9.1,2961.25,4 days,4.2,0
+ORD-10001,24-Jul-2026,Hyderabad, Electronics ,App,-4,2,,4277.31,5,3.7/5,0
+ORD-10111,26/12/2026,New Delhi,Electronics, Web ,65,2,,3566.56,3,4.8/5,0
+ORD-10435,24-Jul-2026,Jaipur,Apparel,App,41,3,9.5,2389.83,4 days,4.7,No
+ORD-10956,21/06/2024, ahmedabad,Electronics,Web,,1,8.3,2397.07,1 days,4.7,No
+ORD-10183,2026-06-09,Pune,Apparel,App,62,3,1.5,"₹1,939.31",7,4.2,0
+ORD-11064,03/12/2026,Ahmedabad,Electronics,App,23,7,23.9,missing,5,3.9,0
+ORD-10306,23/07/2024,Hyderabad,electronics,App,57,4,11.9,5771.22,3,4.7,0
+ORD-10729,2025-10-09,Hyderabad,Beauty,app,34,4,12.3,1731.16,1,4.4,0
+ORD-11009,10-Nov-2024, mumbai,Home & Kitchen,Web,37,6,7.3%,4140.34,6,4.2,0
+ORD-10549,2024-04-23,Ahmedabad,Beauty,App,53,5,9.7,1993.32,5,4.6,0
+ORD-10969,2024-12-20,Delhi,Home & Kitchen ,App,53 yrs,999,10.7,3345.8,1,5.0,1
+ORD-10110,2025-07-05,PUNE,Apparel,Web,-4,6,30.0,1816.72,4,4.5,0
+ORD-11224,,Surat, Electronics ,Web,,3,17.5,6474.86,4,3.9,1
+ORD-10888,2026-05-07,Delhi,H&K,App,24,7,28.7,3899.64,5,4.5,0
+ORD-11191,2026-05-05, hyderabad ,Sports,APP,56,7.0,11.1,4790.13,5,,0
+ORD-10915,2026-11-28,Amdavad,Apparel, App ,62,1,none,1346.82,2,,0
+ORD-11269,26-Jul-2025,Bengaluru,Home and Kitchen,App,22,3,6.2,3062.76,1,5.0,0
+ORD-10926,,Hyderabad,Home & Kitchen,Mobile App,57,1,19.5,1514.4,3,,0
+ORD-10745,13-Jun-2024, jaipur ,apparel,Web,63,6,22.7%,2276.78,4,4.2,0
+ORD-10775,2024-11-08,Jaipur,Beauty,App,61,1,17.6,880.35,5,5.0,0
+ORD-11060,21-Oct-2025,Jaipur,Electronics,Web,31,4,27.1,499999.0,7,4.1,0
+ORD-11440,2026-12-04,Jaipur,Apparel,web,38,4,5.5,1799.97,4,,0
+ORD-10577,2024-02-22,Bengaluru,Sports,App,31,3,13.6,2645.71,,5.0,1
+ORD-10263,2026-05-05,Hyderabad,Electronics,Web,57,2,21.1,4182.34,4,3.0,0
+ORD-10302,21/03/2024,Delhi,Electronics,Web,21,3,26.8,"₹5,175.18",6,3.1,No
+ORD-10927,2026-03-26,surat,Sports,Web,34,3,27.0,1823.17,2,5.0,0
+ORD-11196,14-Aug-2024,Bengaluru,Home & Kitchen,app,19,-2,17.2,4930.8,5,4.6,0
+ORD-10149,2024-11-19,Pune,Electronics,Web,38,3,11.0,5932.19,5,3.8,0
+ORD-11108,2025-04-23,Hyderabad,Beauty,web,38,5,25.9,1217.82,,3.7,1
+ORD-10071,2026-03-16,Delhi,Electronics, App ,55,5,29.1,6359.69,4,4.0,0
+ORD-10455,2025-12-24,PUNE,Apparel,App,999,2,3.9,,5,3.2,0
+ORD-10089,02/08/2026,Bengaluru,Apparel,Web,47,6,24.4,2240.14,4,4.2,0
+ORD-10117,09-Jun-2025,Surat,Apparel,Web,39,,25.0,2387.3,3,4.4,0
+ORD-10321,2024-06-02,Mumbai,Apparel,App,32 yrs,5,1.7,2730.2,6,4.3,1
+ORD-11389,2025-01-27,surat,Home & Kitchen,APP,46 yrs,4,8.6,3614.2,4,3.8,0
+ORD-10459,2024-10-26,Hyderabad,Electronics,Mobile App,,,25.2%,5513.64,3,3.4,0
+ORD-11081,2025-03-24,Jaipur,H&K,App,20,4,21.5,"₹3,074.39",0,4.3,0
+ORD-11149,2025-07-27, ahmedabad,beauty,App,,5.0,2.7,999999.0,3,3.6,1
+ORD-10241,2025-07-27,Jaipur, Electronics ,Web,32 yrs,6,29.4,499999.0,4 days,5.0,0
+ORD-10698,2025-03-11,Delhi,sports,App,34,7,13.7,"₹3,119.57",0,5.0,0
+ORD-10841,, hyderabad ,Apparel,App,28,4,18.1,2140.87,1,5.0,No
+ORD-11133,06/02/2024,Pune,Beauty,App,45,7,10.3,2597.35,5,5.0,0
+ORD-10702,2025-11-21,Surat,Electronics,app,44,1,3.3%,-4154.8,7,3.8/5,0
+ORD-11193,2025-06-18,Amdavad,Sports,App,34,4,21.5,2746.1,5,5.0,0
+ORD-10584,2024-03-09,Mumbai,Beauty,App,19,4,-10,1132.49,6,4.1,No
+ORD-10979,09-Jan-2025,Hyderabad,Electronics,APP,36,4,3.6,8075.31,5,4.2,0
+ORD-10692,02-Mar-2025,Pune,Electronics,Web,50,3,19.3,5115.37,3,,0
+ORD-10270,15-Nov-2025,Surat,Sports,App,51,7,6.2%,INR 4438.45,4,5.0,0
+ORD-10595,invalid_date,Ahmedabad,Elec,Web,50,3,,4341.96,2,4.5,0
+ORD-10785,2025-08-28,Surat,Apparel, App ,47 yrs,7,16.7,-2868.64,4 days,4.0,0
+ORD-10496,,SURAT,electronics,App,66,,31.7,4925.16,4,4.2,0
+ORD-10220,09-Jan-2026,PUNE,Apparel,App,30,7,5.1,4058.49,5 days,4.9,0
+ORD-11331,05-Jun-2025, surat ,Electronics,App,54,6,11.6,missing,,4.4,0
+ORD-10877,19-May-2024, jaipur ,beauty,Mobile App,,2,13.0,1024.9,-3,5.0,1
+ORD-10920,2026-06-14, pune ,Sports,Web,38,1,,1185.64,4,4.8,0
+ORD-11290,2024-03-04,Bengaluru,Home & Kitchen,App,,6,5.2,5013.9,7,3.4,0
+ORD-10984,2024-02-26,Ahmedabad,sports,Web,47,1,0.6,INR 1195.48,5,3.1,0
+ORD-11205,2026-11-03,Mumbai ,Apparel, Web ,27,7,150,2392.05,,3.6,0
+ORD-10312,2024-02-26,Mumbai,Apparel,web,43,6,13.4,2278.38,2,5.0,0
+ORD-11273,04-Mar-2025,Hyderabad,Beauty, App ,24,5,35.0,1245.0,2,4.8,0
+ORD-10507,09-Jul-2025, mumbai,Home & Kitchen,Web,60,7,13.8,4006.48,4,4.0,1
+ORD-10393,2025-02-20,Delhi, Apparel , Web ,56,1,23.2,-867.08,2,4.8,0
+ORD-10409,28/12/2024,Pune,Electronics,App,30 yrs,7,22.4,8622.01,3,5.0,1
+ORD-10677,,Delhi,Clothing,app,69,6,2.6,3242.24,2,5.0,No
+ORD-10952,2024-08-10,Jaipur,Sports,app,39 yrs,5,8.5,2818.15,2,4.9,0
+ORD-11490,14-Jul-2026,Mumbai,Home & Kitchen,Web,47,7.0,34.9,3198.42,5,4.6/5,0
+ORD-10328,2025-01-01,Ahmedabad,Sports,Web,30,1,3.2,1641.98,120,4.3,0
+ORD-11036,25-Dec-2024,Mumbai,Electronics,Web,53,3,,5402.01,4,4.1,0
+ORD-10085,2025-12-06,surat,Apparel,app,37 yrs,7,25.8,2297.79,4,4.4,0
+ORD-10083,2024-08-13,Pune,Sports,Web,35,2,33.6,-1190.37,4,4.2,0
+ORD-10206,08/03/2024,New Delhi,Beauty,APP,52,4,34.3,809.75,3,4.2,0
+ORD-10103,2025-07-25,Bengaluru,Beauty,Web,19,5,8.9%,1718.03,3,5.0,0
+ORD-10734,N/A,Pune,Cosmetics,App,58,3,18.0%,1053.51,5,3.9,
+ORD-10694,2025-12-19, jaipur ,Home & Kitchen ,Web,58,7,150,4473.7,,4.9,0
+ORD-10497,19/03/2026,BLR,Beauty,Web,44,4,8.9,1141.15,5,4.5,0
+ORD-10327,, jaipur ,beauty,APP,42,2,28.7,866.07,6,,1
+ORD-10707,19/10/2024,Pune,apparel,App,37,7,34.8,2466.37,4,4.8,0
+ORD-10660,2024-04-02,Hyderabad,Electronics,Web,55,4,8.9,7157.98,4,4.5,0
+ORD-10346,2025-08-04,"Surat, GJ",Apparel,Mobile App,48,2,,999.6,5,4.5,0
+ORD-10210,2025-07-19,Surat,Elec,App,-4,6,12.7,8061.23,6,3.4,1
+ORD-10567,21-May-2025,Ahmedabad,Electronics,App,32,5.0,29.4,5618.89,4,3.7,0
+ORD-10142,24/11/2024,Bengaluru,Electronics,App,52,3,2.9,"₹4,595.56",5,3.8,1
+ORD-10514,2026-04-12,Bengaluru,Electronics,Web,69,7,23.5,9311.16,,N/A,0
+ORD-11028,2024-12-17, bengaluru ,Sports,App,63,1,21.2,1383.64,3,5.0,0
+ORD-11068,09-Feb-2025,Bengaluru,Beauty,App,26,2,12.6,830.31,1,5.0,0
+ORD-10864,2024-02-07,Delhi,Apparel,Web,30,2,,1352.94,5,3.4,0
+ORD-10891,,Delhi, Beauty ,App,-4,4,33.2,816.99,5,4.3,0
+ORD-10814,N/A,Ahmedabad,Apparel,Web,61,2,,1218.62,3,,0
+ORD-11489,20/07/2026,Surat,Home & Kitchen ,App,34 yrs,5,0.5,5866.38,2,0.0,0
+ORD-10563,2026-04-22,Jaipur,Home & Kitchen,App,34,7,27.9,3321.86,4,,0
+ORD-11127,2024-10-02,Delhi,Apparel,Web,36,7,4.2,3091.61,1,5.0,0
+ORD-10371,27-Mar-2026,Pune,Home & Kitchen,Web,38,,22.6%,4586.26,3,,0
+ORD-11011,2025-04-06,Mumbai,Electronics,app,50,1,2.6,4025.65,4,3.7,0
+ORD-10890,24/09/2026,Jaipur,Clothing,App,42,4,150,2844.16,3,4.1,0
+ORD-11291,2024-03-10,Bengaluru,Beauty,Mobile App,25,1,24.8,716.22,4,4.5,0
+ORD-10683,12/01/2025,Bengaluru,Electronics,Web,35,5,16.0,7421.56,4,8.5,0
+ORD-10632,,Mumbai,sports, App ,34,7,23.8,2964.99,4,N/A,No
+ORD-10194,2026-04-20,Jaipur,Apparel,App,28,2,31.6%,1134.92,4,4.6/5,No
+ORD-10513,2024-12-26,BLR,Electronics,App,26 yrs,,32.3%,4893.59,-3,4.0,1
+ORD-10209,28-Jul-2025,Hyderabad,Electronics,App,69,2,8.5,5715.94,3,4.2,0
+ORD-11000,2025-01-07,Delhi,Electronics,Web,56,2,27.6,3829.05,0,4.2,0
+ORD-10635,2026-02-27, jaipur ,Electronics,Web,-4,7,30.9,6557.68,5,4.3,1
+ORD-11288,2025-01-26,Bombay,Electronics,Web,19,0,15.5,9420.25,5,4.1,0
+ORD-10087,13-Feb-2026,Pune,Apparel,App,41,1,19.3,1177.76,3,3.8,No
+ORD-11236,2026-06-17,Bengaluru,Electronics,App,59,6,7.4,,7,4.6,0
+ORD-10909,26/08/2025,Surat,Sports,Web,44,4,26.4,2437.9,3,4.4,0
+ORD-10190,25/01/2025,Mumbai,APPAREL,Web,57,2,,1395.44,2,5.0,0
+ORD-10178,2025-05-22,Jaipur, Electronics ,Mobile App,53,1,12.9,3996.75,5,4.3,0
+ORD-10556,,Pune,Electronics,Web,26,7,11.0,10307.69,5,4.1,0
+ORD-11189,2024-10-11,Mumbai,Apparel,App,45,3.0,34.0,1259.0,4,3.6,0
+ORD-10181,2025-04-12, ahmedabad,BEAUTY,WEB,140,1,30.1%,649.64,2,4.7,0
+ORD-11169,12/09/2025,Pune,Sports,Web,20,5,25.6,2800.28,6,3.5,0
+ORD-10744,2025-05-26,Ahmedabad,Home & Kitchen,App,61,3,6.0,3766.21,6,4.3,0
+ORD-11128,2024-03-23,Jaipur,ELECTRONICS,App,68,3,33.8,4539.46,2,4.6,0
+ORD-11159,2025-10-08,Bengaluru,Sports,Web,49,3,13.4,2045.19,1,5.0,0
+ORD-11097,26/06/2025,Hyderabad,Electronics,APP,30,5,,8316.8,4,3.9,0
+ORD-10511,2026-12-02,Pune,Home & Kitchen,App,,5,23.8,4155.73,5,4.2,No
+ORD-11313,2025-09-17,Pune,Beauty,App,56,7,32.1,NULL,4,4.0,0
+ORD-10471,09/08/2025,Surat, Apparel ,App,57,6,3.3,2507.1,3,4.6,0
+ORD-10398,invalid_date,HYDERABAD,Home and Kitchen,App,52,6,20.2,4827.86,2,8.5,0
+ORD-10035,05-Jul-2026,Mumbai,Home & Kitchen,App,,3,32.1,2081.41,,4.6,0
+ORD-10205,24/04/2024,Ahmedabad,Electronics,App,28,1,9.2,3597.2,4,5.0,0
+ORD-10608,12-Jun-2024, jaipur ,Electronics,Web,60,5,11.1,6147.11,3 days,4.7,0
+ORD-11357,2025-04-21,Hyderabad,Electronics,Web,65,4,9.3,5920.7,2,4.7,0
+ORD-11174,2026-12-20,Pune,Sports,App,-4,1,,₹990.30,1,5.0,0
+ORD-11067,26/11/2026,Bengaluru,Home & Kitchen,App,56,0,5.5,5414.72,4,4.2,0
+ORD-10429,2026-10-10,New Delhi,Apparel,App,27,,26.9,499999.0,,4.2,0
+ORD-11303,19/10/2024,AHMEDABAD,Home & Kitchen,web,20,5,33.4,3133.45,4,4.7,0
+ORD-10228,2026-09-09,Pune,Electronics,Web,27,2,27.8,INR 3891.24,0,3.3,0
+ORD-11003,2024-04-27,Surat,Beauty,APP,24,3,12.5,1316.48,4,3.7,
+ORD-11029,2026-03-26,surat, Sports ,App,20,1,2.9,1858.55,4,4.1,1
+ORD-10823,14-Jan-2026,Pune,H&K,Web,54,7,5.8,4604.82,4,5.0,0
+ORD-11236,2026-06-17,bengaluru,Electronics,APP,59,6,7.4,,7,4.6,0
+ORD-10727,16/10/2026,BENGALURU,Apparel,App,36,3,,2184.03,,4.4,0
+ORD-10318,2026-05-20,Pune,Electronics,App,49,2,6.4,4475.04,1,5.0,No
+ORD-10629,2024-11-14,AHMEDABAD,Apparel,app,50,3,8.7,"₹2,077.62",4,4.6,0
+ORD-10925,22/06/2025,Jaipur,Home & Kitchen,App,,1,0.7,1770.37,5,3.9,0
+ORD-10893,,Surat,Elec,Web,50,1,21.6,3482.93,5,3.6,0
+ORD-11019,2026-12-15,Hyderabad,Electronics,App,43,999,30.3,8013.91,3,4.5,0
+ORD-11455,16/03/2024,Hyderabad,Electronics,App,27,6,33.0,7030.97,5,3.8,0
+ORD-10034,18/09/2026,HYDERABAD,Sports,App,55,5,17.3,3657.7,4,4.1,0
+ORD-10075,08/01/2025, jaipur ,Beauty,App,55,7,5.5,-2093.23,5,,0
+ORD-10173,01/02/2024, jaipur ,Apparel,Web,52,5,9.0,750000.0,4,4.5,0
+ORD-11442,23-Oct-2025,Surat,APPAREL,App,25,2,18.8,1370.21,3,4.4,0
+ORD-11075,11/04/2024,Delhi,Electronics,WEB,55,1,29.1,-2718.16,3,4.1,0
+ORD-11270,08/03/2026,Ahmedabad,Apparel,Web,64,2,,1083.45,4,4.0,0
+ORD-11401,2024-09-20,DELHI,Electronics,App,,,15.8%,3421.07,7,3.0,0
+ORD-11503,2026-07-20,Ahmedabad,Electronics,App,39,5,,INR 8959.35,3,4.6,0
+ORD-10747,2025-09-16,surat,Electronics,Web,45,4,9.3,INR 4828.96,3,4.4,0
+ORD-11458,2025-12-08,Jaipur,Sports,Web,69,5.0,20.2,2471.1,3,4.0,0
+ORD-10508,2026-10-18,Mumbai,Sports,Web,18,4,12.7,2561.01,2,4.9,0
+ORD-10710,2025-08-19,PUNE,Sports,App,25,6,5.9,2881.25,5,4.3,0
+ORD-11359,13-May-2025, hyderabad ,Electronics,web,,3,17.0%,5354.04,2,4.3,No
+ORD-10607,2025-99-99, delhi ,Beauty,Web,68,6,27.5%,1213.97,3,3.8,0
+ORD-10387,2024-05-13,Bengaluru,Beauty, App ,57,4,33.0,967.92,3,4.5,0
+ORD-11117,2026-12-12,SURAT,Home & Kitchen,App,42,6,21.0,3397.58,6,3.6,0
+ORD-11393,,BENGALURU,Apparel,App,35 yrs,3,150,1456.97,7,3.4,0
+ORD-10751,2024-06-25,Surat,electronics,App,18,7,28.6%,9381.39,5 days,4.5,1
+ORD-10911,02/11/2026,Hyderabad,Beauty,Mobile App,25,3,14.3,1213.26,,4.6,0
+ORD-10148,21/01/2025,Surat,Home and Kitchen,App,62,3,13.8,1991.99,3,4.3,0
+ORD-10753,27/12/2024, mumbai,Apparel,Web,69,2,30.4,1186.13,,3.9,0
+ORD-10402,17-Jan-2025,Jaipur,Home & Kitchen,App,38,4,none,2374.44,3,3.2,0
+ORD-10340,2024-01-28,Hyderabad,Apparel,app,52,2,33.6,-980.54,5,3.8,0
+ORD-11302,11/05/2025,"Surat, GJ",Electronics,App,34,4,,missing,5,3.0,0
+ORD-10987,2025-01-15, jaipur ,Home & Kitchen,Web,46,4,6.1,2629.67,3,4.6,0
+ORD-10200,01-Jun-2026,Jaipur,Electronics,App,28,3,30.8,4494.98,0,4.4,0
+ORD-11115,,Pune,Apparel,WEB,65,2,none,1576.47,3 days,2.9,0
+ORD-10732,21-Nov-2025,Ahmedabad,Sports,Web,32,4,13.2,INR 2876.85,,5.0,0
+ORD-10540,2024-03-03,Ahmedabad,Home & Kitchen,App,,1,32.2,1668.38,3,4.9,0
+ORD-10691,2025-10-09,Hyderabad, Sports ,App,43,3,10.7,"₹1,884.89",6,3.8,0
+ORD-10609,2024-09-27,Jaipur,Electronics,App,2,7,2.6,14398.28,3,4.7/5,0
+ORD-10262,, hyderabad ,Electronics,Web,41,3,8.5,5148.02,4,4.4,0
+ORD-10955,2024-11-26,DELHI,Apparel,App,47,1,11.1,1458.37,3,4.4,0
+ORD-10280,,Pune,Home & Kitchen,App,64,5,18.1,3560.8,6,4.5,
+ORD-10410,26/10/2026,Delhi,Cosmetics,Web,57,3,0.7%,1403.41,9,3.3,0
+ORD-10221,15-Sep-2024,ahmedabad,sports,WEB,52,1,27.8,"₹1,008.74",5,4.1,0
+ORD-11350,2024-01-24,Pune,Sports,App,66,two,30.0,2442.66,1,4.7,No
+ORD-11237,2024-01-25, pune ,Cosmetics,App,18,6,26.1,-1940.75,1,0.0,0
+ORD-10687,2024-10-24, hyderabad ,Apparel,App,61,1,3.7,1352.75,3,5.0,0
+ORD-10335,2026-04-12,Jaipur,Home & Kitchen,Web,65,5,9.0,3855.96,4,4.0,0
+ORD-10642,05-Dec-2024,Hyderabad,Apparel,Web,25,5,,-2051.55,3,4.8,0
+ORD-10314,2025-02-11,Delhi,Apparel,App,36 yrs,5,6.3,3286.1,5,-1.0,0
+ORD-10782,05/05/2026,Bengaluru, Electronics ,Web,59,7,24.2,"₹9,777.00",5 days,2.9,0
+ORD-11243,07/05/2024, pune ,Sports,Web,61,1,20.0,,4,4.0,0
+ORD-11412,2025-06-22,Mumbai ,home & kitchen, App ,32,2,7.4,2870.35,2 days,4.9,0
+ORD-11508,11/02/2025, hyderabad ,Beauty,app,2,3,1.4,1461.82,120,5.0,0
+ORD-11371,05/08/2025,Ahmedabad,ELECTRONICS,Mobile App,64,7,19.0,9938.96,120,3.1,0
+ORD-10092,2025-04-07,Pune,Beauty,Web,,5,18.4,,,4.5,0
+ORD-10834,02/11/2025,Pune,Home & Kitchen,App,57,1,21.9,1970.31,2,4.1,0
+ORD-10592,2025-12-17,PUNE,Electronics,Web,18,7,6.6,4982.33,6,4.5,0
+ORD-11391,27-Feb-2024,JAIPUR,Beauty,Web,54,1,0.0,840.63,2,5.0/5,0
+ORD-10394,2024-06-03,Mumbai,Beauty,App,34,5,13.3,1735.17,,3.9,0
+ORD-11362,2025-08-15,Delhi,Home & Kitchen,App,32,0,14.5,3191.55,5,3.3,No
+ORD-11069,05-Apr-2024,Hyderabad,Home & Kitchen,App,59 yrs,6,,4052.4,4,4.9,0
+ORD-10575,01-Sep-2025,Delhi,Cosmetics,Web,55,7,3.3,1740.92,3,4.7,0
+ORD-10573,2025-10-13,Mumbai,Electronics,App,45,4,26.8,6273.51,3,3.3,0
+ORD-11453,2026-04-19,Hyderabad,Beauty,Mobile App,20,1,4.1,978.03,6,3.4,0
+ORD-10735,28/01/2026,Hyderabad,Home & Kitchen,WEB,23,3,21.0,2104.36,5,4.0,0
+ORD-11407,2026-09-19,Surat,Apparel,App,57,6,24.6,2960.13,1,4.3,0
+ORD-10279,2024-08-05,Jaipur, Sports ,Web,65,1,25.3,1193.02,6,8.5,0
+ORD-10337,2024-05-15,Pune,APPAREL,Web,37,1,25.4,899.73,5,4.5,No
+ORD-10227,03-Aug-2024,PUNE,Beauty, App ,-4,6,11.6,2150.06,4,3.4,1
+ORD-10008,2025-05-23,Hyderabad, Sports ,App,46,3,6.1,2245.7,120,4.0/5,No
+ORD-11109,2025-04-28,AHMEDABAD,APPAREL,App,28 yrs,3,24.5,1554.36,6,3.4,0
+ORD-11363,2025-09-09,Surat,Electronics,App,0,4,7.7,7934.48,4,3.8,0
+ORD-11238,2025-01-14,Delhi,Beauty,Web,29,5,1.6,1397.83,3,5.0/5,0
+ORD-10068,2024-01-10,Bengaluru,ELECTRONICS,App,32,3,2.9,499999.0,3,,0
+ORD-11441,2024-01-12,Bengaluru,Home & Kitchen,App,63,5,25.5,3484.51,4,4.7,0
+ORD-11120,2025-04-21,Hyderabad,Home & Kitchen,Web,38,1,18.4,1280.06,6,4.7,0
+ORD-11145,05-Jul-2025, pune ,Beauty,App,24,2,30.6,715.77,5,3.5,0
+ORD-11180,2025-02-09,Hyderabad,Home & Kitchen,App,29,1,26.2,2170.73,4,2.9,No
+ORD-11365,2025-04-26,Hyderabad,BEAUTY,App,68,6,0.4,NULL,120,,0
+ORD-11262,2025-10-03,Pune,Electronics,App,20,3,0.7,6848.34,4,4.5/5,0
+ORD-10024,2025-08-23,New Delhi,Beauty,App,55,4,21.4,870.79,6,3.5/5,0
+ORD-10633,2025-05-04,Hyd,Beauty,Mobile App,19,6,26.0,-1691.32,0,4.0,0
+ORD-10470,27/04/2025,Bengaluru,electronics,Web,67,1.0,none,3215.84,3,3.5/5,0
+ORD-10557,invalid_date, delhi ,Home & Kitchen ,Web,63,2,22.3,1772.68,5 days,3.6,0
+ORD-10293,2026-07-19,Bengaluru,Home & Kitchen,Web,56,7,9.1%,4538.19,5,4.6,Yes
+ORD-10772,2025-07-16,Delhi,Electronics,Web,0,4,150,4223.41,4 days,4.2,0
+ORD-11497,12-Feb-2026,Jaipur,Electronics,web,,3,31.1,2689.48,6,3.9,0
+ORD-11188,,Hyderabad,Sports, App ,69,7.0,31.3,2721.1,4,3.2,0
+ORD-11022,2025-08-20,JAIPUR,Home & Kitchen,App,39,2,25.7,INR 1540.74,2,5.0,0
+ORD-10120,invalid_date,Jaipur,BEAUTY,Web,59,2,none,833.68,,4.6,0
+ORD-10905,2026-01-02,Bengaluru,Apparel,Web,56,3,,"₹1,448.01",2,4.6,0
+ORD-10510,2024-12-12,Ahmedabad,Home & Kitchen,App,,1,12.2,1876.29,7,3.3,0
+ORD-10179,16/05/2024,Mumbai,Apparel,App,42,2,19.5,1283.92,5,3.7,0
+ORD-11093,2024-10-15,Pune,Home & Kitchen,App,44 yrs,5,33.6,3569.39,5 days,3.7,0
+ORD-11183,2024-06-20,Delhi,Electronics,App,46,6,7.0,"₹10,411.79",4,3.4,0
+ORD-10815,15-May-2025, ahmedabad,Sports,Web,,5,0.7,3836.23,6,4.3,0
+ORD-10269,24-Mar-2024,Delhi,apparel,Web,46,2,13.3,1410.94,4,3.5,0
+ORD-10863,2026-08-05,BLR,Electronics,Web,61,7,13.3,7667.68,2,4.4,0
+ORD-11082,2026-10-28,JAIPUR,electronics,App,60,3.0,3.4,5624.03,3,4.6,0
+ORD-11208,2026-06-13,Ahmedabad,Electronics,App,62,3,28.5,4362.46,2,4.8,0
+ORD-11382,2026-04-26,Surat,Beauty,Mobile App,32,1,25.1,-594.02,2,3.7,
+ORD-10380,23-Sep-2025,Mumbai ,Beauty,Web,63,7,4.4,1934.97,120,-1.0,No
+ORD-10604,15-Sep-2024,Surat,Electronics,Web,41,6,,7473.68,4,4.2,0
+ORD-11297,06/11/2026,Pune,Home & Kitchen, App ,25,-2,8.3,3368.33,4,,0
+ORD-11378,,Amdavad,APPAREL,Website,38,7,2.3,2979.32,5,4.0,1
+ORD-10550,,Jaipur,apparel,Web,21,6,28.5,1711.32,4,4.0,0
+ORD-11171,2025-04-07,JAIPUR,Apparel,Web,23,6,16.9,INR 2346.22,2 days,4.8,0
+ORD-10251,TBD,Pune,Apparel,Web,18,3,13.2,1405.35,4 days,4.1,0
+ORD-11465,04-Sep-2026,Bengaluru,Sports,App,41,6,32.1,750000.0,3,5.0,0
+ORD-10212,23/03/2025,Delhi,Electronics,web,26,3,0.3,6107.34,4,4.6,0
+ORD-11482,2025-07-28,"Surat, GJ",Home & Kitchen,Web,45,5,-10,3470.84,6,3.5,0
+ORD-10330,2025-10-08,Surat,ELECTRONICS,App,68,5,7.9,750000.0,5,4.1,0
+ORD-10432,2026-04-27,Jaipur,H&K,app,67,6,33.1,3882.06,,4.0,0
+ORD-10276,23/05/2024,Jaipur,Sports,APP,69,7,34.5,3136.44,5,4.7,0
+ORD-11406,2026-07-23,Ahmedabad,Sports,App,30,6.0,2.2%,4418.19,1 days,5.0,0
+ORD-10291,19/07/2026,Pune,Apparel,Mobile App,69,1,14.7%,1130.3,3,,0
+ORD-10901,2025-06-14,BENGALURU,Sports,App,46,2,29.3,1731.43,0,,0
+ORD-10448,2026-12-12,Delhi,Sports, App ,20,5,27.2,2547.21,,8.5,0
+ORD-11324,25/07/2024,Pune, Beauty ,App,43,1,24.8,-561.34,5,4.4,0
+ORD-11374,2025-04-05,Mumbai,Beauty,App,,5,27.7,"₹1,750.03",5,3.6,0
+ORD-10303,07/10/2025, bengaluru ,Beauty,Web,18,2,32.8,576.12,,5.0/5,0
+ORD-11353,09-Jul-2024,Bengaluru,Sports,Web,48,2,29.5,1237.78,6 days,3.4,0
+ORD-11479,2026-07-12,Pune,Electronics,App,42,1,12.3,3587.75,5,2.9,0
+ORD-10940,12-Mar-2024,Jaipur,Cosmetics,App,59,5,10.4,1422.02,4,3.8,0
+ORD-10067,N/A,Mumbai,Apparel,App,28,2,15.7,1386.73,6,4.1,0
+ORD-10019,2024-05-11,Pune,electronics,App,33,4,150,8026.95,5,3.3,0
+ORD-10324,2024-09-21,DELHI,Apparel,App,62,2,6.3,1788.33,5,4.3,0
+ORD-11445,2026-02-26,Hyd,Home & Kitchen,Web,37,5,11.3,4038.88,3,4.6,0
+ORD-10054,2026-12-12,Pune,Electronics,Website,51,3,,4934.07,5,4.7,0
+ORD-10963,2026-08-15,Ahmedabad,Home & Kitchen,Website,35,6,19.5,3462.88,5,4.5,0
+ORD-10931,2026-07-19,Hyderabad,Home & Kitchen,Web,20,3.0,21.9,2324.54,3,N/A,0
+ORD-10430,2026-11-14,Surat,Beauty,Mobile App,66,5,18.3,1522.06,3,4.8,0
+ORD-10150,27-Feb-2024,Bengaluru,Apparel,App,,7,0.6,2728.64,5,4.4,0
+ORD-11373,18/03/2026,Pune,Home & Kitchen,App,,3,,-2696.93,3,,
+ORD-11121,11-Apr-2024,Bengaluru, Apparel ,App,22,6,,2679.46,4,4.3,0
+ORD-11323,18/05/2026,Hyderabad, Beauty ,Web,25,5,12.0,499999.0,5,5.0,0
+ORD-11130,2024-01-12,Mumbai,Apparel,App,30,7,5.9,4617.79,,5.0,0
+ORD-10743,01-Mar-2026,Surat,Beauty,App,24,two,,1571.93,7,3.9,0
+ORD-10749,14/07/2024,PUNE,Apparel, App ,34,5,20.3,2542.97,3,4.2,1
+ORD-10755,21-Nov-2024,Surat,Home & Kitchen,Mobile App,,3,34.1,2722.92,4,4.4,No
+ORD-11048,2024-09-10,PUNE,Home & Kitchen,Web,69,6,17.9,-4422.64,5,4.1,0
+ORD-10811,2026-05-09,Mumbai,BEAUTY,App,38,4.0,34.4,1098.65,2,,0
+ORD-10661,2025-11-23,Hyderabad,Electronics,App,38,1,26.1,3540.11,7,3.6,
+ORD-11444,2025-02-11,Mumbai,Apparel,Mobile App,69,6,18.7,3372.65,1,4.6,0
+ORD-11106,26/04/2024, ahmedabad,Electronics,Web,48,2,5.2,4705.79,,4.8,0
+ORD-10255,2026-06-23,Bengaluru,Electronics, Web ,37,1,11.5,"₹3,368.53",4,3.6,0
+ORD-10934,2025-03-13, delhi ,Home & Kitchen,Web,69,7,31.9,2793.67,4,4.1,0
+ORD-10869,2026-02-14,Bengaluru,Home & Kitchen,App,,7,,4644.41,2,,0
+ORD-11459,2024-09-06,Pune, Apparel ,Web,50,3,0.5,2232.91,3,5.0,0
+ORD-10892,2026-07-18,JAIPUR,Beauty,App,32,7,10.9,2339.31,8,3.2,
+ORD-10873,03/03/2024,Ahmedabad,Home & Kitchen,Website,54,4,7.6,"₹3,265.07",3,3.9,Yes
+ORD-10613,2026-05-08,Delhi,Home & Kitchen,Website,50,3,10.5,2880.06,3,3.6,0
+ORD-11100,05/07/2025,Pune,Home & Kitchen,web,30,5,32.5%,2561.58,6,3.2,0
+ORD-10388,2025-99-99,Delhi,Apparel,Web,33,7,,,3,4.3,0
+ORD-10936,06-Jun-2024,Jaipur,Home & Kitchen,Web,44,2,10.2,"₹1,608.72",-3,8.5,0
+ORD-10406,12/12/2026,Mumbai,Sports,App,36,4,0.5,2800.22,5,3.9,0
+ORD-10794,invalid_date,Bengaluru,sports,Web,55,4.0,19.9,2138.54,4,3.7,0
+ORD-10715,2024-01-03,AHMEDABAD,Home & Kitchen,Web,47,3,,2385.7,5,2.9,0
+ORD-11134,2025-04-14,Delhi,Home & Kitchen,App,43,3,,3660.48,4,3.9,0
+ORD-11023,2026-01-08,Pune,Sports,web,68,two,9.4,1726.71,3,8.5,0
+ORD-11055,01/09/2025,Bengaluru,Beauty,App,31,3,30.2,773.58,2,4.4,0
+ORD-11383,2025-03-18,DELHI,Beauty,Web,62,7,5.3,INR 2750.21,2,4.3,0
+ORD-10246,2025-03-22,Delhi,Apparel, App ,61,2,,499999.0,5,3.3,0
+ORD-10145,04-Dec-2026,Jaipur,Electronics,App,39,1,13.8,3888.09,5,2.6,0
+ORD-11472,2025-02-15, pune ,home & kitchen,web,46,7.0,13.4,4714.06,1,4.8,1
+ORD-11152,2025-02-28,Pune,Beauty,APP,46,999,34.1,1698.86,2,5.0,1
+ORD-10400,2025-01-08,mumbai,Apparel,APP,39,7,34.5%,2194.49,4,4.1,0
+ORD-10622,N/A, hyderabad ,Apparel,App,,3,29.5,"₹1,412.10",4,4.2/5,0
+ORD-11142,12/02/2024,Mumbai,Electronics,App,42,3,6.8,6811.49,2,4.9,0
+ORD-10460,2026-03-14,Mumbai,APPAREL,APP,33,2,33.0,999999.0,2,4.1,0
+ORD-10486,2024-03-01,Pune,Sports,Web,20,7,30.7,3483.11,1,4.6,0
+ORD-11499,04-Sep-2026,Delhi,Beauty, App ,32,3.0,,1241.51,4,4.0,0
+ORD-10090,2024-06-27,Delhi,Home & Kitchen,Web,43,7,17.6,-4149.07,5,4.6,0
+ORD-11229,2024-04-06,Hyd, Electronics ,Web,,3,19.3%,6501.6,,-1.0,0
+ORD-10492,2025-06-17,Surat,Apparel,Web,66,4,20.3,"₹1,648.26",5,3.4,0
+ORD-10170,2026-02-11,Hyderabad,Electronics, App ,,1,33.2,3298.91,7,3.6,0
+ORD-10056,2025-02-04,Jaipur,Beauty,Web,26,7,16.5,1840.22,0,3.3,1
+ORD-10404,2026-01-16,PUNE,Apparel,Web,25,5,31.5,1955.04,4,3.4,0
+ORD-11265,20/12/2026,Hyderabad,Apparel,App,37,4,32.0%,-1851.37,3,4.1,0
+ORD-10599,2025-07-06, ahmedabad,Electronics,App,36,3,30.6,4778.87,5,3.4,0
+ORD-11015,23/03/2025,Jaipur,Apparel,App,48 yrs,3,34.0,1507.35,3 days,4.2,0
+ORD-10097,2024-04-17,Jaipur,Sports,App,51,7,10.3,750000.0,1,4.6,0
+ORD-10826,2026-08-02,New Delhi,APPAREL,App,2,5,9.9,INR 2746.75,2,3.8/5,0
+ORD-11140,2026-07-20,Jaipur,Beauty,Web,36,1,30.3,465.93,5,3.6,No
+ORD-11225,09/02/2026, ahmedabad,Sports,App,69,7,22.6,4135.43,4,4.1,0
+ORD-10479,2026-05-25,Jaipur,Electronics,App,33,two,18.1,INR 7620.82,3,3.6,0
+ORD-10323,2026-03-16, bengaluru ,Sports,Web,23,6,17.2,-2595.12,2,4.8,No
+ORD-11217,24/01/2025,Mumbai ,Electronics,Web,65,2,150,4227.88,5,4.0,0
+ORD-11410,02/11/2025,Pune,Home & Kitchen,web,,4,15.4,2251.26,5,3.6,0
+ORD-10098,25/01/2024,Jaipur,apparel,App,24,4.0,8.1,2793.3,4,4.4,0
+ORD-10441,2024-08-28,pune,APPAREL,APP,,,5.1,-3057.76,2,4.7,0
+ORD-10424,23/05/2024,Delhi,Beauty,App,35,2,4.2,INR 1064.27,6,2.8,0
+ORD-10296,17-Jan-2025,Mumbai,Apparel,Web,43,1,12.9,1399.01,5,3.5,0
+ORD-10737,2024-10-14,Delhi,BEAUTY,App,66,4,9.0,1262.42,3,4.5,0
+ORD-11491,2024-12-16,Surat,Sports,Web,57 yrs,1,17.2,1367.74,3,5.0,0
+ORD-10902,13/11/2026,Jaipur,Electronics,Web,38,2,,3914.91,4,3.3,0
+ORD-10601,18-Aug-2024,Mumbai ,apparel,Web,-4,6,27.3,1989.77,2,4.5,0
+ORD-10999,07-Sep-2026,Hyderabad,Beauty,App,40,2,2.4,1227.96,3,4.6,0
+ORD-11425,2025-08-20,Hyd,Beauty,app,,6,,1844.47,6,4.1,0
+ORD-10395,2025-01-18,Jaipur, Sports ,App,66,6,,3142.17,4,3.7,0
+ORD-10426,13/09/2026,Bangalore,Home and Kitchen,Web,62,5,150,"₹4,427.91",6,,0
+ORD-11422,2025-11-01,HYDERABAD,Apparel,app,20,7,24.0,NULL,1,4.3,0
+ORD-11038,21-Dec-2026,Hyderabad,Apparel,Web,46,3,30.8,1527.29,4,4.6,0
+ORD-10252,2026-02-24,Bengaluru,Apparel,App,67,5,,2488.08,3,4.5,0
+ORD-10238,13/09/2025,"Surat, GJ",Apparel, Web ,63,3,24.8%,1394.12,3,4.1,0
+ORD-11144,06-Aug-2025, ahmedabad,Home & Kitchen,Web,19,1,18.0,1581.67,4,4.1,0
+ORD-10844,2026-11-23,Jaipur,H&K,App,66,0,16.6,2123.23,3,4.8,0
+ORD-11309,2025-07-25,Hyderabad,Sports,App,62,5,-10,2760.64,5,3.5,0
+ORD-10845,2024-11-08,Bengaluru,Apparel,web,23,6.0,25.2,2287.45,-3,3.3,0
+ORD-10554,2024-08-20, bengaluru ,Electronics,App,31,5,19.2,8053.32,5,4.6,0
+ORD-11220,invalid_date,Mumbai,Sports,Web,57,1,33.4,1138.34,2,4.2,0
+ORD-10545,2025-12-08,Surat,Electronics,App,50,3,7.2,6581.77,5,4.7,1
+ORD-10250,2025-05-23,surat,APPAREL,App,52,1,27.1,696.67,3,4.7,0
+ORD-10739,18/02/2025,Bengaluru,Home & Kitchen,Mobile App,40,1,12.1,1871.6,4 days,4.1,0
+ORD-10964,2024-07-20,Ahmedabad,Electronics,App,44,5,14.7,7748.01,6,4.3,
+ORD-10198,2025-06-02,Delhi,Home & Kitchen,Web,68,7,150,4968.23,1,5.0,0
+ORD-10897,2024-10-07,Jaipur,Electronics,App,68,5,9.1,6967.75,2,4.4,0
+ORD-11398,2025-08-13,Jaipur,electronics,App,-4,1,26.9,3943.37,4,4.1,0
+ORD-11379,2026-06-24,SURAT, Beauty ,App,42,3,13.8,,5,3.8,0
+ORD-11314,2026-02-16,MUMBAI,Home & Kitchen,Web,54,1,14.7,1786.47,4,4.0,No
+ORD-10989,2024-08-28, hyderabad ,Home & Kitchen, Web ,37 yrs,5,9.6,3023.74,5,4.2,0
+ORD-11040,2024-11-26, hyderabad ,Electronics,Mobile App,61,1,25.8,3852.15,7,3.6,0
+ORD-11182,15/10/2024,Surat, Beauty ,App,35,4,16.0,INR 1137.27,3,5.0,0
+ORD-10243,2024-04-07,MUMBAI,Electronics,Web,63,1,33.5,2936.92,4,4.7,0
+ORD-10066,2025-12-18,Jaipur,Electronics,web,31,1,21.7,"₹3,284.52",3,4.4,1
+ORD-11513,2025-99-99,Hyderabad,Home & Kitchen,WEB,22,3,7.0,2312.47,5,4.1,0
+ORD-10933,,"Surat, GJ",Sports,App,19,7,0.2,4745.98,5,4.9,0
+ORD-10359,02-May-2024,Mumbai,Home & Kitchen ,Web,29,7.0,16.4%,4457.91,4,4.2,0
+ORD-10095,22/05/2025,Jaipur,Home & Kitchen,App,49,6,-10,INR 2588.97,3,3.9,0
+ORD-10325,2026-03-16,Delhi,Home & Kitchen,Web,-4,7,33.4,3007.01,1,3.9,0
+ORD-10913,2025-07-01,Delhi,Electronics,App,28,7,29.2,"₹10,066.44",3,4.1,0
+ORD-10521,2024-09-09,Mumbai ,Sports,App,50,2,28.0,"₹1,694.53",6,3.4,No
+ORD-11500,14/03/2025,Mumbai,Electronics, App ,67,4,30.6,,6,4.4,0
+ORD-10974,2024-10-16, pune , Beauty ,App,32,4,18.3,1299.58,3,4.0,0
+ORD-10665,,Hyderabad,Clothing,web,63,1,23.0,873.37,0,5.0,0
+ORD-10361,2025-03-17,Surat, Sports ,APP,30,1,16.9,"₹1,507.93",4,5.0,0
+ORD-10484,16-May-2026,HYDERABAD,Apparel,Mobile App,39,2,10.1,499999.0,3,4.8,0
+ORD-11175,08/09/2024,Jaipur,Home & Kitchen, Web ,56,7,34.6%,3941.34,5,3.7,0
+ORD-11351,2024-08-09,Surat,Cosmetics,App,58,7,34.2,1586.53,3,4.1,0
+ORD-11280,2025-08-04,Pune,Beauty,Web,22 yrs,3,16.6,1119.44,4,4.6,0
+ORD-10311,2024-10-13,Bengaluru,APPAREL,Mobile App,54,4,34.5,1383.04,4,4.9,0
+ORD-11328,2025-01-18,Delhi,Apparel,Web,140,7,22.2,-2399.73,4,3.8,0
+ORD-10842,2024-04-03,Bengaluru,Electronics,app,,2,31.5,3087.74,2,4.4,1
+ORD-10413,2026-07-19,Surat,Home & Kitchen,App,21,2,9.5,2959.29,3,4.9,1
+ORD-11157,2026-12-26,DELHI,Sports,App,42,6,28.1,3035.4,5 days,4.3,0
+ORD-10031,2025-10-23,Mumbai,Apparel,web,-4,3,9.4%,1671.87,6,4.0/5,No
+ORD-10765,,Bengaluru,Electronics,Web,45,6,29.8,5503.21,4,3.8,0
+ORD-10458,2026-02-15,Hyderabad,Electronics,App,38,3,6.2,4019.75,6,2.8,0
+ORD-11185,2025-03-28,Bengaluru,APPAREL,Web,64,6,28.7,2266.11,5,4.1,0
+ORD-10339,14/09/2026,Hyderabad,Apparel,App,29,2,33.7,904.8,4,4.0,0
+ORD-10286,16/10/2025,Delhi,Electronics,App,44,2,-10,5314.84,2,4.7,0
+ORD-11272,2024-02-06, jaipur ,Electronics,app,33,7,31.8,8085.79,,4.8,0
+ORD-10057,20-Jan-2025, pune , Electronics ,APP,21,1,33.3,2876.68,5,4.2,0
+ORD-10949,2025-10-14,Surat,apparel,Web,25,1,14.8,1125.89,3,8.5,0
+ORD-10139,2024-09-28,Bengaluru,APPAREL,App,21,7,29.6,2990.13,3,4.6,0
+ORD-10848,,Bengaluru, Electronics ,Web,37,2,32.6,"₹3,712.83",4,3.9,0
+ORD-11025,2026-04-07,Pune,Electronics,App,37,0,29.9,7285.52,4,4.2,0
+ORD-11231,2024-04-23, ahmedabad,Apparel,Web,0,5,7.1,2040.08,3,4.9,0
+ORD-11138,01-Jun-2024,Ahmedabad,Electronics,App,46,6,,11840.57,,N/A,0
+ORD-10900,invalid_date,Jaipur,Clothing,Mobile App,43,6,15.2,2277.31,7,0.0,0
+ORD-10731,03-May-2024,Surat,Sports,WEB,40,7,1.2,INR 4464.0,3,5.0,0
+ORD-10264,2025-09-16,Hyderabad,Electronics,Web,0,6,25.7%,INR 4696.0,,4.5,0
+ORD-10274,2025-11-03,Bombay,Electronics,Web,69,3,17.4,5867.81,3,4.3,0
+ORD-11094,16/12/2025,Ahmedabad,Sports,Mobile App,20,4,,2695.36,2,3.7,1
+ORD-10444,20-Feb-2025,Surat,Beauty,App,22,7,27.4%,1876.28,4,4.8,0
+ORD-10039,2024-04-19,Hyderabad,Electronics,Web,25,1,29.2,2291.89,4,3.3,0
+ORD-11122,09-May-2026,AHMEDABAD,Home & Kitchen,web,69,5,20.1,2414.26,5,3.8,0
+ORD-11264,2026-06-23,Pune,Sports,web,49,1,23.2,INR 1345.79,2,4.3,0
+ORD-10021,2025-03-28,Pune,Sports,WEB,39,5,24.1,2945.92,4 days,3.7,1
+ORD-10705,24-Nov-2026,Surat,Electronics,App,22,7,13.6,9567.56,3,4.6,0
+ORD-10517,2026-03-01,Delhi,Sports,Web,56,6,9.6,3319.46,,4.9,0
+ORD-11173,2026-10-12,Bombay,Apparel,App,39,7,22.1,"₹2,612.43",7,4.9,0
+ORD-10354,2024-01-19,Delhi,Electronics,Mobile App,46,6,14.0,9400.92,5,3.8,0
+ORD-10297,20-May-2026,Ahmedabad,Cosmetics,web,25,2,,835.49,9,3.4,0
+ORD-11076,2025-07-24,Ahmedabad,Home & Kitchen,App,0,7,29.3,"₹3,741.47",,3.9,0
+ORD-10839,26/11/2026,DELHI,H&K,App,51,6,34.2,4665.15,4,3.0,No
+ORD-11222,2026-06-20,Ahmedabad,Sports,web,41,6,25.3,2475.74,3,4.4,0
+ORD-10924,2025-04-01,Pune,Electronics,App,48,3,3.8%,5515.72,4,3.2,0
+ORD-10122,2024-06-25,Mumbai,Electronics,App,55,1,6.9,3745.79,3,5.0,0
+ORD-11227,2024-10-08,PUNE,Electronics,App,24 yrs,1,0.3%,4269.16,5,4.0,0
+ORD-11091,invalid_date,Delhi,Cosmetics,web,28,5,,INR 1243.71,3,0.0,0
+ORD-11247,TBD,Ahmedabad,Apparel,Web,60,5,29.3,2033.07,4,4.8,0
+ORD-11151,2026-12-11,Pune, Apparel ,App,50,4,19.9,1759.6,4,3.5,0
+ORD-11163,2024-03-17,HYDERABAD,Electronics,App,28,6,0.8,9925.85,,5.0,0
+ORD-10417,01-Oct-2025,Jaipur,Electronics,App,19,4,7.1,5540.61,6,8.5,0
+ORD-10966,14/01/2025,Pune,Home & Kitchen,Web,45,3,none,2257.96,3,4.2,0
+ORD-11242,2025-10-03,Hyderabad,electronics,App,50,1,19.5,4343.31,8,3.8,0
+ORD-10157,2024-11-08,Surat,Apparel,App,31,5,29.3,750000.0,,4.3,0
+ORD-11118,13/04/2026,Bengaluru,Home & Kitchen, App ,,6.0,11.9,4385.18,5,4.6,0
+ORD-11279,2024-03-09,Bengaluru,Sports,Web,35,3,12.3,2058.69,4,5.0,0
+ORD-11063,2026-09-15,HYDERABAD,Apparel,web,,4,20.5,2166.57,1,4.1,0
+ORD-11154,2025-07-10, jaipur ,BEAUTY,Web,47,6,16.2,-1898.42,3,3.8,0
+ORD-10818,13/02/2025,hyderabad,electronics,APP,29,5,8.9,,2,4.0/5,0
+ORD-10189,10/10/2025,Mumbai,Electronics,Web,19,5,9.7,6979.15,5,2.7,0
+ORD-10589,N/A,Ahmedabad,Home & Kitchen,App,27,1,19.6,1687.66,5,4.4,0
+ORD-11426,2025-12-27,Jaipur,Cosmetics,Web,53,5,0.8,1524.14,6,0.0,No
+ORD-10760,26-Jul-2024,Jaipur,Home and Kitchen,App,42,1,7.9%,2515.8,4,4.0,0
+ORD-11062,22-Mar-2024,Mumbai,Beauty,App,26,2,33.3,789.59,6,,0
+ORD-10242,2024-03-24,Pune,Apparel,Web,52,7,19.2,2431.45,5,3.6,
+ORD-10884,20-Dec-2024,Pune,Apparel,App,0,1,5.0,1327.4,0,4.5,0
+ORD-11377,2024-02-04,Ahmedabad,Apparel,Web,24,3.0,25.0,1445.76,4,8.5,0
+ORD-10620,2026-11-11,Bombay,Beauty,App,27,4,none,1068.86,1,5.0,1
+ORD-10650,02/03/2024,Amdavad,Electronics,App,65,7,30.2,INR 7568.6,3,5.0,No
+ORD-10503,2025-08-24,Bengaluru,Home & Kitchen,App,58,1,9.8%,999999.0,3,4.8,0
+ORD-10922,26-Mar-2024,Surat,Beauty,app,50,4,20.0,1140.97,1,,No
+ORD-10159,14-Jun-2025,Pune,Electronics,App,48,1,13.0,3808.3,,3.3,0
+ORD-11418,2025-03-25,Bengaluru,BEAUTY,Web,-4,1,31.4,586.07,4,4.4,
+ORD-10882,2026-05-07,MUMBAI,Apparel,App,25,4,4.5,499999.0,1,-1.0,0
+ORD-10537,2024-04-01,Pune,Home & Kitchen,App,36,1,19.2,1514.48,3,4.5,0
+ORD-10240,2024-03-01, bengaluru ,BEAUTY,App,26,6,12.8,1996.06,6 days,4.7,0
+ORD-10013,invalid_date,Bengaluru,Apparel,Web,66,1,22.6,"₹1,042.15",2,5.0,0
+ORD-10475,2024-08-08,Mumbai ,Home & Kitchen,Web,58,5,15.3,3554.88,6,3.5/5,0
+ORD-11504,2026-09-16,Surat,Electronics,App,44,4,13.9,6859.64,3,5.0,0
+ORD-11477,19/11/2025,Bengaluru,Beauty,Web,19,7,18.8,1498.26,6,4.4,0
+ORD-10928,09/09/2025,Pune,Sports,Web,34,2.0,33.0,1349.76,3 days,3.6,0
+ORD-11338,23-Nov-2026,Bangalore,Home & Kitchen,Web,18,4,14.2,2609.69,3,4.8,1
+ORD-11385,2026-03-10,Delhi,Apparel,App,32,6,16.1,INR 2892.08,1,4.4,0
+ORD-11344,07-Aug-2025,Bengaluru,Electronics,App,30,7,16.9,-11387.53,3,3.9,
+ORD-10795,06/04/2024,Bengaluru,Beauty,App,41,6,20.9,1921.63,5,4.2,0
+ORD-10355,2026-03-11, jaipur ,Beauty,App,24,1,28.7,606.72,5,3.6,0
+ORD-11058,2025-12-02,Delhi,Home & Kitchen,App,29,,28.3,2549.88,2,4.7,0
+ORD-10334,06/12/2026,New Delhi,Electronics,Web,63,2,28.8,INR 5037.87,,4.2,No
+ORD-10688,2024-09-24, delhi ,Electronics,Web,60,6,19.7,5827.47,3,3.7,0
+ORD-11400,invalid_date,Surat,Electronics,App,39,4,6.1,8523.87,2,,0
+ORD-10184,2025-01-06,Delhi,Beauty,App,58,1,10.7,881.23,2,4.9,0
+ORD-10823,14-Jan-2026,Pune,H&K,Web,54,7,5.8,4604.82,4,5.0,0
+ORD-11447,2026-09-16,Bengaluru,Sports,App,62,5,19.3,3921.34,4,4.2,0
+ORD-11485,2024-06-03, delhi ,Home & Kitchen,App,52,7,22.4,"₹4,147.31",3,4.5,0
+ORD-11349,2026-02-12,Pune,Electronics,web,39,1,none,2381.35,3,4.9,0
+ORD-11001,2024-03-01,Bengaluru,Home & Kitchen,App,55,1,31.0,INR 1434.95,0,3.8,0
+ORD-10187,2024-09-14,Ahmedabad,Electronics,Web,29,4,8.2,5741.19,4,4.2,0
+ORD-10941,2026-06-14,Delhi,Electronics,App,43,,22.5,5992.66,3,4.1,0
+ORD-10284,2025-04-18,MUMBAI,Home & Kitchen,Mobile App,32 yrs,3.0,3.8,999999.0,5,8.5,No
+ORD-11415,2024-11-16,PUNE, Apparel ,App,27,2,23.9,499999.0,4,4.4,0
+ORD-10899,2026-02-22,Bengaluru,Electronics,Web,65,7,21.3,"₹10,416.37",0,4.6,0
+ORD-10329,,Surat,Home & Kitchen,App,28,3,12.9,2174.17,3,4.1,1
+ORD-10165,2024-12-23,Surat,Beauty,App,31,1,28.1,705.99,120,3.5,0
+ORD-10347,06/05/2026,Ahmedabad,Sports,App,24,2,27.1,1876.18,4,3.9,0
+ORD-10298,28-Nov-2024,Ahmedabad,Electronics,App,39,1,15.1,2924.26,6,3.7,0
+ORD-10535,2025-07-13,Jaipur,Cosmetics,app,59,2,13.6,1133.31,4,3.9,0
+ORD-10229,2024-02-18,Bengaluru,Home & Kitchen,App,27,,5.0,4240.73,4,4.8,0
+ORD-10041,2025-07-23,Surat,Apparel,WEB,31,2,9.4,1198.16,4,3.8/5,0
+ORD-10868,2026-08-09, ahmedabad,Electronics,Web,65,3.0,8.7,5881.08,4,3.9,0
+ORD-10748,2025-01-23,AHMEDABAD,Beauty,Web,21,4,8.9%,1452.64,5,4.1,0
+ORD-10573,2025-10-13,Mumbai,Electronics,App,45,4,26.8,6273.51,3,3.3,0
+ORD-10446,23-Nov-2024,Jaipur,Clothing,Web,0,3,25.1,1102.79,4,5.0,0
+ORD-11471,2026-01-26,Jaipur,Fitness, Web ,65,2,150,"₹1,547.73",6,3.8,0
+ORD-10349,2026-04-12,BLR,Elec,Web,31,5,7.9,6481.33,3,0.0,0
+ORD-10045,05/05/2026,Surat,Home & Kitchen,APP,65,4,9.1,4281.33,3,5.0,0
+ORD-10289,03/05/2024,Delhi,Apparel,Web,39,6,-10,,3,3.5,0
+ORD-11015,23/03/2025,Jaipur,Apparel,App,48 yrs,3,34.0,1507.35,3 days,4.2,0
+ORD-10108,N/A,Surat,Electronics, App ,20,5,14.5,8290.74,3 days,4.7,0
+ORD-10029,2026-01-07,Jaipur,Electronics,Mobile App,35,2,9.7,4435.84,5,4.4,0
+ORD-10181,2025-04-12, ahmedabad,BEAUTY,Web,140,1,30.1%,649.64,2,4.7,0
+ORD-10621,2025-02-04,Surat,Beauty,Web,47,2,18.8,546.53,1,4.5,0
+ORD-11443,01/09/2026,Delhi,Home & Kitchen,Web,0,2,19.5,1486.17,3,5.0,0
+ORD-10634,03-Jul-2026,Delhi,Elec,web,35,2,30.4,4635.88,4,3.4,0
+ORD-10104,15/03/2025,Jaipur,Electronics,Web,60,3,19.8%,INR 5440.05,5,4.5,0
+ORD-10060,2024-10-02,Hyderabad,Apparel,Web,35,2,16.4,1124.15,3,8.5,0
+ORD-10658,2025-09-05,BENGALURU,apparel,App,46,2,32.4,,3,4.3,No
+ORD-11107,16/01/2025,Bengaluru,Electronics,Web,56,2,3.4,"₹5,992.70",2,,0
+ORD-10490,17/01/2025,Hyderabad,Electronics,App,61,1,21.2,3321.91,6,3.6,0
+ORD-10315,2026-02-09,Bengaluru,Electronics,App,41,4.0,28.0,5616.41,3,3.6,0
+ORD-11474,2025-05-26,Hyderabad,Electronics,App,,-2,34.9,2206.34,6,3.9,0
+ORD-10381,invalid_date,Bengaluru,H&K,Web,45,1,150,INR 1782.18,7,4.2,0
+ORD-10422,,Ahmedabad,Sports, App ,30,1,24.9,1324.18,-3,4.6/5,1
+ORD-10863,2026-08-05,BLR,Electronics,Web,61,7,13.3,7667.68,2,4.4,0
+ORD-10394,2024-06-03,Mumbai,Beauty,App,34,5,13.3,1735.17,,3.9,0
+ORD-10445,2026-07-22,Bengaluru,Home & Kitchen, Web ,49,2,150,750000.0,5,3.5,0
+ORD-10663,21/12/2025,Hyderabad,Sports,Web,68,1,-10,1452.87,4,3.6,0
+ORD-11024,06/07/2026,Delhi,Electronics,Web,44,5,28.5,7057.01,6,3.8,0
+ORD-10779,22-May-2026,Mumbai,Electronics,Web,57,5,32.6,6579.96,5,3.4,0
+ORD-10626,27/06/2026,Ahmedabad,Home & Kitchen,App,39 yrs,2,27.4,1628.24,4,3.4,0
+ORD-11481,2026-01-12,Bangalore,Beauty,Mobile App,64,1,8.8,853.22,2,4.2,1
+ORD-11512,,Bengaluru,Home & Kitchen,App,,5,2.3,5709.83,6,3.3,0
+ORD-11112,2024-12-26,Delhi,Apparel,App,62,2,25.3,INR 1392.72,3,4.4,0
+ORD-11507,N/A,Mumbai,Apparel,Web,47,7,25.8%,2245.53,4,4.5,0
+ORD-11484,15-Apr-2024,Hyd,Apparel,web,45,4,8.6,2206.48,2,5.0,0
+ORD-11101,2026-03-08,Delhi,Electronics,APP,18,1,1.5,4731.67,3,4.0,0
+ORD-10268,08-Jul-2025,Pune,Electronics,App,52,3,,6665.03,3,,0
+ORD-10929,16/11/2024,Pune,Home & Kitchen ,Web,19,-2,23.1,4489.49,5,3.3,0
+ORD-11147,25/07/2026,Ahmedabad,Sports,App,37,6,21.9,3349.73,5,4.2,0
+ORD-11321,2026-01-13,Jaipur,Apparel,App,23,7,16.1,3644.24,1,4.8,0
+ORD-11119,04-Feb-2024,Delhi,Sports,Web,23,5,24.0,2864.09,4,4.2,0
+ORD-10011,2025-07-05,"Surat, GJ",Home & Kitchen,App,59,2,2.7,499999.0,3,4.0,0
+ORD-10114,N/A,Hyderabad,Electronics,App,25,2,0.2,5588.27,5,3.8,0
+ORD-10843,2026-05-22,Bengaluru,Home & Kitchen,App,22,2,9.2,2132.6,3,4.6,0
+ORD-11452,2025-99-99,Mumbai,Home & Kitchen,Web,21,5,5.9,3461.82,-3,4.0,0
+ORD-11281,N/A,Hyderabad,Electronics,App,27,1,14.8,-3987.82,2,4.6,
+ORD-10352,2026-12-11,JAIPUR,Sports,Website,46,4,13.7%,2863.77,4,3.8,0
+ORD-11097,26/06/2025,hyderabad,Electronics,APP,30,5,,8316.8,4,3.9,0
+ORD-10773,2024-07-23,Surat,BEAUTY,Web,24 yrs,3,3.6%,872.71,120,5.0,0
+ORD-10690,2025-06-18,Jaipur,Sports,Mobile App,27,3,32.2,1499.01,3,4.1,0
+ORD-10790,2026-07-17,Surat,Electronics,Web,32,6,none,8947.47,4,,0
+ORD-10531,2026-10-01,Jaipur,Home & Kitchen,App,41,2,7.0,2576.26,5,3.7,0
+ORD-10867,2024-02-15,Mumbai,Electronics,App,,1,3.9,4821.46,3,3.7,0
+ORD-10169,09/09/2025,Ahmedabad,Home & Kitchen,Web,29,,2.6%,4442.66,3,-1.0,0
+ORD-10239,,Ahmedabad,Apparel,Web,26,4,16.8,1375.79,5,4.2,0
+ORD-11301,2025-03-21,Bengaluru,Apparel,App,47,4,13.7,1806.42,3,4.5,0
+ORD-11184,20-Jul-2024,Bangalore,Home & Kitchen,App,2,6,4.1,4343.43,3,4.5,0
+ORD-10073,24-Apr-2025,Jaipur,H&K,App,24,6,11.8%,6217.26,1,4.7,0
+ORD-10959,11/11/2025,Mumbai,Electronics,App,46,4,2.2,7820.18,3,4.0,0
+ORD-11086,2026-01-15,Jaipur,Home & Kitchen,Web,23,3,27.6,,6,N/A,0
+ORD-10761,16/04/2026,PUNE, Electronics ,Web,,5,30.8,6155.88,3 days,4.0,0
+ORD-11516,2024-04-17,Pune,Home & Kitchen,App,54,6,18.6,INR 3214.98,3,4.0,0
+ORD-10740,2026-09-03,Bengaluru,Electronics,App,46,2,,999999.0,4,4.5,0
+ORD-10750,25-Dec-2026, pune ,Apparel,App,24,4,16.0%,-1798.49,5,4.1,0
+ORD-10741,2026-08-05, ahmedabad,Sports,Web,27,6,33.5,2593.2,2,5.0,0
+ORD-10830,2025-02-10,Surat,Apparel,Web,23 yrs,4,,2010.43,5,4.7,1
+ORD-10047,2025-06-26,Jaipur,Apparel,Web,64,,23.4,1002.38,3,4.5,0
+ORD-10762,2025-07-25,PUNE,Sports,App,46,3,13.9,2075.26,4,3.6,1
+ORD-10591,2024-01-02,Delhi,Apparel,Web,59,7.0,29.3,2633.08,5,4.2,
+ORD-10807,2025-10-26,Hyderabad,APPAREL,Web,18,6,5.4,999999.0,3,5.0,0
+ORD-11083,2024-04-28,Ahmedabad,Electronics, App ,,1,17.4%,3377.98,2,4.7,No
+ORD-10505,28/09/2025,Ahmedabad,Apparel,App,46,,,999999.0,5,4.7,0
+ORD-11044,02/02/2024,Hyderabad,Apparel,App,53,2,24.6,1425.66,2,3.6,0
+ORD-11448,2024-12-15,Mumbai , Apparel ,Web,61,4,2.6,2780.66,3,4.4/5,0
+ORD-10652,2025-05-27,Amdavad,apparel,Web,29,5,,-1761.59,4,4.2,0
+ORD-10192,18/04/2025,Ahmedabad,Sports,App,27,1,25.1%,1489.46,0,4.9,0
+ORD-11239,17-Nov-2026,Pune,Apparel,App,21,7,12.3,2578.67,5,3.4,0
+ORD-10244,invalid_date,AHMEDABAD,beauty,App,64,4,21.5,1096.75,,4.9,0
+ORD-11387,2024-11-14,BLR,Beauty,App,47,2,3.6,1067.42,3,5.0,0
+ORD-10059,17-May-2025,Delhi,Electronics,Web,43,3.0,27.5,4627.03,2,4.5,0
+ORD-11245,26-Sep-2025,Ahmedabad,Electronics,App,29,4.0,8.0,8350.9,5,4.7,0
+ORD-10176,2025-10-14,Jaipur,home & kitchen,App,47 yrs,two,1.8,2150.62,4,3.9,0
+ORD-10449,,Jaipur,Apparel,APP,38,1,9.8,1666.75,5,3.2,No
+ORD-10055,invalid_date,Jaipur,Electronics,Web,64,7,12.6,9734.42,3 days,4.3,0
+ORD-11278,2025-01-09,Delhi,Electronics,Web,,6,2.8,499999.0,3,3.9,0
+ORD-10919,08-Mar-2025,Pune,Home & Kitchen,App,62,6,1.3,6211.25,1,4.7,0
+ORD-11409,25-Jun-2026,Mumbai,Sports,App,30,5,34.8,1531.48,2,4.9,0
+ORD-11221,2025-07-05,Surat,Home and Kitchen,Web,21,2,28.0,1888.12,,4.2,0
+ORD-11092,2024-07-22,PUNE,Elec,Web,62,7,17.0,10607.36,4,4.2,0
+ORD-11192,2025-04-08,Jaipur,ELECTRONICS,Web,64,5,0.7,6682.42,,3.7,0
+ORD-11209,2025-12-02,Mumbai,Apparel,App,41,6,30.2%,2005.04,4,4.0,0
+ORD-11059,21/06/2024,Pune,Home & Kitchen,Web,32,1.0,23.9,1344.91,4,3.9,0
+ORD-10641,21/08/2024,Mumbai,Beauty,App,21,3,15.5,884.59,5 days,3.8,0

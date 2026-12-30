@@ -1,0 +1,1521 @@
+order_id,order_date,city,category,channel,customer_age,quantity,discount_pct,order_value,delivery_days,satisfaction_score,returned,order_month,day_of_week,satisfaction_group
+ORD-10587,2025-06-18,Jaipur,Home & Kitchen,App,18,2.0,18.5,2530.21,4,4.2,0,2025-06,Wednesday,High Satisfaction
+ORD-10697,2026-01-18,Ahmedabad,Electronics,App,63,4.0,27.9,5307.38,3,3.5,0,2026-01,Sunday,High Satisfaction
+ORD-11215,2025-04-21,Mumbai,Home & Kitchen,Web,66,2.0,29.4,1708.92,5,3.9,0,2025-04,Monday,High Satisfaction
+ORD-10815,2025-05-15,Ahmedabad,Sports,Web,41,5.0,0.7,3836.23,6,4.3,0,2025-05,Thursday,High Satisfaction
+ORD-10742,2024-10-19,Ahmedabad,Beauty,Web,45,2.0,1.4,750000.0,4,4.4,1,2024-10,Saturday,High Satisfaction
+ORD-10074,2026-05-20,Hyderabad,Home & Kitchen,Web,68,3.0,33.1,1767.77,4,3.5,No,2026-05,Wednesday,High Satisfaction
+ORD-11435,2024-10-23,Delhi,Beauty,App,63,3.0,34.8,858.02,4,4.0,0,2024-10,Wednesday,High Satisfaction
+ORD-10336,2024-07-19,Hyderabad,Apparel,App,26,5.0,31.5,2187.65,3,5.0,0,2024-07,Friday,High Satisfaction
+ORD-11266,2024-03-03,Jaipur,Electronics,App,52,7.0,12.3,11831.27,4,3.9,0,2024-03,Sunday,High Satisfaction
+ORD-11271,,Jaipur,Beauty,App,61,1.0,22.1,565.54,6,4.25,0,,,High Satisfaction
+ORD-11267,2024-06-07,Pune,Sports,App,19,7.0,5.6,4953.56,2,4.8,0,2024-06,Friday,High Satisfaction
+ORD-10436,2026-01-05,Pune,Beauty,Web,41,7.0,29.2,1981.72,4,3.8,0,2026-01,Monday,High Satisfaction
+ORD-10802,2026-01-21,Bengaluru,Apparel,Web,51,1.0,29.8,862.85,4,3.9,0,2026-01,Wednesday,High Satisfaction
+ORD-10799,2026-03-11,Mumbai,Home & Kitchen,App,45,3.0,24.2,3062.76,2,4.8,0,2026-03,Wednesday,High Satisfaction
+ORD-11460,2025-12-12,Pune,Apparel,Web,27,3.0,4.3,1419.35,2,4.2,0,2025-12,Friday,High Satisfaction
+ORD-10769,,Surat,Electronics,Web,64,7.0,34.7,7441.39,5,4.9,No,,,High Satisfaction
+ORD-10687,2024-10-24,Hyderabad,Apparel,App,61,1.0,3.7,1352.75,3,5.0,0,2024-10,Thursday,High Satisfaction
+ORD-11394,2026-03-19,Mumbai,Home & Kitchen,App,47,2.0,12.4,3062.76,4,3.2,0,2026-03,Thursday,High Satisfaction
+ORD-11292,2024-08-09,Ahmedabad,Electronics,Web,43,3.0,15.1,6502.38,3,4.2,0,2024-08,Friday,High Satisfaction
+ORD-11462,2026-12-27,Mumbai,Apparel,App,52,4.0,34.9,1428.67,5,4.2,0,2026-12,Sunday,High Satisfaction
+ORD-10222,2025-05-12,Mumbai,Home & Kitchen,Web,44,4.0,10.4,3162.98,6,3.1,0,2025-05,Monday,High Satisfaction
+ORD-11289,2025-02-05,Surat,Home & Kitchen,App,45,5.0,25.7,3588.91,1,4.1,0,2025-02,Wednesday,High Satisfaction
+ORD-10757,2024-06-07,Delhi,Beauty,Web,37,1.0,16.1,864.05,3,4.7,0,2024-06,Friday,High Satisfaction
+ORD-10163,2025-05-24,Jaipur,Home & Kitchen,App,31,4.0,16.6,4219.84,2,4.2,0,2025-05,Saturday,High Satisfaction
+ORD-11244,2025-12-09,Jaipur,Home & Kitchen,Web,66,3.0,29.8,1838.19,2,4.1,0,2025-12,Tuesday,High Satisfaction
+ORD-10763,,Jaipur,Beauty,App,63,5.0,16.6,1258.49,4,3.6,0,,,High Satisfaction
+ORD-10461,2026-04-08,Bengaluru,Electronics,Web,33,1.0,11.3,3972.22,3,4.5,0,2026-04,Wednesday,High Satisfaction
+ORD-10805,2024-04-20,Jaipur,Sports,App,18,7.0,34.9,3167.63,4,4.2,0,2024-04,Saturday,High Satisfaction
+ORD-10578,2025-09-25,Bengaluru,Sports,App,46,4.0,15.6,2925.61,1,4.5,1,2025-09,Thursday,High Satisfaction
+ORD-10310,2025-08-17,Ahmedabad,Electronics,App,43,6.0,18.8,5827.47,3,5.0,0,2025-08,Sunday,High Satisfaction
+ORD-10643,2024-02-08,Pune,Beauty,Web,33,6.0,26.4,1400.12,6,4.6,0,2024-02,Thursday,High Satisfaction
+ORD-10168,2025-02-17,Hyderabad,Sports,App,29,6.0,25.7,2693.06,6,4.4,0,2025-02,Monday,High Satisfaction
+ORD-10292,2024-05-21,Jaipur,Sports,Web,39,4.0,19.35,1875.25,2,5.0,0,2024-05,Tuesday,High Satisfaction
+ORD-10971,2026-03-28,Jaipur,Sports,Web,36,7.0,16.5,3779.59,3,4.4,0,2026-03,Saturday,High Satisfaction
+ORD-10662,,Delhi,Home & Kitchen,App,62,3.0,30.9,1969.27,3,4.2,0,,,High Satisfaction
+ORD-10382,2026-10-01,Jaipur,Electronics,Web,37,2.0,20.1,499999.0,4,4.5,0,2026-10,Thursday,High Satisfaction
+ORD-10282,2025-02-26,Surat,Apparel,Web,43,4.0,13.7,2460.74,7,4.6,0,2025-02,Wednesday,High Satisfaction
+ORD-11197,2026-03-23,Mumbai,Electronics,App,26,2.0,18.5,4165.66,2,4.2,0,2026-03,Monday,High Satisfaction
+ORD-10480,,Bengaluru,Apparel,App,36,5.0,7.5,750000.0,1,4.7,0,,,High Satisfaction
+ORD-10938,2025-03-20,Hyderabad,Beauty,App,30,6.0,34.5,1321.64,3,4.6,0,2025-03,Thursday,High Satisfaction
+ORD-10307,2024-11-06,Delhi,Sports,Web,19,5.0,27.0,2760.45,2,4.2,0,2024-11,Wednesday,High Satisfaction
+ORD-10329,,Surat,Home & Kitchen,App,28,3.0,12.9,2174.17,3,4.1,1,,,High Satisfaction
+ORD-10810,2026-02-20,Ahmedabad,Home & Kitchen,App,63,2.0,20.6,2282.0,4,4.4,0,2026-02,Friday,High Satisfaction
+ORD-10191,2024-12-01,Bengaluru,Home & Kitchen,Web,39,7.0,32.2,2733.2,6,4.0,0,2024-12,Sunday,High Satisfaction
+ORD-11065,2025-03-05,Pune,Electronics,Web,39,1.0,33.4,2248.38,4,4.5,,2025-03,Wednesday,High Satisfaction
+ORD-10786,2024-03-03,Delhi,Home & Kitchen,App,50,4.0,4.4,999999.0,4,4.9,0,2024-03,Sunday,High Satisfaction
+ORD-10285,2026-05-27,Bengaluru,Beauty,App,26,7.0,16.6,1262.42,4,4.25,0,2026-05,Wednesday,High Satisfaction
+ORD-10182,2025-11-13,Delhi,Electronics,App,51,7.0,9.9,5827.47,4,3.7,0,2025-11,Thursday,High Satisfaction
+ORD-10081,2026-03-23,New Delhi,Home & Kitchen,App,52,3.0,34.2,2116.88,3,4.1,0,2026-03,Monday,High Satisfaction
+ORD-10158,2024-06-27,Mumbai,Electronics,App,32,4.0,23.7,6413.87,2,3.7,0,2024-06,Thursday,High Satisfaction
+ORD-10032,2025-03-18,Surat,Apparel,Web,53,6.0,21.5,999999.0,3,4.7,0,2025-03,Tuesday,High Satisfaction
+ORD-11381,2026-03-26,Pune,Apparel,Web,46,4.0,34.0,1007.72,3,4.0,0,2026-03,Thursday,High Satisfaction
+ORD-10392,2024-11-23,Delhi,Electronics,Web,23,3.0,13.4,4984.03,5,4.1,0,2024-11,Saturday,High Satisfaction
+ORD-10231,2024-04-12,Bengaluru,Electronics,App,52,1.0,11.1,3873.56,4,3.7,0,2024-04,Friday,High Satisfaction
+ORD-10463,,Surat,Electronics,App,43,6.0,7.5,9673.88,2,4.8,0,,,High Satisfaction
+ORD-10628,2026-09-06,Hyderabad,Apparel,App,50,7.0,13.9,2886.97,2,4.4,0,2026-09,Sunday,High Satisfaction
+ORD-10260,2024-12-17,Bengaluru,Beauty,Web,42,4.0,34.5,1000.27,2,5.0,0,2024-12,Tuesday,High Satisfaction
+ORD-10141,2026-10-04,Bengaluru,Beauty,Web,33,3.0,1.1,1262.76,4,4.6,0,2026-10,Sunday,High Satisfaction
+ORD-10304,2024-05-27,Ahmedabad,Electronics,App,31,4.0,15.8,6980.01,5,3.9,0,2024-05,Monday,High Satisfaction
+ORD-10172,,Hyderabad,Beauty,App,38,4.0,30.4,977.39,4,3.8,0,,,High Satisfaction
+ORD-11467,2024-08-23,Pune,Electronics,App,39,6.0,16.25,8545.5,4,5.0,,2024-08,Friday,High Satisfaction
+ORD-10594,2025-01-27,Ahmedabad,Beauty,App,59,2.0,3.6,864.73,1,4.7,0,2025-01,Monday,High Satisfaction
+ORD-10018,2024-05-14,Surat,Home & Kitchen,App,31,6.0,21.1,3062.76,4,3.9,0,2024-05,Tuesday,High Satisfaction
+ORD-11294,2025-02-20,Pune,Electronics,App,35,1.0,19.8,3624.43,5,4.2,0,2025-02,Thursday,High Satisfaction
+ORD-10789,,Hyderabad,Sports,App,63,3.0,24.0,1749.48,6,3.7,0,,,High Satisfaction
+ORD-10042,2025-12-22,Delhi,Electronics,App,33,6.0,29.3,7759.04,4,4.35,1,2025-12,Monday,High Satisfaction
+ORD-10885,2025-04-26,Delhi,Electronics,Web,50,3.0,23.7,3647.68,4,3.8,0,2025-04,Saturday,High Satisfaction
+ORD-11360,2025-03-14,Jaipur,Home & Kitchen,Web,69,2.0,23.1,1445.58,2,4.3,0,2025-03,Friday,High Satisfaction
+ORD-10829,2026-03-11,Mumbai,Electronics,App,55,2.0,14.5,5827.47,6,4.1,0,2026-03,Wednesday,High Satisfaction
+ORD-11202,2026-11-07,Pune,Apparel,Web,31,6.0,17.7,2489.8,3,4.7,0,2026-11,Saturday,High Satisfaction
+ORD-10136,2025-02-24,Bengaluru,Apparel,App,35,3.0,10.1,1398.42,4,4.9,0,2025-02,Monday,High Satisfaction
+ORD-10579,2026-11-14,Surat,Beauty,App,38,4.0,2.0,1841.16,3,3.5,0,2026-11,Saturday,High Satisfaction
+ORD-10701,2026-10-10,Jaipur,Electronics,Web,66,7.0,15.3,11422.41,2,4.3,No,2026-10,Saturday,High Satisfaction
+ORD-10581,,New Delhi,Beauty,Web,45,6.0,14.3,2063.54,3,4.7,No,,,High Satisfaction
+ORD-10002,2025-06-02,Jaipur,Apparel,App,65,6.0,13.9,3260.78,4,4.9,0,2025-06,Monday,High Satisfaction
+ORD-11411,2024-07-19,Hyderabad,Electronics,App,43,3.0,20.2,5273.78,5,3.7,0,2024-07,Friday,High Satisfaction
+ORD-10996,2024-12-26,Ahmedabad,Beauty,App,18,4.0,16.6,1513.23,4,4.25,0,2024-12,Thursday,High Satisfaction
+ORD-10818,2025-02-13,Hyderabad,Electronics,App,29,5.0,8.9,5827.47,2,4.05,0,2025-02,Thursday,High Satisfaction
+ORD-11195,2025-04-11,Bengaluru,Electronics,Web,40,7.0,12.7,8734.44,2,5.0,0,2025-04,Friday,High Satisfaction
+ORD-10057,2025-01-20,Pune,Electronics,App,21,1.0,33.3,2876.68,5,4.2,0,2025-01,Monday,High Satisfaction
+ORD-11390,2025-05-21,Mumbai,Beauty,Web,57,3.0,30.6,819.03,6,3.6,0,2025-05,Wednesday,High Satisfaction
+ORD-10107,2024-04-04,Hyderabad,Sports,Web,36,4.0,32.0,2192.92,5,5.0,1,2024-04,Thursday,High Satisfaction
+ORD-10596,2025-11-03,Delhi,Electronics,App,48,4.0,30.1,7222.2,3,4.8,0,2025-11,Monday,High Satisfaction
+ORD-10758,2026-07-25,Mumbai,Electronics,Web,31,2.0,11.6,5827.47,3,4.4,0,2026-07,Saturday,High Satisfaction
+ORD-10756,2026-02-01,Delhi,Beauty,App,41,3.0,8.9,1293.65,5,3.6,0,2026-02,Sunday,High Satisfaction
+ORD-10086,,Surat,Electronics,Web,35,3.0,11.4,6059.51,4,3.7,0,,,High Satisfaction
+ORD-11495,2026-11-05,Bengaluru,Apparel,App,57,2.0,24.5,1066.36,4,4.8,0,2026-11,Thursday,High Satisfaction
+ORD-10333,2024-06-16,Hyderabad,Sports,Web,41,2.0,22.5,1720.73,2,4.4,0,2024-06,Sunday,High Satisfaction
+ORD-10615,2026-04-04,Bengaluru,Home & Kitchen,Web,19,6.0,30.6,2894.87,2,5.0,0,2026-04,Saturday,High Satisfaction
+ORD-10003,2024-12-21,Ahmedabad,Home & Kitchen,Web,55,2.0,9.9,2383.06,4,4.7,0,2024-12,Saturday,High Satisfaction
+ORD-10500,2026-09-05,Mumbai,Electronics,Web,52,7.0,16.7,10221.39,2,4.0,0,2026-09,Saturday,High Satisfaction
+ORD-10896,2026-11-04,Surat,Beauty,App,41,6.0,19.0,1262.42,3,4.25,No,2026-11,Wednesday,High Satisfaction
+ORD-11517,2026-01-07,Hyderabad,Home & Kitchen,Web,37,4.0,4.4,2181.53,4,3.8,0,2026-01,Wednesday,High Satisfaction
+ORD-11123,2024-02-05,Delhi,Sports,App,46,6.0,19.35,3124.22,1,4.6,0,2024-02,Monday,High Satisfaction
+ORD-11286,2026-05-10,Hyderabad,Beauty,App,49,4.0,29.5,717.4,4,4.5,0,2026-05,Sunday,High Satisfaction
+ORD-11178,,Ahmedabad,Beauty,App,41,4.0,33.0,1389.69,4,4.7,0,,,High Satisfaction
+ORD-10820,2024-09-27,Mumbai,Beauty,Web,67,2.0,10.1,838.9,3,3.6,0,2024-09,Friday,High Satisfaction
+ORD-10600,2024-10-03,Hyderabad,Beauty,App,41,2.0,16.5,1120.87,4,3.6,No,2024-10,Thursday,High Satisfaction
+ORD-11186,2025-12-16,Delhi,Beauty,App,41,6.0,19.5,1892.37,4,4.9,0,2025-12,Tuesday,High Satisfaction
+ORD-10645,2025-05-09,Ahmedabad,Electronics,Web,32,4.0,13.8,5749.82,6,2.8,No,2025-05,Friday,Low Satisfaction
+ORD-11432,2024-04-09,Delhi,Sports,Web,20,4.0,20.2,2536.75,2,4.4,0,2024-04,Tuesday,High Satisfaction
+ORD-11098,2024-02-22,Bengaluru,Home & Kitchen,App,31,5.0,25.3,4577.69,3,3.4,0,2024-02,Thursday,High Satisfaction
+ORD-10655,2025-10-23,Delhi,Home & Kitchen,Web,46,2.0,27.7,1673.61,6,3.6,0,2025-10,Thursday,High Satisfaction
+ORD-10617,2025-11-18,Delhi,Home & Kitchen,Web,62,1.0,31.9,1142.38,6,3.0,0,2025-11,Tuesday,High Satisfaction
+ORD-11356,2026-07-03,Ahmedabad,Electronics,Web,57,6.0,34.2,4440.08,5,4.8,1,2026-07,Friday,High Satisfaction
+ORD-11047,2025-03-13,Bengaluru,Home & Kitchen,App,24,6.0,22.2,4916.87,5,4.2,0,2025-03,Thursday,High Satisfaction
+ORD-10217,2024-10-01,Pune,Home & Kitchen,App,63,4.0,22.6,3399.44,3,4.1,1,2024-10,Tuesday,High Satisfaction
+ORD-10202,2025-05-03,Surat,Beauty,App,41,6.0,30.5,1381.88,5,3.6,,2025-05,Saturday,High Satisfaction
+ORD-11146,2024-04-02,Delhi,Apparel,App,30,7.0,32.9,2023.75,4,4.0,0,2024-04,Tuesday,High Satisfaction
+ORD-11518,2024-04-16,Bengaluru,Sports,Web,51,1.0,34.0,885.15,1,5.0,0,2024-04,Tuesday,High Satisfaction
+ORD-10684,2025-01-20,Ahmedabad,Electronics,App,62,6.0,24.2,9367.79,5,3.8,0,2025-01,Monday,High Satisfaction
+ORD-11212,2025-09-19,Ahmedabad,Electronics,Web,51,5.0,4.1,8705.87,5,3.9,0,2025-09,Friday,High Satisfaction
+ORD-10878,2024-02-28,Delhi,Apparel,Web,23,7.0,17.15,1897.01,2,4.9,0,2024-02,Wednesday,High Satisfaction
+ORD-10632,,Mumbai,Sports,App,34,7.0,23.8,2964.99,4,4.4,No,,,High Satisfaction
+ORD-10651,2024-12-23,Mumbai,Electronics,App,60,3.0,0.5,5827.47,2,4.5,0,2024-12,Monday,High Satisfaction
+ORD-10724,2024-07-16,Mumbai,Sports,Web,54,1.0,10.7,1236.44,3,4.7,0,2024-07,Tuesday,High Satisfaction
+ORD-10766,2026-07-22,Pune,Electronics,Web,66,2.0,20.5,3400.5,4,4.5,1,2026-07,Wednesday,High Satisfaction
+ORD-10585,2026-12-03,Hyderabad,Home & Kitchen,Web,23,6.0,13.0,3351.43,1,5.0,0,2026-12,Thursday,High Satisfaction
+ORD-10881,2026-11-18,Hyderabad,Electronics,App,27,3.0,16.6,6569.53,4,3.95,0,2026-11,Wednesday,High Satisfaction
+ORD-11096,2026-11-23,Hyderabad,Apparel,Web,69,7.0,27.0,2576.57,5,5.0,0,2026-11,Monday,High Satisfaction
+ORD-11376,2026-08-11,Delhi,Electronics,App,45,6.0,0.2,11404.96,3,5.0,0,2026-08,Tuesday,High Satisfaction
+ORD-10160,2026-07-16,Bengaluru,Electronics,App,30,1.0,32.8,2946.72,4,4.2,0,2026-07,Thursday,High Satisfaction
+ORD-10371,2026-03-27,Pune,Home & Kitchen,Web,38,4.0,22.6,4586.26,3,4.2,0,2026-03,Friday,High Satisfaction
+ORD-10030,2024-01-06,Jaipur,Home & Kitchen,App,28,5.0,3.1,3062.76,4,4.6,0,2024-01,Saturday,High Satisfaction
+ORD-10525,2024-12-28,Hyderabad,Apparel,App,31,5.0,25.4,2088.48,3,4.3,0,2024-12,Saturday,High Satisfaction
+ORD-11018,2025-08-12,Pune,Apparel,App,34,5.0,18.1,1897.01,2,4.7,No,2025-08,Tuesday,High Satisfaction
+ORD-10308,2026-08-01,Ahmedabad,Home & Kitchen,App,31,7.0,5.4,4848.37,4,3.9,0,2026-08,Saturday,High Satisfaction
+ORD-10419,2026-12-14,Pune,Home & Kitchen,App,59,4.0,2.5,2978.73,2,3.6,0,2026-12,Monday,High Satisfaction
+ORD-10978,2026-09-10,Delhi,Home & Kitchen,Web,46,2.0,20.6,2327.42,2,4.8,0,2026-09,Thursday,High Satisfaction
+ORD-10610,2026-04-25,Hyderabad,Apparel,Web,54,1.0,13.7,733.3,5,3.0,0,2026-04,Saturday,High Satisfaction
+ORD-11206,,Delhi,Beauty,App,41,4.0,26.0,1262.42,4,5.0,0,,,High Satisfaction
+ORD-10389,2025-02-12,Bengaluru,Beauty,App,44,2.0,19.9,935.72,5,4.1,0,2025-02,Wednesday,High Satisfaction
+ORD-10669,2025-10-17,Bengaluru,Beauty,App,22,2.0,26.3,1237.46,3,4.25,0,2025-10,Friday,High Satisfaction
+ORD-10233,2024-02-16,Ahmedabad,Home & Kitchen,App,32,4.0,24.5,3121.97,4,4.1,0,2024-02,Friday,High Satisfaction
+ORD-10156,2024-11-11,Hyderabad,Electronics,App,36,5.0,25.9,7550.19,4,4.3,0,2024-11,Monday,High Satisfaction
+ORD-10636,2025-11-07,Bengaluru,Apparel,App,39,2.0,25.3,1253.65,3,4.4,0,2025-11,Friday,High Satisfaction
+ORD-11380,2026-12-27,Jaipur,Apparel,App,45,4.0,29.4,1725.13,5,3.7,0,2026-12,Sunday,High Satisfaction
+ORD-11165,2024-06-03,Delhi,Home & Kitchen,Web,45,6.0,4.6,5099.82,3,3.6,0,2024-06,Monday,High Satisfaction
+ORD-10130,2025-07-19,Hyderabad,Home & Kitchen,Web,47,1.0,21.1,1375.58,4,4.2,0,2025-07,Saturday,High Satisfaction
+ORD-10287,2026-08-18,Bengaluru,Home & Kitchen,App,45,1.0,22.7,1884.09,7,2.7,No,2026-08,Tuesday,Low Satisfaction
+ORD-11366,2025-07-12,Mumbai,Electronics,Web,39,4.0,10.5,499999.0,6,4.8,0,2025-07,Saturday,High Satisfaction
+ORD-10569,2025-05-18,Bengaluru,Sports,Web,26,4.5,19.35,3885.27,6,4.3,1,2025-05,Sunday,High Satisfaction
+ORD-11228,2025-09-19,Bengaluru,Apparel,Web,42,2.0,3.2,1602.47,3,5.0,0,2025-09,Friday,High Satisfaction
+ORD-10825,2024-07-24,Surat,Sports,App,39,4.0,5.5,3271.26,3,4.5,0,2024-07,Wednesday,High Satisfaction
+ORD-10722,2026-12-05,Hyderabad,Electronics,Web,42,2.0,6.2,4289.06,5,4.4,0,2026-12,Saturday,High Satisfaction
+ORD-10982,2025-08-14,Surat,Beauty,App,26,6.0,12.6,1979.58,4,3.2,0,2025-08,Thursday,High Satisfaction
+ORD-11008,2024-07-13,Bengaluru,Beauty,Web,52,3.0,8.0,1270.36,3,3.6,0,2024-07,Saturday,High Satisfaction
+ORD-10043,,Pune,Electronics,Web,68,6.0,3.8,10517.97,4,3.2,0,,,High Satisfaction
+ORD-10654,2024-07-22,Bengaluru,Sports,Web,53,6.0,19.35,2082.39,3,4.9,No,2024-07,Monday,High Satisfaction
+ORD-11337,,Mumbai,Sports,App,46,4.0,10.6,2857.54,5,3.9,1,,,High Satisfaction
+ORD-10201,2024-01-11,Delhi,Electronics,App,35,1.0,14.7,3288.21,3,4.6,1,2024-01,Thursday,High Satisfaction
+ORD-10653,2026-02-15,Surat,Beauty,App,49,2.0,15.3,977.32,6,4.25,0,2026-02,Sunday,High Satisfaction
+ORD-11391,2024-02-27,Jaipur,Beauty,Web,54,1.0,0.0,840.63,2,4.25,0,2024-02,Tuesday,High Satisfaction
+ORD-10970,2026-10-28,Ahmedabad,Electronics,Web,19,2.0,30.1,4145.02,3,4.6,0,2026-10,Wednesday,High Satisfaction
+ORD-10666,2025-01-09,Hyderabad,Apparel,App,33,6.0,17.6,2474.37,4,5.0,0,2025-01,Thursday,High Satisfaction
+ORD-10529,2026-12-06,Jaipur,Apparel,Web,42,3.0,34.8,1446.39,5,4.1,No,2026-12,Sunday,High Satisfaction
+ORD-10447,,Mumbai,Beauty,App,30,1.0,3.5,1262.42,4,4.25,1,,,High Satisfaction
+ORD-10576,,Hyderabad,Electronics,App,28,5.0,29.8,6368.71,4,5.0,0,,,High Satisfaction
+ORD-10211,2026-05-22,Ahmedabad,Electronics,App,37,2.0,3.3,6337.9,1,5.0,0,2026-05,Friday,High Satisfaction
+ORD-10680,2025-10-15,Bengaluru,Electronics,App,67,4.0,6.6,8541.16,8,3.9,0,2025-10,Wednesday,High Satisfaction
+ORD-10908,,Surat,Sports,App,41,7.0,24.0,3261.6,5,5.0,0,,,High Satisfaction
+ORD-10696,2025-07-19,Delhi,Apparel,App,29,5.0,10.5,2831.34,3,5.0,0,2025-07,Saturday,High Satisfaction
+ORD-10718,2024-08-10,Bengaluru,Electronics,App,47,3.0,7.8,6553.43,4,4.2,1,2024-08,Saturday,High Satisfaction
+ORD-10784,2024-04-01,Pune,Sports,App,19,6.0,30.3,3577.01,3,4.4,0,2024-04,Monday,High Satisfaction
+ORD-10234,2026-11-27,Delhi,Electronics,Web,48,6.0,29.1,5777.31,4,4.4,0,2026-11,Friday,High Satisfaction
+ORD-10443,2025-07-09,Surat,Apparel,App,45,2.0,30.1,1272.89,3,4.95,0,2025-07,Wednesday,High Satisfaction
+ORD-10083,2024-08-13,Pune,Sports,Web,35,2.0,33.6,2643.8199999999997,4,4.2,0,2024-08,Tuesday,High Satisfaction
+ORD-10203,2025-03-08,Pune,Electronics,App,43,4.0,22.3,5371.35,2,4.8,0,2025-03,Saturday,High Satisfaction
+ORD-10207,2025-11-16,Jaipur,Apparel,App,66,1.0,27.0,980.03,4,3.6,0,2025-11,Sunday,High Satisfaction
+ORD-10412,,Jaipur,Electronics,App,26,3.0,10.9,3884.77,3,4.6,0,,,High Satisfaction
+ORD-10997,2025-06-19,Bengaluru,Home & Kitchen,Web,26,3.0,30.9,2124.32,4,4.0,0,2025-06,Thursday,High Satisfaction
+ORD-10317,2025-08-23,Bengaluru,Apparel,App,62,1.0,25.5,875.71,4,4.6,0,2025-08,Saturday,High Satisfaction
+ORD-10014,2024-03-28,Mumbai,Apparel,App,42,2.0,28.0,1125.77,3,5.0,0,2024-03,Thursday,High Satisfaction
+ORD-10126,2025-11-03,Surat,Electronics,Web,27,6.0,23.3,7955.66,4,4.0,0,2025-11,Monday,High Satisfaction
+ORD-11214,2024-12-22,Surat,Electronics,Web,39,2.0,17.9,3454.48,5,3.7,0,2024-12,Sunday,High Satisfaction
+ORD-10253,2026-03-28,Jaipur,Sports,Web,18,7.0,11.9,3500.54,1,5.0,0,2026-03,Saturday,High Satisfaction
+ORD-11276,2025-11-08,Ahmedabad,Apparel,App,32,4.0,32.4,1686.86,3,4.4,0,2025-11,Saturday,High Satisfaction
+ORD-10625,2026-01-17,Bengaluru,Home & Kitchen,App,36,5.0,3.8,4321.12,3,5.0,1,2026-01,Saturday,High Satisfaction
+ORD-10986,2025-03-21,Jaipur,Beauty,Web,41,7.0,1.0,1938.3,5,3.7,0,2025-03,Friday,High Satisfaction
+ORD-10273,2025-05-10,Bengaluru,Apparel,App,60,4.0,25.7,1576.25,3,4.6,0,2025-05,Saturday,High Satisfaction
+ORD-11473,2025-11-22,Ahmedabad,Beauty,App,57,3.0,13.5,1683.6,2,4.1,0,2025-11,Saturday,High Satisfaction
+ORD-10261,2024-08-15,Jaipur,Sports,App,35,4.5,22.1,3612.18,8,3.9,0,2024-08,Thursday,High Satisfaction
+ORD-10932,2026-06-27,Hyderabad,Electronics,Web,37,3.0,26.7,4258.98,1,5.0,,2026-06,Saturday,High Satisfaction
+ORD-10704,2024-11-19,Surat,Electronics,Web,20,7.0,16.25,6698.36,5,4.1,,2024-11,Tuesday,High Satisfaction
+ORD-11218,2024-08-04,Mumbai,Apparel,Web,59,6.0,13.3,2593.95,4,3.9,0,2024-08,Sunday,High Satisfaction
+ORD-10519,2026-01-15,Mumbai,Beauty,App,29,6.0,8.7,1736.38,4,4.25,0,2026-01,Thursday,High Satisfaction
+ORD-11042,2024-12-02,Jaipur,Home & Kitchen,Web,59,7.0,30.8,3307.24,4,4.0,0,2024-12,Monday,High Satisfaction
+ORD-11367,2024-10-03,Hyderabad,Sports,App,38,6.0,13.4,3406.18,4,3.6,0,2024-10,Thursday,High Satisfaction
+ORD-11201,2025-04-08,Ahmedabad,Apparel,Web,22,2.0,9.3,1499.3,4,4.1,0,2025-04,Tuesday,High Satisfaction
+ORD-10542,2024-08-10,Surat,Home & Kitchen,App,64,7.0,31.7,3421.45,4,4.3,0,2024-08,Saturday,High Satisfaction
+ORD-11073,2025-03-05,Ahmedabad,Electronics,App,66,1.0,16.25,3176.71,3,4.9,0,2025-03,Wednesday,High Satisfaction
+ORD-10401,2025-11-23,Delhi,Sports,App,41,3.0,5.5,1778.27,6,4.3,0,2025-11,Sunday,High Satisfaction
+ORD-10808,2026-07-17,Pune,Electronics,App,33,7.0,1.3,11620.44,4,3.8,0,2026-07,Friday,High Satisfaction
+ORD-11299,2026-07-21,Mumbai,Home & Kitchen,App,35,2.0,24.0,2398.97,3,4.8,0,2026-07,Tuesday,High Satisfaction
+ORD-11049,2025-10-02,Delhi,Electronics,Web,55,5.0,2.7,7184.46,3,4.2,0,2025-10,Thursday,High Satisfaction
+ORD-10131,2024-01-19,Delhi,Beauty,App,49,3.0,2.9,1609.03,4,4.0,0,2024-01,Friday,High Satisfaction
+ORD-10673,2026-04-02,Delhi,Beauty,App,41,1.0,18.5,682.1,6,3.7,0,2026-04,Thursday,High Satisfaction
+ORD-11090,2025-09-12,Surat,Apparel,Web,53,1.0,8.5,1092.93,5,4.1,0,2025-09,Friday,High Satisfaction
+ORD-11135,2026-08-26,Mumbai,Home & Kitchen,Web,40,4.0,33.5,2845.12,1,4.4,0,2026-08,Wednesday,High Satisfaction
+ORD-11057,2024-03-15,Jaipur,Home & Kitchen,Web,40,3.0,0.7,2959.03,5,3.5,0,2024-03,Friday,High Satisfaction
+ORD-10351,2026-04-26,Ahmedabad,Sports,App,35,7.0,7.5,750000.0,4,5.0,0,2026-04,Sunday,High Satisfaction
+ORD-11320,2024-10-10,Hyderabad,Home & Kitchen,Web,45,6.0,19.0,3258.19,4,4.95,No,2024-10,Thursday,High Satisfaction
+ORD-10730,2026-12-16,Hyderabad,Electronics,Web,54,7.0,17.6,8240.36,6,3.9,0,2026-12,Wednesday,High Satisfaction
+ORD-11357,2025-04-21,Hyderabad,Electronics,Web,65,4.0,9.3,5920.7,2,4.7,0,2025-04,Monday,High Satisfaction
+ORD-10062,2026-06-28,Surat,Home & Kitchen,App,54,2.0,31.3,2403.93,4,4.7,0,2026-06,Sunday,High Satisfaction
+ORD-10478,2026-02-19,Delhi,Electronics,Web,44,6.0,30.6,6556.41,4,4.3,0,2026-02,Thursday,High Satisfaction
+ORD-10975,2025-03-10,Bengaluru,Apparel,Web,53,3.0,5.3,999999.0,4,4.3,0,2025-03,Monday,High Satisfaction
+ORD-10338,2026-11-15,Pune,Beauty,Web,23,4.0,12.9,2034.72,3,4.75,0,2026-11,Sunday,High Satisfaction
+ORD-10993,2025-10-26,Surat,Sports,App,41,4.0,32.5,2037.96,4,4.4,0,2025-10,Sunday,High Satisfaction
+ORD-11420,,Bengaluru,Home & Kitchen,App,51,6.0,14.0,4953.3,5,4.5,0,,,High Satisfaction
+ORD-10044,2024-03-06,Delhi,Electronics,App,19,5.0,14.1,8647.75,5,4.3,0,2024-03,Wednesday,High Satisfaction
+ORD-10372,2024-05-25,Mumbai,Electronics,App,43,6.0,16.25,5827.47,4,5.0,0,2024-05,Saturday,High Satisfaction
+ORD-10887,2024-10-18,Pune,Home & Kitchen,Web,45,4.0,16.6,4044.16,1,5.0,0,2024-10,Friday,High Satisfaction
+ORD-10224,2024-06-26,Surat,Home & Kitchen,App,24,7.0,16.6,5775.77,3,4.2,0,2024-06,Wednesday,High Satisfaction
+ORD-10962,2024-07-13,Pune,Sports,App,27,5.0,6.9,3019.58,5,4.4,0,2024-07,Saturday,High Satisfaction
+ORD-10342,,Delhi,Beauty,App,27,5.0,20.1,1246.63,5,4.15,0,,,High Satisfaction
+ORD-11233,2024-10-02,Ahmedabad,Sports,Web,29,1.0,21.9,963.49,4,4.7,0,2024-10,Wednesday,High Satisfaction
+ORD-10028,2024-07-17,Pune,Home & Kitchen,Web,66,2.0,0.8,2691.22,5,3.8,0,2024-07,Wednesday,High Satisfaction
+ORD-10879,2024-11-04,Ahmedabad,Electronics,Web,62,5.0,16.25,7815.04,3,5.0,0,2024-11,Monday,High Satisfaction
+ORD-10396,2024-06-12,Delhi,Electronics,Web,43,6.0,9.5,9274.58,3,4.7,0,2024-06,Wednesday,High Satisfaction
+ORD-10800,2025-05-26,Jaipur,Apparel,Web,49,6.0,15.9,2891.47,4,4.3,No,2025-05,Monday,High Satisfaction
+ORD-10119,2026-01-22,Ahmedabad,Beauty,App,57,7.0,33.6,1679.72,6,3.0,1,2026-01,Thursday,High Satisfaction
+ORD-11285,,Delhi,Apparel,App,47,6.0,32.2,2412.65,3,4.6,0,,,High Satisfaction
+ORD-11158,2026-09-10,Mumbai,Home & Kitchen,App,49,6.0,2.9,5406.04,3,3.9,0,2026-09,Thursday,High Satisfaction
+ORD-10431,2024-11-27,Ahmedabad,Apparel,App,42,2.0,17.15,1162.02,2,4.2,0,2024-11,Wednesday,High Satisfaction
+ORD-10876,2024-10-23,Pune,Apparel,App,30,7.0,30.0,2447.73,4,5.0,0,2024-10,Wednesday,High Satisfaction
+ORD-11293,2024-03-21,Bengaluru,Apparel,Web,64,7.0,11.2,3278.13,2,5.0,0,2024-03,Thursday,High Satisfaction
+ORD-10640,2024-03-25,Ahmedabad,Electronics,App,64,1.0,2.8,4689.68,3,4.3,No,2024-03,Monday,High Satisfaction
+ORD-10369,2025-01-22,Surat,Apparel,Web,40,2.0,29.8,1124.88,4,4.7,0,2025-01,Wednesday,High Satisfaction
+ORD-11318,2026-07-21,Pune,Electronics,App,44,7.0,25.5,6904.25,6,3.9,0,2026-07,Tuesday,High Satisfaction
+ORD-11241,2025-09-03,Pune,Beauty,App,53,5.0,11.7,2430.38,4,4.7,0,2025-09,Wednesday,High Satisfaction
+ORD-11179,2024-11-13,Pune,Beauty,App,53,1.0,27.8,526.1,4,4.3,0,2024-11,Wednesday,High Satisfaction
+ORD-10006,2026-02-13,Surat,Apparel,App,32,5.0,24.4,1952.49,2,4.7,0,2026-02,Friday,High Satisfaction
+ORD-11355,2024-07-23,Bengaluru,Apparel,App,32,3.0,9.2,1897.01,7,3.6,1,2024-07,Tuesday,High Satisfaction
+ORD-10648,,Mumbai,Home & Kitchen,Web,23,4.0,16.6,999999.0,1,4.95,0,,,High Satisfaction
+ORD-11017,2026-03-20,Ahmedabad,Home & Kitchen,App,22,6.0,33.3,3451.32,1,5.0,0,2026-03,Friday,High Satisfaction
+ORD-10146,2026-04-10,Pune,Apparel,App,19,1.0,17.15,1034.11,7,5.0,0,2026-04,Friday,High Satisfaction
+ORD-10819,2024-05-22,Delhi,Sports,App,27,2.0,12.1,1825.7,2,5.0,1,2024-05,Wednesday,High Satisfaction
+ORD-10889,2025-06-26,Mumbai,Beauty,App,41,6.0,13.7,1913.63,5,4.0,,2025-06,Thursday,High Satisfaction
+ORD-11388,2026-01-25,Bengaluru,Electronics,App,43,5.0,16.25,9223.83,4,4.7,0,2026-01,Sunday,High Satisfaction
+ORD-10703,,Mumbai,Electronics,App,69,7.0,16.25,13803.53,2,4.2,0,,,High Satisfaction
+ORD-10278,2024-10-03,Ahmedabad,Apparel,App,43,1.0,23.1,998.44,4,4.9,0,2024-10,Thursday,High Satisfaction
+ORD-11160,2025-02-06,Delhi,Electronics,App,54,3.0,30.5,4544.76,3,4.8,No,2025-02,Thursday,High Satisfaction
+ORD-10360,2026-11-24,Hyderabad,Apparel,App,56,4.0,0.7,2794.5,5,3.7,0,2026-11,Tuesday,High Satisfaction
+ORD-10266,2025-12-13,Hyderabad,Apparel,Web,48,6.0,17.15,2615.31,3,3.6,0,2025-12,Saturday,High Satisfaction
+ORD-10012,2024-09-23,Surat,Electronics,Web,65,4.0,29.2,5021.52,5,4.4,0,2024-09,Monday,High Satisfaction
+ORD-10129,2026-11-13,New Delhi,Electronics,App,24,2.0,18.2,4243.83,4,4.3,,2026-11,Friday,High Satisfaction
+ORD-10598,2024-12-23,Ahmedabad,Apparel,App,33,4.0,26.8,1855.79,2,4.7,0,2024-12,Monday,High Satisfaction
+ORD-11257,2024-08-08,Hyderabad,Electronics,App,54,1.0,24.5,3575.87,3,4.1,0,2024-08,Thursday,High Satisfaction
+ORD-11487,2025-04-13,Jaipur,Apparel,App,48,4.0,17.15,1061.25,4,4.9,1,2025-04,Sunday,High Satisfaction
+ORD-10152,,"Surat, Gj",Beauty,Web,53,3.0,28.1,766.18,3,3.8,0,,,High Satisfaction
+ORD-10319,2026-02-16,Jaipur,Electronics,App,43,6.0,33.2,7774.22,5,3.6,0,2026-02,Monday,High Satisfaction
+ORD-11263,2026-04-08,Mumbai,Apparel,App,47,3.0,33.7,1101.14,3,5.0,0,2026-04,Wednesday,High Satisfaction
+ORD-10442,2024-01-15,Jaipur,Beauty,Web,23,7.0,31.4,1528.41,5,4.4,0,2024-01,Monday,High Satisfaction
+ORD-10063,2026-06-18,Delhi,Beauty,App,35,2.0,20.3,799.2,5,4.25,No,2026-06,Thursday,High Satisfaction
+ORD-11021,2026-04-17,Mumbai,Apparel,App,39,4.0,11.2,3669.1,5,4.3,0,2026-04,Friday,High Satisfaction
+ORD-10208,2025-03-04,Mumbai,Apparel,Web,28,2.0,26.3,1250.98,5,3.3,0,2025-03,Tuesday,High Satisfaction
+ORD-11340,2024-06-18,Jaipur,Electronics,Web,54,4.0,23.2,4339.14,4,4.6,0,2024-06,Tuesday,High Satisfaction
+ORD-11470,2024-07-01,Pune,Apparel,Web,27,1.0,10.2,1176.23,3,3.4,0,2024-07,Monday,High Satisfaction
+ORD-10852,2024-09-20,Ahmedabad,Apparel,App,67,3.0,16.5,1654.76,2,4.5,,2024-09,Friday,High Satisfaction
+ORD-11343,2026-06-03,Mumbai,Home & Kitchen,Web,56,4.0,15.6,2890.06,5,3.9,0,2026-06,Wednesday,High Satisfaction
+ORD-10313,2024-06-13,Delhi,Beauty,Web,48,5.0,6.9,1482.49,5,3.9,No,2024-06,Thursday,High Satisfaction
+ORD-10657,2024-06-18,Pune,Sports,App,57,5.0,12.6,3170.92,4,4.4,0,2024-06,Tuesday,High Satisfaction
+ORD-10038,2025-07-02,Ahmedabad,Apparel,App,30,1.0,8.5,975.81,3,4.3,0,2025-07,Wednesday,High Satisfaction
+ORD-10144,2025-04-28,Jaipur,Apparel,App,28,1.0,24.6,1034.14,5,4.3,0,2025-04,Monday,High Satisfaction
+ORD-11032,2026-01-10,Hyderabad,Home & Kitchen,Web,63,6.0,12.8,5005.19,3,4.9,0,2026-01,Saturday,High Satisfaction
+ORD-11277,,Mumbai,Electronics,App,39,4.0,15.3,5149.46,6,3.7,0,,,High Satisfaction
+ORD-10076,2024-04-18,Pune,Electronics,App,67,1.0,9.1,3951.93,1,4.2,1,2024-04,Thursday,High Satisfaction
+ORD-10115,2024-12-17,Delhi,Home & Kitchen,App,68,1.0,34.6,1454.03,4,4.1,0,2024-12,Tuesday,High Satisfaction
+ORD-10570,2024-03-07,Pune,Beauty,App,48,2.0,22.7,756.5,5,4.2,0,2024-03,Thursday,High Satisfaction
+ORD-11243,2024-05-07,Pune,Sports,Web,61,1.0,20.0,2643.8199999999997,4,4.0,0,2024-05,Tuesday,High Satisfaction
+ORD-10300,2025-09-15,Delhi,Electronics,Web,42,6.0,13.7,6537.19,6,4.0,0,2025-09,Monday,High Satisfaction
+ORD-10768,2024-06-13,Delhi,Sports,App,49,4.5,15.8,2876.92,6,3.4,0,2024-06,Thursday,High Satisfaction
+ORD-10495,2024-08-20,Hyderabad,Apparel,App,55,4.0,8.1,2057.12,4,4.3,0,2024-08,Tuesday,High Satisfaction
+ORD-10239,,Ahmedabad,Apparel,Web,26,4.0,16.8,1375.79,5,4.2,0,,,High Satisfaction
+ORD-11419,2026-01-17,Delhi,Apparel,Web,24,5.0,9.3,2229.98,3,5.0,,2026-01,Saturday,High Satisfaction
+ORD-10214,2026-04-28,Delhi,Home & Kitchen,Web,44,2.0,22.6,1600.14,4,4.5,0,2026-04,Tuesday,High Satisfaction
+ORD-11095,2024-01-04,New Delhi,Apparel,Web,32,4.0,17.15,2059.71,4,4.0,0,2024-01,Thursday,High Satisfaction
+ORD-11469,2024-04-14,Surat,Home & Kitchen,App,22,5.0,11.8,3895.99,4,3.4,0,2024-04,Sunday,High Satisfaction
+ORD-11283,2024-05-25,Mumbai,Beauty,App,46,2.0,23.5,957.21,3,4.5,,2024-05,Saturday,High Satisfaction
+ORD-10624,2024-03-27,Delhi,Electronics,App,21,4.0,24.3,8294.86,4,3.4,0,2024-03,Wednesday,High Satisfaction
+ORD-10522,2025-08-18,Delhi,Electronics,App,44,6.0,19.6,7442.65,3,4.6,0,2025-08,Monday,High Satisfaction
+ORD-10759,2025-08-23,Bengaluru,Apparel,Web,61,1.0,5.3,1500.58,1,3.8,No,2025-08,Saturday,High Satisfaction
+ORD-10679,2026-01-26,Hyderabad,Beauty,Web,41,4.0,16.6,1317.16,6,2.9,0,2026-01,Monday,Low Satisfaction
+ORD-11268,2025-04-09,Bengaluru,Beauty,Web,67,6.0,30.1,1496.63,1,5.0,0,2025-04,Wednesday,High Satisfaction
+ORD-11397,2025-07-17,Ahmedabad,Apparel,Web,62,3.0,21.4,1471.18,4,4.1,0,2025-07,Thursday,High Satisfaction
+ORD-11088,2024-03-18,Jaipur,Apparel,App,40,2.0,17.3,1834.25,3,4.5,1,2024-03,Monday,High Satisfaction
+ORD-10116,,Jaipur,Apparel,Web,30,2.0,17.2,1519.19,2,4.8,0,,,High Satisfaction
+ORD-11342,,Mumbai,Sports,Web,43,4.0,19.35,2818.11,3,5.0,0,,,High Satisfaction
+ORD-11102,2025-08-07,Pune,Apparel,Web,52,4.0,24.2,1669.8,4,4.2,1,2025-08,Thursday,High Satisfaction
+ORD-11488,2024-07-20,Ahmedabad,Beauty,App,31,4.0,16.6,1666.23,4,5.0,0,2024-07,Saturday,High Satisfaction
+ORD-10502,2025-12-11,Surat,Home & Kitchen,Web,69,4.0,29.6,2189.35,4,3.7,Yes,2025-12,Thursday,High Satisfaction
+ORD-10816,2025-08-25,Jaipur,Electronics,App,21,1.0,33.5,3005.54,6,3.7,0,2025-08,Monday,High Satisfaction
+ORD-10945,2025-08-08,Ahmedabad,Home & Kitchen,App,55,6.0,14.7,4678.47,4,4.4,,2025-08,Friday,High Satisfaction
+ORD-10995,2026-02-18,Mumbai,Home & Kitchen,App,55,7.0,9.0,5019.63,1,3.3,0,2026-02,Wednesday,High Satisfaction
+ORD-11168,2024-03-18,Jaipur,Home & Kitchen,Web,45,7.0,20.1,3734.94,1,5.0,0,2024-03,Monday,High Satisfaction
+ORD-10405,2024-07-16,Surat,Electronics,App,53,2.0,24.6,4644.8,4,3.9,0,2024-07,Tuesday,High Satisfaction
+ORD-11103,2024-04-08,Jaipur,Apparel,App,31,3.0,10.2,1672.16,2,5.0,No,2024-04,Monday,High Satisfaction
+ORD-10153,2025-01-04,Bengaluru,Electronics,Web,66,5.0,5.4,7889.72,7,3.3,0,2025-01,Saturday,High Satisfaction
+ORD-10407,2026-02-28,Jaipur,Beauty,Web,68,6.0,9.0,1809.44,5,4.25,No,2026-02,Saturday,High Satisfaction
+ORD-10791,2025-12-02,Hyderabad,Apparel,Web,20,7.0,13.8,3494.26,8,3.5,0,2025-12,Tuesday,High Satisfaction
+ORD-10572,2026-09-12,Ahmedabad,Beauty,App,41,1.0,33.6,999999.0,6,3.6,0,2026-09,Saturday,High Satisfaction
+ORD-10128,2024-07-09,Surat,Home & Kitchen,App,69,3.0,27.0,2551.2,4,3.4,1,2024-07,Tuesday,High Satisfaction
+ORD-10534,2024-11-18,Bengaluru,Apparel,App,31,4.0,27.1,1861.15,5,5.0,0,2024-11,Monday,High Satisfaction
+ORD-10960,2024-04-04,Jaipur,Apparel,Web,42,1.0,19.4,984.98,5,4.1,0,2024-04,Thursday,High Satisfaction
+ORD-10659,2025-10-05,Jaipur,Beauty,App,41,6.0,24.8,1922.61,2,5.0,1,2025-10,Sunday,High Satisfaction
+ORD-10548,2026-04-16,Hyderabad,Electronics,App,43,2.0,3.0,4947.7,2,4.2,0,2026-04,Thursday,High Satisfaction
+ORD-10547,2025-03-07,Jaipur,Sports,App,26,7.0,14.4,4800.12,6,4.4,No,2025-03,Friday,High Satisfaction
+ORD-10040,2024-03-15,Delhi,Apparel,Web,53,1.0,3.8,1130.4,4,3.5,0,2024-03,Friday,High Satisfaction
+ORD-10855,2024-04-20,Delhi,Home & Kitchen,Web,48,4.0,32.4,2914.66,3,5.0,0,2024-04,Saturday,High Satisfaction
+ORD-10365,2024-04-17,Hyderabad,Home & Kitchen,Web,56,7.0,16.6,3062.76,5,4.2,0,2024-04,Wednesday,High Satisfaction
+ORD-11392,2024-04-13,Surat,Electronics,Web,43,5.0,27.8,4433.36,6,3.4,0,2024-04,Saturday,High Satisfaction
+ORD-10295,2024-02-28,Ahmedabad,Electronics,Web,32,7.0,16.25,8780.73,3,4.2,0,2024-02,Wednesday,High Satisfaction
+ORD-10177,2026-06-08,Delhi,Home & Kitchen,App,42,6.0,22.3,4144.33,3,5.0,0,2026-06,Monday,High Satisfaction
+ORD-10123,2025-05-04,Pune,Sports,App,37,7.0,11.7,3634.2,3,4.5,No,2025-05,Sunday,High Satisfaction
+ORD-11045,2025-04-28,Mumbai,Apparel,App,53,4.0,16.7,2313.15,6,3.4,No,2025-04,Monday,High Satisfaction
+ORD-10124,2024-04-05,Hyderabad,Sports,Web,31,2.0,17.1,1666.87,3,4.5,0,2024-04,Friday,High Satisfaction
+ORD-11330,2026-11-05,Surat,Electronics,App,43,4.0,10.9,7677.45,5,4.2,0,2026-11,Thursday,High Satisfaction
+ORD-10752,,Hyderabad,Apparel,Web,21,3.0,30.5,1334.81,3,4.4,0,,,High Satisfaction
+ORD-10472,,Surat,Electronics,App,65,2.0,28.7,2929.58,4,4.6,0,,,High Satisfaction
+ORD-10719,2024-12-19,Pune,Electronics,App,49,2.0,16.25,4953.28,4,4.25,0,2024-12,Thursday,High Satisfaction
+ORD-10512,2025-06-27,Jaipur,Electronics,Web,30,3.0,10.2,6997.92,2,4.2,0,2025-06,Friday,High Satisfaction
+ORD-11260,2024-11-05,Bengaluru,Home & Kitchen,App,45,7.0,7.4,6474.46,3,4.1,0,2024-11,Tuesday,High Satisfaction
+ORD-10990,2024-12-12,Delhi,Home & Kitchen,Web,53,6.0,4.9,4210.3,4,4.5,0,2024-12,Thursday,High Satisfaction
+ORD-10968,2024-10-03,Jaipur,Electronics,Web,69,1.0,19.8,5827.47,6,3.4,0,2024-10,Thursday,High Satisfaction
+ORD-11457,2025-06-10,Ahmedabad,Sports,Web,41,4.5,23.3,1107.62,4,4.5,0,2025-06,Tuesday,High Satisfaction
+ORD-10958,2026-02-08,Hyderabad,Apparel,Web,65,3.0,25.1,1264.11,2,4.4,0,2026-02,Sunday,High Satisfaction
+ORD-11085,2024-01-28,Ahmedabad,Apparel,Web,21,1.0,26.4,686.11,4,3.2,0,2024-01,Sunday,High Satisfaction
+ORD-11116,2026-10-14,Bengaluru,Electronics,Web,66,4.0,32.3,5034.33,6,4.2,0,2026-10,Wednesday,High Satisfaction
+ORD-10714,2024-10-01,Hyderabad,Apparel,App,22,7.0,14.3,2825.22,3,4.5,0,2024-10,Tuesday,High Satisfaction
+ORD-10649,2025-04-19,Mumbai,Home & Kitchen,Web,62,4.0,4.7,1903.79,4,3.8,No,2025-04,Saturday,High Satisfaction
+ORD-11336,2025-03-11,Ahmedabad,Apparel,Web,66,7.0,30.7,2526.46,5,4.6,0,2025-03,Tuesday,High Satisfaction
+ORD-10806,2024-04-26,Ahmedabad,Beauty,Web,64,2.0,12.6,923.64,4,4.2,0,2024-04,Friday,High Satisfaction
+ORD-11234,,Ahmedabad,Home & Kitchen,Web,45,7.0,11.4,3062.76,5,4.6,0,,,High Satisfaction
+ORD-10916,2026-11-13,Hyderabad,Apparel,Web,55,2.0,17.1,889.01,2,4.5,0,2026-11,Friday,High Satisfaction
+ORD-10485,2025-10-24,Bengaluru,Electronics,App,63,7.0,28.0,9488.25,1,4.5,0,2025-10,Friday,High Satisfaction
+ORD-10316,2026-11-12,Ahmedabad,Beauty,App,36,7.0,25.5,1387.43,4,4.1,0,2026-11,Thursday,High Satisfaction
+ORD-10195,2024-09-25,Pune,Apparel,App,42,4.0,21.9,1524.2,4,4.3,0,2024-09,Wednesday,High Satisfaction
+ORD-11226,,Hyderabad,Apparel,App,36,4.0,12.6,2295.27,4,4.5,0,,,High Satisfaction
+ORD-10383,2024-08-20,Pune,Home & Kitchen,App,32,7.0,24.3,4031.4,4,4.3,0,2024-08,Tuesday,High Satisfaction
+ORD-11300,2025-04-11,Mumbai,Beauty,App,19,6.0,8.2,2429.99,3,4.7,0,2025-04,Friday,High Satisfaction
+ORD-10717,2025-02-05,Delhi,Home & Kitchen,App,45,1.0,7.4,2019.18,6,3.9,0,2025-02,Wednesday,High Satisfaction
+ORD-10853,2026-12-16,Mumbai,Beauty,Web,34,5.0,16.3,1283.76,2,4.25,0,2026-12,Wednesday,High Satisfaction
+ORD-11287,2026-04-04,Bengaluru,Beauty,App,23,5.0,27.3,1464.9,6,3.65,0,2026-04,Saturday,High Satisfaction
+ORD-10257,2026-08-15,Pune,Sports,App,46,7.0,8.6,3308.0,3,4.7,0,2026-08,Saturday,High Satisfaction
+ORD-10619,2025-02-12,Hyderabad,Electronics,App,37,3.0,30.8,3903.07,4,4.0,0,2025-02,Wednesday,High Satisfaction
+ORD-10456,2024-02-24,Bengaluru,Home & Kitchen,Web,26,4.0,3.6,3384.33,6,4.1,0,2024-02,Saturday,High Satisfaction
+ORD-11077,2026-02-22,Ahmedabad,Apparel,Web,31,4.0,17.15,2191.14,3,3.4,0,2026-02,Sunday,High Satisfaction
+ORD-11211,2025-03-23,Surat,Home & Kitchen,App,68,5.0,20.4,3112.88,4,4.0,0,2025-03,Sunday,High Satisfaction
+ORD-10565,2024-09-02,Jaipur,Electronics,Web,35,5.0,14.3,7300.43,3,5.0,0,2024-09,Monday,High Satisfaction
+ORD-11429,2026-06-20,Hyderabad,Electronics,Web,43,6.0,0.9,8194.56,4,3.1,0,2026-06,Saturday,High Satisfaction
+ORD-10667,2025-03-10,Jaipur,Apparel,App,42,2.0,29.9,1291.37,7,3.4,0,2025-03,Monday,High Satisfaction
+ORD-10259,,Hyderabad,Electronics,Web,43,1.0,23.8,3155.01,4,3.8,0,,,High Satisfaction
+ORD-10262,,Hyderabad,Electronics,Web,41,3.0,8.5,5148.02,4,4.4,0,,,High Satisfaction
+ORD-11389,2025-01-27,Surat,Home & Kitchen,App,46,4.0,8.6,3614.2,4,3.8,0,2025-01,Monday,High Satisfaction
+ORD-10520,2024-10-24,Hyderabad,Home & Kitchen,App,45,4.0,20.9,4248.58,4,3.2,0,2024-10,Thursday,High Satisfaction
+ORD-10612,2026-04-06,Delhi,Electronics,Web,23,3.0,18.4,5809.51,5,3.3,0,2026-04,Monday,High Satisfaction
+ORD-10016,2025-07-25,Delhi,Electronics,App,66,1.0,8.3,3869.91,3,4.2,0,2025-07,Friday,High Satisfaction
+ORD-11370,2026-10-27,Ahmedabad,Home & Kitchen,Web,56,6.0,24.3,499999.0,3,4.2,0,2026-10,Tuesday,High Satisfaction
+ORD-10080,2026-09-11,Hyderabad,Home & Kitchen,App,33,5.0,20.6,3835.52,5,4.2,0,2026-09,Friday,High Satisfaction
+ORD-10385,2025-06-05,Delhi,Electronics,Web,65,4.0,12.0,5604.43,3,5.0,0,2025-06,Thursday,High Satisfaction
+ORD-10678,2024-06-03,Mumbai,Electronics,App,43,6.0,9.3,750000.0,2,4.3,No,2024-06,Monday,High Satisfaction
+ORD-10015,2024-09-06,Jaipur,Home & Kitchen,App,27,3.0,17.3,3202.34,5,4.0,0,2024-09,Friday,High Satisfaction
+ORD-11329,2026-11-11,Jaipur,Beauty,Web,46,4.0,14.9,1439.28,4,4.5,0,2026-11,Wednesday,High Satisfaction
+ORD-10950,2026-12-12,Mumbai,Beauty,App,36,4.0,21.6,1391.89,3,4.1,0,2026-12,Saturday,High Satisfaction
+ORD-11007,2025-05-27,Jaipur,Sports,App,23,2.0,19.35,1808.55,4,5.0,0,2025-05,Tuesday,High Satisfaction
+ORD-10487,2024-11-08,Hyderabad,Sports,Web,23,1.0,10.3,1165.84,3,4.3,0,2024-11,Friday,High Satisfaction
+ORD-11402,2026-08-27,Ahmedabad,Apparel,Web,33,6.0,16.6,2573.07,8,4.5,0,2026-08,Thursday,High Satisfaction
+ORD-10065,2024-05-11,Delhi,Electronics,App,28,3.0,16.25,7616.79,3,4.5,0,2024-05,Saturday,High Satisfaction
+ORD-11111,2025-12-04,Delhi,Electronics,Web,22,3.0,11.6,5441.8,5,3.5,0,2025-12,Thursday,High Satisfaction
+ORD-10961,2025-02-20,Hyderabad,Apparel,Web,66,1.0,7.6,986.99,5,3.8,0,2025-02,Thursday,High Satisfaction
+ORD-10980,2025-08-11,Hyderabad,Apparel,App,23,7.0,2.4,1897.01,4,4.3,0,2025-08,Monday,High Satisfaction
+ORD-11509,2025-09-28,Hyderabad,Apparel,App,58,2.0,13.5,1686.89,1,5.0,0,2025-09,Sunday,High Satisfaction
+ORD-10597,2025-09-07,Hyderabad,Home & Kitchen,Web,18,4.0,10.4,2414.95,1,4.8,0,2025-09,Sunday,High Satisfaction
+ORD-10058,2025-07-18,Delhi,Apparel,Web,42,7.0,17.0,2972.3,3,3.9,Yes,2025-07,Friday,High Satisfaction
+ORD-10846,2026-11-12,Bengaluru,Apparel,Web,63,1.0,4.4,1237.72,6,4.3,0,2026-11,Thursday,High Satisfaction
+ORD-10088,2024-09-17,Bengaluru,Apparel,App,59,2.0,8.8,1517.98,1,5.0,0,2024-09,Tuesday,High Satisfaction
+ORD-10053,2024-01-24,Ahmedabad,Electronics,App,54,6.0,27.4,5827.47,3,4.1,0,2024-01,Wednesday,High Satisfaction
+ORD-10025,2025-01-22,Bengaluru,Sports,Web,67,7.0,20.3,3151.82,6,3.1,No,2025-01,Wednesday,High Satisfaction
+ORD-10356,2024-04-24,Surat,Apparel,App,53,2.0,17.15,1645.41,4,4.3,0,2024-04,Wednesday,High Satisfaction
+ORD-10871,2024-11-28,Bengaluru,Apparel,App,48,3.0,15.4,1529.48,4,4.0,0,2024-11,Thursday,High Satisfaction
+ORD-10254,2025-11-17,Surat,Beauty,App,45,4.0,21.6,1262.42,2,5.0,No,2025-11,Monday,High Satisfaction
+ORD-11132,2024-05-01,Ahmedabad,Apparel,App,57,2.0,10.1,1397.95,3,4.55,0,2024-05,Wednesday,High Satisfaction
+ORD-11417,2026-10-22,Jaipur,Beauty,App,41,3.0,18.1,1152.95,4,3.2,1,2026-10,Thursday,High Satisfaction
+ORD-11325,2024-02-13,Ahmedabad,Apparel,App,59,5.0,17.15,1897.01,4,4.3,0,2024-02,Tuesday,High Satisfaction
+ORD-10017,,Bengaluru,Home & Kitchen,Web,33,7.0,30.3,3441.31,5,4.5,0,,,High Satisfaction
+ORD-10837,2026-09-10,Delhi,Apparel,Web,42,5.0,34.4,1767.69,5,4.1,0,2026-09,Thursday,High Satisfaction
+ORD-10580,2025-11-28,Jaipur,Apparel,App,37,4.0,8.9,2590.74,2,4.7,0,2025-11,Friday,High Satisfaction
+ORD-10985,2025-04-21,Ahmedabad,Electronics,Web,64,7.0,16.25,9499.42,4,4.3,0,2025-04,Monday,High Satisfaction
+ORD-10602,2026-06-27,Ahmedabad,Beauty,App,28,5.0,26.4,1266.84,4,4.25,No,2026-06,Saturday,High Satisfaction
+ORD-11004,2026-03-27,Pune,Apparel,App,67,6.0,22.2,1897.01,3,5.0,No,2026-03,Friday,High Satisfaction
+ORD-10898,2024-03-02,Surat,Apparel,App,48,3.0,10.8,1810.24,6,3.9,0,2024-03,Saturday,High Satisfaction
+ORD-11501,2026-03-13,Pune,Home & Kitchen,Web,39,5.0,0.8,4643.94,5,3.7,0,2026-03,Friday,High Satisfaction
+ORD-10363,2025-01-16,Jaipur,Electronics,Web,31,2.0,10.2,4365.78,1,4.0,0,2025-01,Thursday,High Satisfaction
+ORD-10637,2026-09-07,Jaipur,Beauty,Web,41,5.0,10.6,1763.56,5,4.1,1,2026-09,Monday,High Satisfaction
+ORD-11002,2024-01-22,Bengaluru,Electronics,App,23,6.0,18.9,7464.92,2,5.0,0,2024-01,Monday,High Satisfaction
+ORD-10036,2024-12-05,Surat,Apparel,App,25,5.0,30.9,1879.62,1,5.0,0,2024-12,Thursday,High Satisfaction
+ORD-10096,,Mumbai,Home & Kitchen,Web,45,4.0,0.3,4201.55,3,3.7,0,,,High Satisfaction
+ORD-11498,2025-04-09,Hyderabad,Electronics,App,44,5.0,29.6,5518.7,4,5.0,0,2025-04,Wednesday,High Satisfaction
+ORD-11080,2025-05-06,Ahmedabad,Home & Kitchen,Web,43,6.0,12.4,4578.36,3,4.2,No,2025-05,Tuesday,High Satisfaction
+ORD-10498,2026-04-28,Ahmedabad,Electronics,Web,45,7.0,32.0,8519.96,3,4.5,0,2026-04,Tuesday,High Satisfaction
+ORD-10134,2025-10-14,Mumbai,Beauty,App,41,4.0,1.3,1310.97,5,3.7,No,2025-10,Tuesday,High Satisfaction
+ORD-10504,2024-04-19,Mumbai,Home & Kitchen,Web,51,3.0,26.2,1812.46,4,4.1,0,2024-04,Friday,High Satisfaction
+ORD-10781,2026-12-27,Ahmedabad,Home & Kitchen,App,25,1.0,6.1,1418.11,5,4.2,0,2026-12,Sunday,High Satisfaction
+ORD-10350,2026-05-28,Pune,Beauty,Web,35,1.0,4.2,874.11,4,4.25,0,2026-05,Thursday,High Satisfaction
+ORD-10482,2025-03-09,Delhi,Apparel,App,67,3.0,4.4,2319.23,6,4.6,0,2025-03,Sunday,High Satisfaction
+ORD-10787,,Bengaluru,Electronics,App,56,2.0,5.3,5633.03,1,4.9,0,,,High Satisfaction
+ORD-11463,2024-08-01,Bengaluru,Apparel,Web,42,5.0,8.4,2608.83,4,3.8,0,2024-08,Thursday,High Satisfaction
+ORD-10137,,Surat,Electronics,Web,36,1.0,27.5,2702.12,3,5.0,0,,,High Satisfaction
+ORD-10681,2026-05-03,Bengaluru,Home & Kitchen,App,51,2.0,32.4,1601.65,3,4.6,0,2026-05,Sunday,High Satisfaction
+ORD-10386,2024-10-22,Pune,Apparel,App,22,3.0,5.4,1926.21,1,4.2,1,2024-10,Tuesday,High Satisfaction
+ORD-10249,2026-06-04,Mumbai,Home & Kitchen,App,51,2.0,0.1,2733.69,5,3.8,0,2026-06,Thursday,High Satisfaction
+ORD-11200,2026-10-12,Hyderabad,Home & Kitchen,App,31,6.0,16.6,4224.07,4,4.2,0,2026-10,Monday,High Satisfaction
+ORD-11308,2024-02-28,Ahmedabad,Apparel,Web,42,1.0,14.7,993.11,4,4.2,0,2024-02,Wednesday,High Satisfaction
+ORD-10939,2026-04-26,Bengaluru,Apparel,App,33,4.0,32.4,1623.11,4,5.0,0,2026-04,Sunday,High Satisfaction
+ORD-10099,2024-10-14,Surat,Sports,Web,41,1.0,19.4,949.23,4,4.6,1,2024-10,Monday,High Satisfaction
+ORD-10560,2026-08-25,Hyderabad,Apparel,Web,59,6.0,12.9,2132.14,5,4.3,0,2026-08,Tuesday,High Satisfaction
+ORD-10294,2025-10-02,Delhi,Apparel,App,25,1.0,14.6,1085.09,2,5.0,0,2025-10,Thursday,High Satisfaction
+ORD-10935,2025-08-17,Ahmedabad,Home & Kitchen,Web,56,1.0,4.1,1139.11,3,3.6,0,2025-08,Sunday,High Satisfaction
+ORD-10223,2026-12-28,Bengaluru,Beauty,App,19,4.0,31.0,641.53,6,4.5,0,2026-12,Monday,High Satisfaction
+ORD-10154,2024-12-21,Pune,Apparel,Web,57,3.0,12.4,1586.67,1,5.0,0,2024-12,Saturday,High Satisfaction
+ORD-11252,2024-12-08,Mumbai,Sports,App,67,1.0,25.1,1292.72,4,4.8,0,2024-12,Sunday,High Satisfaction
+ORD-11339,2025-06-22,Hyderabad,Home & Kitchen,App,23,5.0,6.9,3731.82,3,5.0,0,2025-06,Sunday,High Satisfaction
+ORD-10400,2025-01-08,Mumbai,Apparel,App,39,7.0,34.5,2194.49,4,4.1,0,2025-01,Wednesday,High Satisfaction
+ORD-10523,2026-12-27,Pune,Electronics,App,67,4.0,15.3,3180.09,6,4.4,0,2026-12,Sunday,High Satisfaction
+ORD-11131,2025-07-19,Pune,Electronics,Web,43,6.0,6.8,7905.3,6,3.6,0,2025-07,Saturday,High Satisfaction
+ORD-11375,2024-12-02,Bengaluru,Home & Kitchen,Web,57,4.0,25.2,1526.83,1,4.2,0,2024-12,Monday,High Satisfaction
+ORD-11124,2024-03-24,Delhi,Electronics,Web,21,5.0,23.9,6998.94,3,4.5,0,2024-03,Sunday,High Satisfaction
+ORD-11436,2025-03-26,Pune,Apparel,App,52,1.0,1.3,1258.86,7,4.1,0,2025-03,Wednesday,High Satisfaction
+ORD-11423,2024-12-15,Mumbai,Electronics,Web,24,3.0,3.0,6390.82,4,4.1,0,2024-12,Sunday,High Satisfaction
+ORD-11386,2024-04-26,Mumbai,Home & Kitchen,Web,35,1.0,7.6,2139.24,2,4.5,0,2024-04,Friday,High Satisfaction
+ORD-11437,2025-06-21,Jaipur,Apparel,Web,39,5.0,30.6,1777.6,5,3.7,,2025-06,Saturday,High Satisfaction
+ORD-10562,2026-05-22,Jaipur,Home & Kitchen,App,25,3.0,34.1,2033.53,4,4.2,0,2026-05,Friday,High Satisfaction
+ORD-10167,2024-06-14,Pune,Apparel,App,42,3.0,20.0,1660.37,4,4.5,0,2024-06,Friday,High Satisfaction
+ORD-10754,2025-01-05,Pune,Apparel,Web,19,2.0,32.4,879.8,4,4.1,0,2025-01,Sunday,High Satisfaction
+ORD-10835,2025-01-18,Ahmedabad,Beauty,App,35,4.0,28.4,1073.67,7,3.4,No,2025-01,Saturday,High Satisfaction
+ORD-10536,2024-02-01,Delhi,Sports,App,27,7.0,7.4,3709.27,3,4.8,0,2024-02,Thursday,High Satisfaction
+ORD-10023,2024-04-05,Pune,Beauty,Web,47,6.0,10.3,750000.0,4,4.9,0,2024-04,Friday,High Satisfaction
+ORD-10644,2025-02-11,Delhi,Apparel,App,25,7.0,11.0,750000.0,5,4.9,,2025-02,Tuesday,High Satisfaction
+ORD-10199,2025-11-21,Ahmedabad,Electronics,App,64,1.0,16.3,2388.33,5,4.3,1,2025-11,Friday,High Satisfaction
+ORD-10671,2025-09-05,Bengaluru,Electronics,Web,18,1.0,9.6,3303.32,4,3.6,0,2025-09,Friday,High Satisfaction
+ORD-10245,2026-12-16,Mumbai,Beauty,Web,52,6.0,20.7,1262.42,4,4.0,0,2026-12,Wednesday,High Satisfaction
+ORD-10467,2024-03-11,Ahmedabad,Sports,App,41,5.0,0.5,2643.8199999999997,6,3.9,0,2024-03,Monday,High Satisfaction
+ORD-11026,2025-05-08,Surat,Home & Kitchen,App,20,7.0,13.9,4760.19,4,3.8,0,2025-05,Thursday,High Satisfaction
+ORD-10509,2024-07-17,Bengaluru,Apparel,App,52,2.0,5.0,1693.62,3,4.7,1,2024-07,Wednesday,High Satisfaction
+ORD-10143,2026-04-17,Hyderabad,Home & Kitchen,Web,28,5.0,26.1,3323.01,3,4.2,0,2026-04,Friday,High Satisfaction
+ORD-10917,2026-12-03,Hyderabad,Home & Kitchen,App,45,1.0,0.4,1741.55,4,4.2,0,2026-12,Thursday,High Satisfaction
+ORD-10491,2025-05-01,Mumbai,Sports,Web,41,2.0,32.3,1306.66,1,4.9,0,2025-05,Thursday,High Satisfaction
+ORD-10377,2024-06-14,Hyderabad,Sports,Web,34,5.0,19.35,2571.43,2,4.4,0,2024-06,Friday,High Satisfaction
+ORD-10390,2025-11-15,Bengaluru,Apparel,Web,29,7.0,8.6,3502.79,3,4.5,0,2025-11,Saturday,High Satisfaction
+ORD-11240,2026-10-17,Surat,Home & Kitchen,Web,45,2.0,21.3,1786.72,5,3.4,0,2026-10,Saturday,High Satisfaction
+ORD-11347,2025-11-28,Mumbai,Apparel,Web,32,5.0,3.2,2655.67,1,5.0,0,2025-11,Friday,High Satisfaction
+ORD-10481,2026-01-18,Hyderabad,Electronics,App,37,6.0,18.1,5827.47,5,3.7,1,2026-01,Sunday,High Satisfaction
+ORD-11020,2026-10-19,Pune,Electronics,App,59,2.0,27.4,4326.93,2,4.8,No,2026-10,Monday,High Satisfaction
+ORD-10403,2024-03-01,Ahmedabad,Apparel,App,63,4.0,13.6,2171.75,4,4.4,0,2024-03,Friday,High Satisfaction
+ORD-10883,,Bengaluru,Electronics,App,24,1.0,6.4,3706.38,4,3.3,0,,,High Satisfaction
+ORD-10225,2024-10-10,Mumbai,Sports,Web,20,5.0,18.8,2643.8199999999997,2,4.8,0,2024-10,Thursday,High Satisfaction
+ORD-10712,2026-01-27,Ahmedabad,Home & Kitchen,Web,33,2.0,16.6,1963.64,4,5.0,0,2026-01,Tuesday,High Satisfaction
+ORD-10664,2025-10-10,Mumbai,Home & Kitchen,Web,26,4.0,20.9,3026.28,2,4.3,No,2025-10,Friday,High Satisfaction
+ORD-10271,2025-12-09,Delhi,Apparel,App,42,7.0,24.1,2905.22,3,3.9,0,2025-12,Tuesday,High Satisfaction
+ORD-11153,2024-03-18,"Surat, Gj",Beauty,App,43,4.0,19.1,1159.34,3,3.6,1,2024-03,Monday,High Satisfaction
+ORD-10801,2024-11-02,Surat,Electronics,Web,62,5.0,4.3,6421.99,3,4.0,0,2024-11,Saturday,High Satisfaction
+ORD-10788,2024-02-24,Surat,Sports,Web,41,4.0,16.9,2641.93,4,4.1,No,2024-02,Saturday,High Satisfaction
+ORD-10778,2026-03-11,Surat,Home & Kitchen,App,22,6.0,32.0,3633.47,3,5.0,0,2026-03,Wednesday,High Satisfaction
+ORD-11137,2024-03-19,Mumbai,Sports,App,27,5.0,31.0,3026.92,4,3.4,0,2024-03,Tuesday,High Satisfaction
+ORD-10903,2026-04-27,Delhi,Electronics,Web,56,4.0,4.8,5827.47,3,4.1,0,2026-04,Monday,High Satisfaction
+ORD-10248,2025-10-22,Ahmedabad,Electronics,App,45,4.0,27.6,7247.37,3,4.1,0,2025-10,Wednesday,High Satisfaction
+ORD-11461,2026-02-07,Delhi,Apparel,App,42,7.0,11.9,2328.08,2,4.8,0,2026-02,Saturday,High Satisfaction
+ORD-11307,2024-08-25,Jaipur,Electronics,Web,41,3.0,30.3,4572.49,2,4.2,0,2024-08,Sunday,High Satisfaction
+ORD-10817,2024-08-24,Mumbai,Home & Kitchen,Web,49,2.0,25.8,1898.48,5,4.8,0,2024-08,Saturday,High Satisfaction
+ORD-10305,2025-05-06,Jaipur,Apparel,Web,40,6.0,6.7,2455.06,3,4.35,0,2025-05,Tuesday,High Satisfaction
+ORD-10453,2026-03-25,Hyderabad,Beauty,App,30,7.0,11.8,2098.27,7,2.8,1,2026-03,Wednesday,Low Satisfaction
+ORD-11074,2026-07-04,Hyderabad,Electronics,Web,54,4.0,2.6,5550.98,2,4.6,1,2026-07,Saturday,High Satisfaction
+ORD-10541,2025-09-24,Delhi,Electronics,Web,41,4.0,4.6,5748.89,5,4.2,0,2025-09,Wednesday,High Satisfaction
+ORD-11248,2026-03-09,Jaipur,Electronics,App,58,4.0,34.1,5827.47,6,2.7,1,2026-03,Monday,Low Satisfaction
+ORD-11126,2026-02-03,Hyderabad,Home & Kitchen,App,56,3.0,32.3,2238.07,3,4.7,0,2026-02,Tuesday,High Satisfaction
+ORD-10376,2026-08-16,Pune,Home & Kitchen,Web,33,7.0,31.7,3159.3,7,3.7,0,2026-08,Sunday,High Satisfaction
+ORD-10301,2024-12-12,Jaipur,Home & Kitchen,Web,65,6.0,16.6,2636.38,4,4.9,0,2024-12,Thursday,High Satisfaction
+ORD-11364,2026-03-03,Hyderabad,Apparel,Web,51,1.0,17.15,801.99,4,4.0,0,2026-03,Tuesday,High Satisfaction
+ORD-10213,2025-06-16,Hyderabad,Sports,Web,55,4.0,25.8,2618.5,3,4.95,0,2025-06,Monday,High Satisfaction
+ORD-10616,2025-07-13,Mumbai,Apparel,Web,31,4.0,8.6,2211.86,3,3.6,0,2025-07,Sunday,High Satisfaction
+ORD-10854,2026-05-17,Delhi,Home & Kitchen,App,41,4.0,16.6,499999.0,3,4.7,0,2026-05,Sunday,High Satisfaction
+ORD-10362,2025-12-11,Pune,Home & Kitchen,App,65,2.0,16.4,2446.05,5,4.2,0,2025-12,Thursday,High Satisfaction
+ORD-10951,2024-12-11,Delhi,Home & Kitchen,App,45,3.0,14.7,3085.96,4,3.5,0,2024-12,Wednesday,High Satisfaction
+ORD-10314,2025-02-11,Delhi,Apparel,App,36,5.0,6.3,3286.1,5,4.3,0,2025-02,Tuesday,High Satisfaction
+ORD-10101,2026-07-20,Jaipur,Electronics,Web,50,1.0,26.8,2177.24,3,5.0,0,2026-07,Monday,High Satisfaction
+ORD-11005,2025-01-04,Surat,Electronics,App,43,3.0,32.9,4020.75,6,3.3,0,2025-01,Saturday,High Satisfaction
+ORD-10020,2025-05-26,Ahmedabad,Apparel,App,52,2.0,34.2,820.3,2,4.5,0,2025-05,Monday,High Satisfaction
+ORD-10022,,Bengaluru,Electronics,Web,39,6.0,12.0,9604.67,5,3.3,Yes,,,High Satisfaction
+ORD-11478,2025-02-24,Bengaluru,Apparel,App,38,6.0,31.6,2313.99,4,4.3,0,2025-02,Monday,High Satisfaction
+ORD-10736,2024-12-01,Surat,Apparel,App,61,4.0,25.6,1945.74,4,4.2,0,2024-12,Sunday,High Satisfaction
+ORD-10707,2024-10-19,Pune,Apparel,App,37,7.0,34.8,2466.37,4,4.8,0,2024-10,Saturday,High Satisfaction
+ORD-10433,2025-04-05,Mumbai,Sports,Web,56,6.0,13.3,3132.08,1,4.4,0,2025-04,Saturday,High Satisfaction
+ORD-10236,2026-06-01,Mumbai,Electronics,App,58,3.0,32.1,2831.81,4,4.3,0,2026-06,Monday,High Satisfaction
+ORD-11354,2024-07-18,Ahmedabad,Electronics,App,48,4.0,34.4,5266.47,4,3.6,No,2024-07,Thursday,High Satisfaction
+ORD-11034,2024-07-01,Jaipur,Apparel,Web,51,6.0,5.6,2251.25,7,4.1,0,2024-07,Monday,High Satisfaction
+ORD-10894,2026-07-24,Bengaluru,Electronics,Web,43,3.0,16.1,5932.03,3,5.0,0,2026-07,Friday,High Satisfaction
+ORD-10954,2025-11-12,Jaipur,Electronics,Web,26,2.0,34.6,3679.27,3,4.5,0,2025-11,Wednesday,High Satisfaction
+ORD-10171,2026-02-25,Pune,Apparel,App,66,4.0,22.9,2039.99,4,4.05,0,2026-02,Wednesday,High Satisfaction
+ORD-10656,2024-02-03,Ahmedabad,Beauty,App,31,2.0,21.4,869.14,5,4.0,0,2024-02,Saturday,High Satisfaction
+ORD-11361,2024-01-08,Mumbai,Electronics,App,25,6.0,10.9,9500.76,4,4.4,0,2024-01,Monday,High Satisfaction
+ORD-10670,2026-12-22,Delhi,Beauty,App,45,1.0,33.0,414.52,1,5.0,0,2026-12,Tuesday,High Satisfaction
+ORD-11070,2024-10-22,Ahmedabad,Electronics,App,45,3.0,16.5,5753.52,4,3.9,0,2024-10,Tuesday,High Satisfaction
+ORD-10603,2024-07-07,Jaipur,Beauty,App,39,5.0,23.6,1392.67,5,3.8,0,2024-07,Sunday,High Satisfaction
+ORD-10822,2025-02-03,Delhi,Beauty,Web,29,4.0,9.9,1040.53,5,4.2,0,2025-02,Monday,High Satisfaction
+ORD-11505,2024-02-19,Mumbai,Home & Kitchen,App,45,3.0,16.6,2641.79,4,3.9,0,2024-02,Monday,High Satisfaction
+ORD-10828,2024-10-26,Delhi,Home & Kitchen,Web,63,2.0,16.6,1440.71,6,4.4,,2024-10,Saturday,High Satisfaction
+ORD-11027,2026-09-25,Delhi,Apparel,Web,31,7.0,24.8,3019.09,5,4.2,0,2026-09,Friday,High Satisfaction
+ORD-11399,2025-03-01,Jaipur,Apparel,Web,62,1.0,17.15,1022.58,4,4.9,0,2025-03,Saturday,High Satisfaction
+ORD-10685,2024-12-19,Pune,Electronics,App,45,1.0,0.5,4199.42,3,3.9,0,2024-12,Thursday,High Satisfaction
+ORD-10367,2024-04-10,Pune,Electronics,App,61,2.0,13.1,4387.87,3,4.1,0,2024-04,Wednesday,High Satisfaction
+ORD-11414,2025-02-06,Mumbai,Apparel,App,33,7.0,2.3,3759.67,4,4.3,0,2025-02,Thursday,High Satisfaction
+ORD-10299,2025-04-02,Jaipur,Home & Kitchen,App,55,1.0,18.7,1668.59,5,4.0,1,2025-04,Wednesday,High Satisfaction
+ORD-10048,2026-09-02,Ahmedabad,Beauty,Web,42,5.0,16.6,1232.32,1,5.0,0,2026-09,Wednesday,High Satisfaction
+ORD-10147,2024-08-01,Ahmedabad,Beauty,App,56,4.0,6.8,1802.35,3,4.25,0,2024-08,Thursday,High Satisfaction
+ORD-11404,2026-08-19,Jaipur,Electronics,App,25,1.0,3.2,5827.47,5,3.9,0,2026-08,Wednesday,High Satisfaction
+ORD-10070,2024-09-16,Hyderabad,Apparel,Web,28,2.0,34.6,1897.01,4,3.4,No,2024-09,Monday,High Satisfaction
+ORD-10378,2025-04-09,Delhi,Home & Kitchen,App,34,2.0,15.3,2058.89,5,4.1,0,2025-04,Wednesday,High Satisfaction
+ORD-10193,2025-02-19,Pune,Apparel,Web,63,7.0,15.8,2327.77,4,3.9,1,2025-02,Wednesday,High Satisfaction
+ORD-11143,,Jaipur,Apparel,Web,41,1.0,0.3,1057.99,3,4.3,1,,,High Satisfaction
+ORD-10515,2025-07-28,Bengaluru,Beauty,App,64,1.0,7.0,692.07,3,4.8,0,2025-07,Monday,High Satisfaction
+ORD-11013,2025-02-17,Pune,Beauty,Web,41,1.0,7.1,810.02,1,4.25,No,2025-02,Monday,High Satisfaction
+ORD-11438,2025-07-16,Delhi,Electronics,Web,43,1.0,11.3,3610.95,2,4.3,0,2025-07,Wednesday,High Satisfaction
+ORD-10904,2026-08-10,Hyderabad,Apparel,Web,32,1.0,23.0,1016.89,5,3.6,0,2026-08,Monday,High Satisfaction
+ORD-10077,2026-11-18,Delhi,Sports,Web,21,1.0,6.9,2643.8199999999997,3,4.4,1,2026-11,Wednesday,High Satisfaction
+ORD-10331,2025-01-07,Pune,Beauty,App,25,3.0,16.6,750000.0,4,4.5,0,2025-01,Tuesday,High Satisfaction
+ORD-10827,2025-10-16,Jaipur,Home & Kitchen,App,25,3.0,13.9,2859.53,1,4.2,0,2025-10,Thursday,High Satisfaction
+ORD-11326,2025-10-05,Mumbai,Home & Kitchen,Web,40,4.0,24.2,3132.25,3,4.4,No,2025-10,Sunday,High Satisfaction
+ORD-11496,2025-08-07,Mumbai,Electronics,Web,46,3.0,8.3,5945.43,1,5.0,1,2025-08,Thursday,High Satisfaction
+ORD-10693,2026-12-04,Ahmedabad,Apparel,App,69,6.0,31.9,1972.81,1,5.0,0,2026-12,Friday,High Satisfaction
+ORD-10528,2024-11-04,Ahmedabad,Apparel,App,61,4.0,8.5,2333.35,3,4.3,0,2024-11,Monday,High Satisfaction
+ORD-11166,2024-10-03,Jaipur,Home & Kitchen,App,41,6.0,14.7,3062.76,6,4.2,0,2024-10,Thursday,High Satisfaction
+ORD-10140,2025-04-11,Jaipur,Beauty,App,29,1.0,15.0,778.85,4,4.5,0,2025-04,Friday,High Satisfaction
+ORD-10831,2024-03-27,Surat,Electronics,Web,65,1.0,17.7,2737.02,4,4.2,1,2024-03,Wednesday,High Satisfaction
+ORD-10981,2026-05-21,Jaipur,Home & Kitchen,App,56,2.0,29.1,1567.37,3,4.7,0,2026-05,Thursday,High Satisfaction
+ORD-11396,2025-10-13,Mumbai,Apparel,App,22,6.0,0.4,1908.37,4,4.7,1,2025-10,Monday,High Satisfaction
+ORD-10946,2024-02-19,Ahmedabad,Beauty,App,41,5.0,4.8,1262.42,5,5.0,,2024-02,Monday,High Satisfaction
+ORD-10162,2026-10-11,Delhi,Home & Kitchen,Web,52,1.0,16.6,3062.76,3,5.0,No,2026-10,Sunday,High Satisfaction
+ORD-10113,2026-07-23,Surat,Sports,App,56,4.0,17.0,2643.8199999999997,4,4.3,0,2026-07,Thursday,High Satisfaction
+ORD-10803,2024-03-07,Delhi,Electronics,App,36,1.0,28.9,2525.49,1,5.0,0,2024-03,Thursday,High Satisfaction
+ORD-11016,2025-02-23,Bengaluru,Home & Kitchen,Web,21,4.0,12.9,3509.18,7,4.7,No,2025-02,Sunday,High Satisfaction
+ORD-10559,2026-06-26,Bengaluru,Beauty,App,53,4.0,4.3,1453.96,2,4.5,0,2026-06,Friday,High Satisfaction
+ORD-11317,2025-04-10,Hyderabad,Home & Kitchen,Web,42,1.0,10.8,2031.46,5,3.6,0,2025-04,Thursday,High Satisfaction
+ORD-10530,2024-04-07,Pune,Apparel,App,42,7.0,23.5,3344.6,2,5.0,0,2024-04,Sunday,High Satisfaction
+ORD-10847,2026-11-13,Hyderabad,Home & Kitchen,App,45,6.0,35.0,3035.57,3,4.0,No,2026-11,Friday,High Satisfaction
+ORD-11335,2025-05-18,Bengaluru,Home & Kitchen,App,45,1.0,8.0,1766.86,3,4.7,0,2025-05,Sunday,High Satisfaction
+ORD-10454,2025-05-12,Hyderabad,Home & Kitchen,Web,69,4.0,30.9,2771.02,4,4.5,0,2025-05,Monday,High Satisfaction
+ORD-10430,2026-11-14,Surat,Beauty,App,66,5.0,18.3,1522.06,3,4.8,0,2026-11,Saturday,High Satisfaction
+ORD-11148,2025-03-20,Delhi,Home & Kitchen,Web,53,6.0,3.6,4575.58,1,4.3,0,2025-03,Thursday,High Satisfaction
+ORD-10476,2025-03-15,Pune,Sports,App,55,5.0,23.6,4110.87,4,4.3,0,2025-03,Saturday,High Satisfaction
+ORD-11311,2024-10-14,Bengaluru,Apparel,App,49,2.0,10.7,1570.25,6,3.6,0,2024-10,Monday,High Satisfaction
+ORD-10614,2024-02-28,Ahmedabad,Home & Kitchen,Web,21,1.0,7.9,1782.25,1,5.0,0,2024-02,Wednesday,High Satisfaction
+ORD-11187,2025-12-24,Surat,Electronics,App,57,2.0,19.0,5693.42,3,4.4,0,2025-12,Wednesday,High Satisfaction
+ORD-10005,2026-03-15,Surat,Home & Kitchen,App,50,4.0,16.6,2761.13,4,3.3,0,2026-03,Sunday,High Satisfaction
+ORD-10568,2024-10-23,Hyderabad,Apparel,Web,18,1.0,30.7,744.77,4,4.3,0,2024-10,Wednesday,High Satisfaction
+ORD-10420,2026-07-09,Surat,Apparel,App,22,1.0,14.2,1485.06,5,4.7,0,2026-07,Thursday,High Satisfaction
+ORD-11332,2026-11-05,Hyderabad,Apparel,App,63,4.0,5.7,2416.02,5,3.8,0,2026-11,Thursday,High Satisfaction
+ORD-10272,2026-11-26,Bengaluru,Home & Kitchen,App,25,3.0,16.6,2572.87,5,4.1,0,2026-11,Thursday,High Satisfaction
+ORD-10102,2026-03-22,Bengaluru,Sports,Web,55,2.0,29.5,1117.74,2,4.4,0,2026-03,Sunday,High Satisfaction
+ORD-10275,2025-08-25,Hyderabad,Apparel,App,20,4.0,4.6,1897.01,2,4.0,0,2025-08,Monday,High Satisfaction
+ORD-10269,2024-03-24,Delhi,Apparel,Web,46,2.0,13.3,1410.94,4,3.5,0,2024-03,Sunday,High Satisfaction
+ORD-10353,2026-12-07,Mumbai,Beauty,Web,45,4.0,19.6,1309.27,1,4.9,0,2026-12,Monday,High Satisfaction
+ORD-10325,2026-03-16,Delhi,Home & Kitchen,Web,45,7.0,33.4,3007.01,1,3.9,0,2026-03,Monday,High Satisfaction
+ORD-11295,2025-04-18,Mumbai,Beauty,Web,36,5.0,16.6,1195.13,3,4.25,0,2025-04,Friday,High Satisfaction
+ORD-10466,2024-01-12,Pune,Beauty,App,22,5.0,28.6,1138.08,2,4.4,0,2024-01,Friday,High Satisfaction
+ORD-10046,2026-09-18,Delhi,Electronics,App,43,4.0,15.1,5257.67,3,5.0,0,2026-09,Friday,High Satisfaction
+ORD-10983,,Mumbai,Apparel,Web,39,6.0,3.1,2950.04,5,2.8,0,,,Low Satisfaction
+ORD-11014,,Mumbai,Sports,Web,31,7.0,0.4,4929.68,5,3.1,0,,,High Satisfaction
+ORD-10397,2024-09-21,Ahmedabad,Electronics,App,42,5.0,6.2,6586.21,1,5.0,0,2024-09,Saturday,High Satisfaction
+ORD-10050,2025-01-24,Pune,Apparel,App,61,6.0,24.4,2030.9,2,4.3,0,2025-01,Friday,High Satisfaction
+ORD-10408,2026-05-05,Delhi,Electronics,App,47,4.0,20.9,7934.7,6,5.0,0,2026-05,Tuesday,High Satisfaction
+ORD-11037,2025-02-09,Hyderabad,Beauty,App,50,4.0,20.4,1260.02,3,4.5,0,2025-02,Sunday,High Satisfaction
+ORD-10539,2024-11-15,Surat,Apparel,App,30,2.0,28.5,1169.34,5,3.2,0,2024-11,Friday,High Satisfaction
+ORD-10004,2024-09-17,Mumbai,Electronics,App,36,3.0,16.2,4981.29,4,3.9,0,2024-09,Tuesday,High Satisfaction
+ORD-10516,2024-02-03,New Delhi,Apparel,Web,25,1.0,11.0,954.83,4,5.0,0,2024-02,Saturday,High Satisfaction
+ORD-11519,2025-06-01,Ahmedabad,Home & Kitchen,Web,59,4.0,0.5,3377.94,5,3.7,0,2025-06,Sunday,High Satisfaction
+ORD-10994,2026-10-12,Ahmedabad,Home & Kitchen,App,45,3.0,24.0,2398.39,4,4.0,,2026-10,Monday,High Satisfaction
+ORD-11424,2026-08-25,Ahmedabad,Home & Kitchen,App,66,4.0,14.9,5022.56,4,3.9,0,2026-08,Tuesday,High Satisfaction
+ORD-10532,2024-03-26,Pune,Apparel,Web,44,7.0,15.5,999999.0,5,4.4,0,2024-03,Tuesday,High Satisfaction
+ORD-10726,2026-11-28,Mumbai,Apparel,Web,19,4.0,9.5,1367.38,2,5.0,0,2026-11,Saturday,High Satisfaction
+ORD-10668,2025-03-07,Surat,Home & Kitchen,Web,35,5.0,20.1,2442.96,3,4.6,0,2025-03,Friday,High Satisfaction
+ORD-11510,2025-06-05,Surat,Electronics,Web,41,4.0,20.8,5886.94,4,4.2,0,2025-06,Thursday,High Satisfaction
+ORD-10474,2025-07-04,Ahmedabad,Electronics,Web,43,5.0,18.6,8057.59,3,4.2,0,2025-07,Friday,High Satisfaction
+ORD-11216,2025-03-07,Ahmedabad,Apparel,Web,25,7.0,27.1,2311.45,6,4.3,Yes,2025-03,Friday,High Satisfaction
+ORD-11162,2026-02-16,Ahmedabad,Home & Kitchen,Web,60,4.0,16.0,2790.99,4,4.55,0,2026-02,Monday,High Satisfaction
+ORD-10774,2026-12-06,Jaipur,Apparel,App,64,6.0,10.5,3556.73,4,4.5,0,2026-12,Sunday,High Satisfaction
+ORD-10358,2026-04-15,Jaipur,Home & Kitchen,Web,55,6.0,9.1,4810.36,5,3.7,0,2026-04,Wednesday,High Satisfaction
+ORD-10967,2026-06-22,New Delhi,Beauty,App,41,4.0,30.8,855.35,2,4.7,0,2026-06,Monday,High Satisfaction
+ORD-10434,,Jaipur,Apparel,Web,47,4.0,17.8,2091.28,4,4.7,,,,High Satisfaction
+ORD-10965,2025-11-25,Delhi,Electronics,App,43,1.0,30.9,2958.44,4,3.5,0,2025-11,Tuesday,High Satisfaction
+ORD-11515,2024-09-10,Hyderabad,Home & Kitchen,Web,53,6.0,17.9,4087.44,2,4.1,0,2024-09,Tuesday,High Satisfaction
+ORD-11119,2024-02-04,Delhi,Sports,Web,23,5.0,24.0,2864.09,4,4.2,0,2024-02,Sunday,High Satisfaction
+ORD-10947,2026-11-22,Bengaluru,Electronics,App,19,7.0,16.25,7814.49,4,4.2,0,2026-11,Sunday,High Satisfaction
+ORD-10838,2024-02-11,Hyderabad,Apparel,App,46,4.0,17.8,1897.01,4,4.8,No,2024-02,Sunday,High Satisfaction
+ORD-11454,2026-05-17,Jaipur,Sports,App,40,6.0,4.4,2756.02,3,4.4,0,2026-05,Sunday,High Satisfaction
+ORD-10725,2026-04-08,Ahmedabad,Apparel,Web,42,1.0,28.2,769.37,2,4.3,0,2026-04,Wednesday,High Satisfaction
+ORD-11235,2025-11-05,Hyderabad,Beauty,App,35,7.0,13.8,2393.0,4,4.25,0,2025-11,Wednesday,High Satisfaction
+ORD-11056,2024-06-23,Delhi,Electronics,App,28,5.0,6.1,9519.17,3,4.6,0,2024-06,Sunday,High Satisfaction
+ORD-10957,2024-05-18,Bengaluru,Home & Kitchen,Web,35,1.0,22.4,1441.61,5,4.7,0,2024-05,Saturday,High Satisfaction
+ORD-10953,,Delhi,Home & Kitchen,App,64,4.0,14.3,5483.56,4,4.2,0,,,High Satisfaction
+ORD-10188,2026-03-17,Ahmedabad,Beauty,App,28,4.0,14.7,1691.49,8,2.4,0,2026-03,Tuesday,Low Satisfaction
+ORD-11316,2025-04-28,Delhi,Sports,Web,47,5.0,9.3,2073.53,4,4.5,0,2025-04,Monday,High Satisfaction
+ORD-10862,2026-11-26,Ahmedabad,Electronics,Web,36,5.0,28.1,5744.17,6,4.1,0,2026-11,Thursday,High Satisfaction
+ORD-10618,2025-07-25,Mumbai,Apparel,Web,22,7.0,29.3,2569.18,5,4.1,0,2025-07,Friday,High Satisfaction
+ORD-11486,2024-03-14,Delhi,Sports,App,27,5.0,5.1,3518.4,1,3.8,0,2024-03,Thursday,High Satisfaction
+ORD-10343,2026-07-18,Pune,Beauty,App,40,7.0,24.5,1734.49,4,4.0,0,2026-07,Saturday,High Satisfaction
+ORD-10851,,Delhi,Beauty,App,26,1.0,5.0,834.59,5,4.5,0,,,High Satisfaction
+ORD-10007,2024-12-19,Delhi,Apparel,Web,30,1.0,17.15,1897.01,4,3.8,0,2024-12,Thursday,High Satisfaction
+ORD-10880,2026-06-15,Jaipur,Electronics,Web,43,2.0,8.8,4456.03,5,4.25,0,2026-06,Monday,High Satisfaction
+ORD-11105,,Bengaluru,Electronics,Web,63,5.0,16.25,10901.98,4,4.2,0,,,High Satisfaction
+ORD-10215,2025-08-19,Mumbai,Electronics,Web,23,3.0,2.3,4918.14,4,5.0,0,2025-08,Tuesday,High Satisfaction
+ORD-10109,2026-08-24,Ahmedabad,Electronics,App,68,1.0,27.3,3575.8,7,4.1,1,2026-08,Monday,High Satisfaction
+ORD-10219,,Surat,Electronics,Web,40,4.0,23.1,5534.98,4,4.3,0,,,High Satisfaction
+ORD-10923,2026-11-17,Hyderabad,Electronics,App,43,3.0,31.0,3984.51,5,4.0,0,2026-11,Tuesday,High Satisfaction
+ORD-10689,2024-02-18,Hyderabad,Home & Kitchen,Web,47,2.0,33.4,1110.84,3,4.0,0,2024-02,Sunday,High Satisfaction
+ORD-11282,2026-07-26,Ahmedabad,Apparel,Web,42,3.0,18.2,1103.44,4,4.3,0,2026-07,Sunday,High Satisfaction
+ORD-10991,2024-04-14,Delhi,Beauty,Web,57,2.0,10.2,897.73,3,4.5,1,2024-04,Sunday,High Satisfaction
+ORD-10027,2024-05-14,Surat,Home & Kitchen,Web,21,7.0,23.3,5264.21,3,4.25,0,2024-05,Tuesday,High Satisfaction
+ORD-10230,2026-03-14,Bengaluru,Apparel,App,33,7.0,34.7,2461.69,2,4.3,0,2026-03,Saturday,High Satisfaction
+ORD-10675,2026-03-12,Mumbai,Beauty,App,44,6.0,32.1,1554.2,5,2.9,1,2026-03,Thursday,Low Satisfaction
+ORD-10506,2024-06-10,Jaipur,Electronics,App,43,1.0,32.8,2336.29,6,3.7,0,2024-06,Monday,High Satisfaction
+ORD-10415,2026-01-27,Jaipur,Electronics,Web,35,2.0,1.5,4071.43,2,4.6,0,2026-01,Tuesday,High Satisfaction
+ORD-10052,2025-05-10,Surat,Electronics,Web,69,4.0,17.7,5990.29,2,4.7,0,2025-05,Saturday,High Satisfaction
+ORD-11395,2025-08-09,Surat,Beauty,App,60,3.0,6.1,1060.63,5,4.3,0,2025-08,Saturday,High Satisfaction
+ORD-11010,,Mumbai,Home & Kitchen,Web,45,4.0,6.9,3673.53,5,4.7,0,,,High Satisfaction
+ORD-10623,2026-02-14,Mumbai,Apparel,App,69,4.0,15.7,2252.56,8,2.4,0,2026-02,Saturday,Low Satisfaction
+ORD-10586,2025-11-01,Pune,Electronics,App,32,4.0,32.2,7103.47,5,4.6,0,2025-11,Saturday,High Satisfaction
+ORD-11466,2024-12-23,Delhi,Sports,Web,36,2.0,26.2,1561.69,4,3.8,0,2024-12,Monday,High Satisfaction
+ORD-10558,2024-09-22,Jaipur,Home & Kitchen,Web,22,6.0,17.1,3062.76,5,4.1,0,2024-09,Sunday,High Satisfaction
+ORD-10196,2026-11-05,Surat,Sports,Web,27,5.0,4.2,3204.81,2,4.7,No,2026-11,Thursday,High Satisfaction
+ORD-10832,2025-02-28,Mumbai,Apparel,Web,53,5.0,15.0,2559.44,1,4.6,1,2025-02,Friday,High Satisfaction
+ORD-11079,2026-11-06,Delhi,Home & Kitchen,App,36,4.0,0.5,4096.11,6,4.5,0,2026-11,Friday,High Satisfaction
+ORD-10638,2025-10-01,Delhi,Electronics,App,43,7.0,2.5,11031.35,2,5.0,0,2025-10,Wednesday,High Satisfaction
+ORD-11033,2024-03-05,Ahmedabad,Electronics,Web,30,4.0,29.1,5827.47,4,4.1,0,2024-03,Tuesday,High Satisfaction
+ORD-10064,,Ahmedabad,Apparel,App,41,4.0,16.1,1897.01,5,3.95,0,,,High Satisfaction
+ORD-10700,2024-03-24,Pune,Electronics,App,40,5.0,5.4,6316.71,3,3.7,0,2024-03,Sunday,High Satisfaction
+ORD-10069,2024-04-06,Mumbai,Electronics,Web,29,7.0,24.3,8303.14,6,4.0,0,2024-04,Saturday,High Satisfaction
+ORD-10836,2025-01-02,Ahmedabad,Beauty,App,47,1.0,3.9,824.44,6,2.8,,2025-01,Thursday,Low Satisfaction
+ORD-11254,2024-06-03,Jaipur,Home & Kitchen,App,45,5.0,20.2,3433.91,3,4.05,0,2024-06,Monday,High Satisfaction
+ORD-11087,2026-01-27,Bengaluru,Electronics,Web,43,5.0,7.6,5914.31,8,2.3,1,2026-01,Tuesday,Low Satisfaction
+ORD-10379,2024-12-24,Mumbai,Beauty,Web,51,5.0,17.3,1354.52,4,4.4,0,2024-12,Tuesday,High Satisfaction
+ORD-10267,2026-01-16,Delhi,Electronics,App,41,6.0,11.0,11264.12,2,5.0,Yes,2026-01,Friday,High Satisfaction
+ORD-11114,2026-11-03,Pune,Electronics,Web,40,6.0,22.8,5782.14,3,4.2,0,2026-11,Tuesday,High Satisfaction
+ORD-11199,2026-09-05,Delhi,Electronics,Web,35,3.0,28.1,3891.19,4,4.8,0,2026-09,Saturday,High Satisfaction
+ORD-10138,,Surat,Home & Kitchen,Web,69,6.0,2.2,4344.7,3,4.2,1,,,High Satisfaction
+ORD-10574,2026-03-22,Ahmedabad,Sports,App,29,4.0,8.1,2582.05,3,4.4,,2026-03,Sunday,High Satisfaction
+ORD-10218,2026-01-23,Delhi,Home & Kitchen,Web,38,1.0,1.7,1523.91,6,3.8,0,2026-01,Friday,High Satisfaction
+ORD-10686,2025-01-15,Jaipur,Electronics,App,43,4.0,2.6,7782.53,2,4.6,1,2025-01,Wednesday,High Satisfaction
+ORD-10357,2024-09-02,Delhi,Apparel,App,18,7.0,17.15,3622.36,6,3.2,0,2024-09,Monday,High Satisfaction
+ORD-10483,2024-10-24,Bengaluru,Home & Kitchen,App,68,6.0,27.9,3062.76,2,4.0,0,2024-10,Thursday,High Satisfaction
+ORD-11434,2026-06-19,Hyderabad,Apparel,App,57,3.0,28.2,1460.14,4,4.2,0,2026-06,Friday,High Satisfaction
+ORD-10235,2025-07-01,Delhi,Electronics,Web,45,2.0,34.0,2455.75,5,4.2,0,2025-07,Tuesday,High Satisfaction
+ORD-11451,2026-01-15,Jaipur,Beauty,Web,59,5.0,18.8,1903.68,3,4.3,0,2026-01,Thursday,High Satisfaction
+ORD-10237,2024-03-08,Pune,Electronics,App,26,1.0,1.7,5827.47,5,4.4,No,2024-03,Friday,High Satisfaction
+ORD-10840,2025-10-22,Pune,Sports,App,49,5.0,19.35,3402.4,5,4.6,0,2025-10,Wednesday,High Satisfaction
+ORD-11176,2024-10-09,Surat,Electronics,Web,57,4.0,12.0,5827.47,1,5.0,0,2024-10,Wednesday,High Satisfaction
+ORD-11255,2026-06-14,Hyderabad,Home & Kitchen,Web,32,6.0,25.7,3760.69,1,4.7,0,2026-06,Sunday,High Satisfaction
+ORD-11072,2026-04-20,Jaipur,Apparel,App,68,4.0,27.5,1324.99,4,3.8,0,2026-04,Monday,High Satisfaction
+ORD-11099,2025-11-14,Bengaluru,Apparel,Web,26,4.0,6.0,499999.0,1,4.3,No,2025-11,Friday,High Satisfaction
+ORD-10776,2026-04-01,Ahmedabad,Electronics,App,43,4.0,18.5,6524.31,4,5.0,0,2026-04,Wednesday,High Satisfaction
+ORD-10930,2025-08-27,Hyderabad,Home & Kitchen,Web,19,7.0,12.2,4373.17,2,4.2,0,2025-08,Wednesday,High Satisfaction
+ORD-10100,2026-09-26,Pune,Electronics,Web,46,2.0,20.7,4168.72,3,5.0,0,2026-09,Saturday,High Satisfaction
+ORD-10590,2024-07-04,Pune,Sports,App,47,7.0,12.4,3968.83,5,4.3,0,2024-07,Thursday,High Satisfaction
+ORD-10332,2024-10-18,Mumbai,Home & Kitchen,Web,25,6.0,15.8,3062.76,2,5.0,0,2024-10,Friday,High Satisfaction
+ORD-10175,2026-08-12,Jaipur,Home & Kitchen,App,51,3.0,27.0,2301.9,4,3.3,0,2026-08,Wednesday,High Satisfaction
+ORD-10674,2025-08-09,Mumbai,Apparel,Web,57,5.0,13.4,1982.63,5,3.2,0,2025-08,Saturday,High Satisfaction
+ORD-10606,2025-02-14,Hyderabad,Electronics,App,61,2.0,29.1,3842.03,5,3.3,0,2025-02,Friday,High Satisfaction
+ORD-10440,2024-01-14,Mumbai,Apparel,Web,55,7.0,25.8,2153.75,3,4.7,0,2024-01,Sunday,High Satisfaction
+ORD-10780,2025-11-06,Hyderabad,Apparel,Web,38,5.0,4.8,2371.47,6,3.45,0,2025-11,Thursday,High Satisfaction
+ORD-11129,2026-07-22,Ahmedabad,Sports,Web,62,5.0,15.6,2499.68,3,5.0,,2026-07,Wednesday,High Satisfaction
+ORD-10258,2024-04-08,Hyderabad,Sports,App,41,4.0,0.1,3690.45,4,4.4,0,2024-04,Monday,High Satisfaction
+ORD-11456,2025-05-11,Jaipur,Apparel,App,59,6.0,17.15,1976.74,2,5.0,0,2025-05,Sunday,High Satisfaction
+ORD-10813,2025-01-05,Mumbai,Electronics,App,31,1.0,12.5,5827.47,5,2.5,0,2025-01,Sunday,Low Satisfaction
+ORD-11433,2025-05-20,Hyderabad,Apparel,App,29,1.0,29.4,883.79,1,4.3,Yes,2025-05,Tuesday,High Satisfaction
+ORD-10942,2025-08-24,Surat,Apparel,App,42,7.0,20.2,2139.57,3,4.9,1,2025-08,Sunday,High Satisfaction
+ORD-11480,2026-08-23,Delhi,Home & Kitchen,App,45,7.0,3.1,6539.45,4,4.1,0,2026-08,Sunday,High Satisfaction
+ORD-10437,2024-12-26,Hyderabad,Home & Kitchen,Web,35,4.0,17.6,2158.87,3,4.2,0,2024-12,Thursday,High Satisfaction
+ORD-10552,2025-10-17,Pune,Beauty,Web,41,4.0,33.5,844.77,3,5.0,0,2025-10,Friday,High Satisfaction
+ORD-10849,2026-08-05,Ahmedabad,Apparel,App,30,2.0,21.3,1394.82,4,3.2,0,2026-08,Wednesday,High Satisfaction
+ORD-10072,2025-12-13,Pune,Electronics,Web,39,6.0,4.7,7552.74,6,4.1,0,2025-12,Saturday,High Satisfaction
+ORD-10874,,Hyderabad,Beauty,Web,25,7.0,1.4,2121.01,3,4.45,0,,,High Satisfaction
+ORD-10084,2024-11-14,Pune,Home & Kitchen,Web,22,5.0,3.5,2953.79,5,3.7,0,2024-11,Thursday,High Satisfaction
+ORD-10544,2026-05-10,Jaipur,Electronics,App,20,3.0,9.4,6533.26,2,4.9,0,2026-05,Sunday,High Satisfaction
+ORD-10870,2026-09-07,Delhi,Electronics,Web,45,6.0,16.25,9006.42,3,5.0,0,2026-09,Monday,High Satisfaction
+ORD-11430,,Surat,Electronics,App,24,5.0,16.25,7592.95,6,3.7,0,,,High Satisfaction
+ORD-10812,,Ahmedabad,Electronics,App,35,6.0,25.2,8047.6,6,3.5,0,,,High Satisfaction
+ORD-11081,2025-03-24,Jaipur,Home & Kitchen,App,20,4.0,21.5,3074.39,4,4.3,0,2025-03,Monday,High Satisfaction
+ORD-11066,2025-08-26,Jaipur,Home & Kitchen,App,37,7.0,28.3,4504.25,3,4.7,0,2025-08,Tuesday,High Satisfaction
+ORD-11421,2026-09-16,Jaipur,Beauty,Web,49,7.0,15.5,1628.41,5,3.5,,2026-09,Wednesday,High Satisfaction
+ORD-11408,2026-01-04,Surat,Electronics,App,48,6.0,11.8,7924.4,4,4.0,0,2026-01,Sunday,High Satisfaction
+ORD-10976,2025-06-16,Delhi,Beauty,App,37,4.0,6.4,1781.79,4,3.8,0,2025-06,Monday,High Satisfaction
+ORD-10368,2025-01-09,Pune,Home & Kitchen,App,55,1.0,18.8,2112.98,3,4.9,0,2025-01,Thursday,High Satisfaction
+ORD-10450,2025-02-03,Mumbai,Electronics,Web,43,1.0,6.9,3366.45,4,4.2,No,2025-02,Monday,High Satisfaction
+ORD-10277,2026-12-17,Surat,Apparel,Web,41,7.0,10.8,2380.57,5,4.3,0,2026-12,Thursday,High Satisfaction
+ORD-10771,2024-05-04,Surat,Apparel,App,19,6.0,27.1,3075.45,1,4.3,0,2024-05,Saturday,High Satisfaction
+ORD-11511,,Mumbai,Beauty,App,67,2.0,26.2,846.46,3,4.2,0,,,High Satisfaction
+ORD-10977,2026-07-27,Pune,Home & Kitchen,Web,69,5.0,0.2,4651.28,6,4.0,0,2026-07,Monday,High Satisfaction
+ORD-10921,2026-09-24,Ahmedabad,Beauty,Web,54,1.0,13.8,777.3,2,4.25,No,2026-09,Thursday,High Satisfaction
+ORD-10571,,Hyderabad,Apparel,Web,34,3.0,17.15,1477.49,3,4.0,1,,,High Satisfaction
+ORD-10676,2026-12-19,Bengaluru,Beauty,App,41,1.0,33.3,746.14,7,3.8,No,2026-12,Saturday,High Satisfaction
+ORD-11204,2026-12-27,Mumbai,Electronics,App,31,4.0,25.9,6173.33,6,3.2,0,2026-12,Sunday,High Satisfaction
+ORD-10553,2024-05-14,"Surat, Gj",Electronics,App,59,4.0,28.4,5568.24,2,4.25,0,2024-05,Tuesday,High Satisfaction
+ORD-10132,2024-08-21,Pune,Apparel,Web,41,4.0,19.3,1445.85,3,4.3,0,2024-08,Wednesday,High Satisfaction
+ORD-10091,2026-02-06,Pune,Home & Kitchen,App,40,3.0,8.4,3743.55,1,3.9,0,2026-02,Friday,High Satisfaction
+ORD-11446,2025-08-09,Delhi,Electronics,App,43,5.0,28.3,6722.04,5,3.3,0,2025-08,Saturday,High Satisfaction
+ORD-10593,,Hyderabad,Electronics,Web,54,3.0,2.4,5091.25,3,5.0,0,,,High Satisfaction
+ORD-10627,2026-09-09,Jaipur,Electronics,Web,26,5.0,10.5,5827.47,6,2.5,1,2026-09,Wednesday,Low Satisfaction
+ORD-10428,2025-07-05,Delhi,Home & Kitchen,Web,45,5.0,34.7,2103.05,4,4.7,0,2025-07,Saturday,High Satisfaction
+ORD-11110,2026-09-03,Pune,Home & Kitchen,App,45,7.0,28.5,3860.6,1,4.3,0,2026-09,Thursday,High Satisfaction
+ORD-11223,2025-09-20,Pune,Electronics,App,51,1.0,24.1,3080.2,6,5.0,0,2025-09,Saturday,High Satisfaction
+ORD-10720,2026-06-06,Surat,Electronics,Web,59,1.0,2.5,3562.94,4,4.2,0,2026-06,Saturday,High Satisfaction
+ORD-10344,2024-05-20,Hyderabad,Beauty,App,51,6.0,7.3,2014.44,4,4.5,0,2024-05,Monday,High Satisfaction
+ORD-11369,2025-06-22,Hyderabad,Home & Kitchen,App,33,4.0,24.9,3540.81,4,4.8,0,2025-06,Sunday,High Satisfaction
+ORD-10886,2026-06-09,Surat,Apparel,Web,36,5.0,33.9,2069.37,5,3.5,0,2026-06,Tuesday,High Satisfaction
+ORD-10738,2026-11-26,Ahmedabad,Beauty,Web,20,3.0,5.8,1553.52,5,4.1,0,2026-11,Thursday,High Satisfaction
+ORD-10425,2026-07-11,Bengaluru,Home & Kitchen,Web,49,3.0,11.1,2071.87,3,4.2,0,2026-07,Saturday,High Satisfaction
+ORD-11310,2024-01-19,Delhi,Apparel,App,53,2.0,17.15,1898.82,2,4.7,0,2024-01,Friday,High Satisfaction
+ORD-11304,2026-07-24,Jaipur,Beauty,Web,63,4.0,4.4,2147.29,2,4.3,0,2026-07,Friday,High Satisfaction
+ORD-10180,2024-06-18,Bengaluru,Sports,Web,41,1.0,34.2,939.71,3,4.4,0,2024-06,Tuesday,High Satisfaction
+ORD-11181,2026-03-04,Delhi,Sports,Web,41,4.5,22.5,1431.75,9,3.7,0,2026-03,Wednesday,High Satisfaction
+ORD-11054,2025-12-19,Pune,Electronics,App,34,1.0,1.7,4443.97,2,5.0,0,2025-12,Friday,High Satisfaction
+ORD-10895,2025-04-14,Jaipur,Electronics,Web,43,2.0,1.1,5455.85,6,4.2,0,2025-04,Monday,High Satisfaction
+ORD-10106,2025-09-24,Pune,Electronics,App,63,1.0,2.0,3447.24,4,4.3,1,2025-09,Wednesday,High Satisfaction
+ORD-10716,2026-05-18,Mumbai,Sports,Web,63,6.0,6.1,2940.87,2,4.3,0,2026-05,Monday,High Satisfaction
+ORD-10518,2024-04-03,Pune,Electronics,App,35,4.0,16.25,5827.47,4,4.0,0,2024-04,Wednesday,High Satisfaction
+ORD-11450,2026-06-15,Jaipur,Sports,Web,67,1.0,6.3,1664.88,4,4.5,0,2026-06,Monday,High Satisfaction
+ORD-10094,2025-12-22,Delhi,Sports,Web,37,7.0,2.2,3965.63,9,4.4,No,2025-12,Monday,High Satisfaction
+ORD-10821,2024-03-23,Pune,Sports,App,26,6.0,22.8,3674.16,4,3.8,0,2024-03,Saturday,High Satisfaction
+ORD-10907,2024-09-19,Mumbai,Apparel,Web,47,5.0,26.5,1578.26,4,4.3,0,2024-09,Thursday,High Satisfaction
+ORD-11346,2024-12-17,Mumbai,Apparel,App,60,7.0,13.6,3585.05,4,4.65,0,2024-12,Tuesday,High Satisfaction
+ORD-10375,2025-03-12,Jaipur,Sports,App,45,1.0,32.5,1305.19,4,4.2,0,2025-03,Wednesday,High Satisfaction
+ORD-10944,2024-10-22,Bengaluru,Beauty,Web,47,3.0,30.2,900.08,5,3.5,0,2024-10,Tuesday,High Satisfaction
+ORD-10026,2024-10-24,Bengaluru,Sports,App,53,4.5,12.9,1256.61,5,5.0,0,2024-10,Thursday,High Satisfaction
+ORD-10764,2026-06-24,Jaipur,Apparel,App,45,3.0,23.4,1525.13,3,4.3,No,2026-06,Wednesday,High Satisfaction
+ORD-11334,2024-07-05,Delhi,Beauty,Web,18,4.0,17.2,1901.09,4,4.3,0,2024-07,Friday,High Satisfaction
+ORD-11439,2026-09-26,Delhi,Apparel,Web,19,2.0,18.4,1316.28,3,4.4,0,2026-09,Saturday,High Satisfaction
+ORD-11506,2024-12-17,Ahmedabad,Electronics,Web,55,5.0,22.0,7704.68,5,3.75,0,2024-12,Tuesday,High Satisfaction
+ORD-11322,2026-05-27,Pune,Apparel,Web,46,2.0,17.15,1484.06,5,3.8,0,2026-05,Wednesday,High Satisfaction
+ORD-10345,2025-09-15,Mumbai,Sports,App,55,2.0,19.35,2643.8199999999997,5,5.0,No,2025-09,Monday,High Satisfaction
+ORD-11476,2026-05-08,Bengaluru,Electronics,Web,65,2.0,19.6,3785.73,4,4.3,0,2026-05,Friday,High Satisfaction
+ORD-11384,2024-01-27,Hyderabad,Home & Kitchen,App,58,3.0,16.6,2977.31,2,4.2,0,2024-01,Saturday,High Satisfaction
+ORD-10232,2025-05-22,Delhi,Beauty,Web,56,7.0,13.8,2125.13,4,4.25,0,2025-05,Thursday,High Satisfaction
+ORD-11475,2025-02-23,Ahmedabad,Home & Kitchen,Web,57,4.0,6.4,3336.94,3,4.5,0,2025-02,Sunday,High Satisfaction
+ORD-11046,2026-06-08,Hyderabad,Electronics,App,39,5.0,33.6,6544.38,4,3.8,1,2026-06,Monday,High Satisfaction
+ORD-10566,2026-03-08,Delhi,Electronics,App,53,2.0,32.3,750000.0,6,4.0,No,2026-03,Sunday,High Satisfaction
+ORD-11428,2024-11-18,Pune,Home & Kitchen,Web,54,2.0,12.0,3062.76,3,4.1,No,2024-11,Monday,High Satisfaction
+ORD-10695,2025-11-05,Delhi,Home & Kitchen,App,45,2.0,10.8,3062.76,1,4.7,0,2025-11,Wednesday,High Satisfaction
+ORD-10122,2024-06-25,Mumbai,Electronics,App,55,1.0,6.9,3745.79,3,5.0,0,2024-06,Tuesday,High Satisfaction
+ORD-11167,2024-06-08,Surat,Home & Kitchen,App,39,6.0,31.3,4001.99,3,4.5,0,2024-06,Saturday,High Satisfaction
+ORD-10288,2024-02-05,Ahmedabad,Sports,App,66,1.0,32.8,1387.99,3,3.8,0,2024-02,Monday,High Satisfaction
+ORD-10309,2026-01-25,Jaipur,Beauty,Web,21,4.0,19.3,954.02,1,4.0,0,2026-01,Sunday,High Satisfaction
+ORD-11125,2025-07-18,Surat,Home & Kitchen,Web,42,1.0,10.8,1324.11,4,3.4,0,2025-07,Friday,High Satisfaction
+ORD-10792,2025-01-11,Mumbai,Sports,Web,67,4.0,19.35,3070.43,5,4.5,0,2025-01,Saturday,High Satisfaction
+ORD-10364,2024-10-11,Surat,Home & Kitchen,App,69,7.0,21.0,5017.83,1,4.4,0,2024-10,Friday,High Satisfaction
+ORD-10283,2025-03-26,Mumbai,Apparel,App,69,1.0,8.9,1389.74,4,3.9,0,2025-03,Wednesday,High Satisfaction
+ORD-10865,2026-07-07,Pune,Electronics,Web,29,7.0,13.9,8059.73,3,5.0,0,2026-07,Tuesday,High Satisfaction
+ORD-11368,2026-05-13,Hyderabad,Electronics,Web,43,3.0,19.1,5433.14,4,4.3,0,2026-05,Wednesday,High Satisfaction
+ORD-10078,2026-08-08,Jaipur,Electronics,Web,43,6.0,3.2,8829.68,5,3.4,0,2026-08,Saturday,High Satisfaction
+ORD-11156,2026-08-18,Surat,Home & Kitchen,App,45,1.0,17.4,2095.8,7,4.5,0,2026-08,Tuesday,High Satisfaction
+ORD-10501,2024-05-03,Jaipur,Home & Kitchen,App,47,4.0,32.6,2183.7,5,4.3,0,2024-05,Friday,High Satisfaction
+ORD-11274,2025-12-07,Hyderabad,Sports,Web,25,6.0,4.2,2821.57,5,4.8,0,2025-12,Sunday,High Satisfaction
+ORD-10988,2024-09-27,Pune,Home & Kitchen,App,34,3.0,17.3,2695.32,4,3.5,0,2024-09,Friday,High Satisfaction
+ORD-10527,2026-04-18,Ahmedabad,Beauty,App,30,2.0,27.8,775.45,6,4.9,0,2026-04,Saturday,High Satisfaction
+ORD-10221,2024-09-15,Ahmedabad,Sports,Web,52,1.0,27.8,1008.74,5,4.1,0,2024-09,Sunday,High Satisfaction
+ORD-11141,2024-07-20,Surat,Electronics,App,43,7.0,23.9,5152.61,3,4.4,0,2024-07,Saturday,High Satisfaction
+ORD-10857,2025-12-12,Ahmedabad,Home & Kitchen,Web,48,1.0,7.1,1413.45,2,4.35,0,2025-12,Friday,High Satisfaction
+ORD-10948,2026-12-02,Bengaluru,Home & Kitchen,Web,45,1.0,33.9,3062.76,5,4.2,0,2026-12,Wednesday,High Satisfaction
+ORD-10499,2026-04-18,Ahmedabad,Beauty,Web,41,1.0,15.5,1262.42,4,4.4,0,2026-04,Saturday,High Satisfaction
+ORD-10281,2024-11-25,Mumbai,Electronics,App,28,3.0,24.4,4853.38,3,5.0,0,2024-11,Monday,High Satisfaction
+ORD-10494,,Bengaluru,Electronics,App,34,1.0,7.4,4742.65,3,4.0,0,,,High Satisfaction
+ORD-11412,2025-06-22,Mumbai,Home & Kitchen,App,32,2.0,7.4,2870.35,2,4.9,0,2025-06,Sunday,High Satisfaction
+ORD-10037,2024-03-07,Ahmedabad,Apparel,Web,20,2.0,10.1,698.33,5,4.9,0,2024-03,Thursday,High Satisfaction
+ORD-10706,2025-07-17,Bengaluru,Sports,Web,47,3.0,29.1,1733.85,4,4.4,0,2025-07,Thursday,High Satisfaction
+ORD-11051,2024-03-15,Mumbai,Sports,Web,54,7.0,5.4,4572.72,4,4.4,No,2024-03,Friday,High Satisfaction
+ORD-10488,2026-10-13,Bengaluru,Electronics,Web,46,1.0,6.0,3845.25,3,4.8,0,2026-10,Tuesday,High Satisfaction
+ORD-11246,2025-06-11,Surat,Beauty,App,51,1.0,19.3,819.67,4,4.2,0,2025-06,Wednesday,High Satisfaction
+ORD-10114,,Hyderabad,Electronics,App,25,2.0,0.2,5588.27,5,3.8,0,,,High Satisfaction
+ORD-10646,2025-07-19,Delhi,Sports,App,44,7.0,29.8,3623.85,5,4.45,0,2025-07,Saturday,High Satisfaction
+ORD-10105,2025-03-15,Surat,Electronics,Web,43,3.0,6.0,5560.89,4,4.3,,2025-03,Saturday,High Satisfaction
+ORD-10733,2025-10-07,Hyderabad,Apparel,App,40,3.0,33.0,1897.01,4,4.7,0,2025-10,Tuesday,High Satisfaction
+ORD-11150,2025-10-27,Jaipur,Sports,App,63,6.0,30.8,3051.15,4,4.25,0,2025-10,Monday,High Satisfaction
+ORD-10125,2025-12-01,Delhi,Home & Kitchen,App,19,1.0,16.6,1779.38,7,2.9,0,2025-12,Monday,Low Satisfaction
+ORD-11468,2026-04-09,Surat,Electronics,App,29,3.0,22.1,4771.82,1,4.2,0,2026-04,Thursday,High Satisfaction
+ORD-11078,2024-06-04,Mumbai,Beauty,Web,31,4.0,25.2,964.99,3,4.65,0,2024-06,Tuesday,High Satisfaction
+ORD-11006,2024-04-13,Bengaluru,Home & Kitchen,Web,33,5.0,18.3,2653.42,4,4.2,No,2024-04,Saturday,High Satisfaction
+ORD-11084,2025-02-19,Ahmedabad,Home & Kitchen,App,65,6.0,3.5,4611.82,2,5.0,0,2025-02,Wednesday,High Satisfaction
+ORD-10384,2024-12-25,Pune,Home & Kitchen,App,41,6.0,16.6,4015.49,5,4.1,0,2024-12,Wednesday,High Satisfaction
+ORD-11031,2026-11-03,Pune,Electronics,App,55,6.0,26.5,7847.89,1,4.8,0,2026-11,Tuesday,High Satisfaction
+ORD-10161,2024-04-04,Delhi,Home & Kitchen,App,43,4.0,16.6,2389.5,4,2.8,1,2024-04,Thursday,Low Satisfaction
+ORD-11250,2026-08-25,Pune,Sports,Web,23,7.0,34.8,2268.74,3,4.2,0,2026-08,Tuesday,High Satisfaction
+ORD-10489,2025-04-06,Mumbai,Electronics,App,65,2.0,3.1,5009.04,4,4.2,0,2025-04,Sunday,High Satisfaction
+ORD-10711,2025-06-07,Ahmedabad,Apparel,Web,40,5.0,28.7,1895.2,5,3.8,1,2025-06,Saturday,High Satisfaction
+ORD-10858,2026-07-01,Pune,Electronics,App,40,7.0,33.9,6982.7,4,3.9,0,2026-07,Wednesday,High Satisfaction
+ORD-11319,2024-01-06,Surat,Beauty,App,23,2.0,0.9,1116.04,2,4.8,0,2024-01,Saturday,High Satisfaction
+ORD-10373,2024-01-25,Ahmedabad,Sports,App,42,4.0,23.8,2129.76,7,4.3,0,2024-01,Thursday,High Satisfaction
+ORD-10441,2024-08-28,Pune,Apparel,App,42,4.0,5.1,1897.01,2,4.7,0,2024-08,Wednesday,High Satisfaction
+ORD-10631,2025-11-04,Delhi,Electronics,App,41,3.0,15.3,6444.67,4,4.4,1,2025-11,Tuesday,High Satisfaction
+ORD-10875,2025-05-10,Ahmedabad,Electronics,App,41,6.0,11.6,5827.47,5,4.2,0,2025-05,Saturday,High Satisfaction
+ORD-11210,2024-10-26,Hyderabad,Electronics,Web,43,5.0,24.4,6594.17,2,4.8,0,2024-10,Saturday,High Satisfaction
+ORD-10639,,Pune,Beauty,App,69,6.0,17.1,2286.55,5,4.3,0,,,High Satisfaction
+ORD-11071,2024-09-20,Jaipur,Beauty,App,49,4.0,5.1,1274.12,5,4.25,0,2024-09,Friday,High Satisfaction
+ORD-11306,2025-10-27,Hyderabad,Apparel,App,67,7.0,17.15,2791.91,1,5.0,0,2025-10,Monday,High Satisfaction
+ORD-10374,2024-11-10,Pune,Beauty,App,42,2.0,24.5,610.94,2,4.9,0,2024-11,Sunday,High Satisfaction
+ORD-10723,2025-11-20,Ahmedabad,Home & Kitchen,Web,56,3.0,3.1,2801.39,2,4.2,0,2025-11,Thursday,High Satisfaction
+ORD-11483,2026-07-12,Bengaluru,Electronics,App,19,1.0,10.4,3855.45,6,4.1,No,2026-07,Sunday,High Satisfaction
+ORD-10824,2026-09-18,Hyderabad,Home & Kitchen,App,37,2.0,1.6,3617.49,5,4.8,0,2026-09,Friday,High Satisfaction
+ORD-10713,2025-01-19,Delhi,Apparel,Web,32,2.0,6.5,1443.45,3,4.3,0,2025-01,Sunday,High Satisfaction
+ORD-10118,2026-07-09,Delhi,Apparel,Web,64,2.0,23.1,1238.2,2,4.9,0,2026-07,Thursday,High Satisfaction
+ORD-10973,2024-10-15,Mumbai,Home & Kitchen,App,45,4.0,10.8,3566.78,2,4.3,0,2024-10,Tuesday,High Satisfaction
+ORD-11258,,Mumbai,Sports,App,64,6.0,30.9,3634.51,5,4.4,0,,,High Satisfaction
+ORD-11514,2026-04-09,Hyderabad,Apparel,Web,42,4.0,17.1,1603.17,7,4.1,1,2026-04,Thursday,High Satisfaction
+ORD-10414,,Hyderabad,Electronics,Web,37,5.0,13.4,7750.95,5,3.0,0,,,High Satisfaction
+ORD-11207,2024-04-20,New Delhi,Apparel,Web,59,3.0,17.15,1151.32,5,3.9,0,2024-04,Saturday,High Satisfaction
+ORD-11177,2025-07-05,Mumbai,Sports,Web,41,6.0,33.5,2453.95,2,4.4,0,2025-07,Saturday,High Satisfaction
+ORD-10770,2025-09-12,Hyderabad,Home & Kitchen,Web,56,4.0,11.9,4215.93,4,3.8,0,2025-09,Friday,High Satisfaction
+ORD-10804,2025-09-03,Surat,Sports,Web,59,4.5,26.2,1824.32,2,4.9,0,2025-09,Wednesday,High Satisfaction
+ORD-10783,2026-12-06,Ahmedabad,Home & Kitchen,App,55,4.0,29.6,1304.27,5,4.8,0,2026-12,Sunday,High Satisfaction
+ORD-10127,2026-04-27,Delhi,Electronics,App,57,3.0,22.1,5464.05,5,3.55,1,2026-04,Monday,High Satisfaction
+ORD-11305,2026-08-05,Ahmedabad,Electronics,Web,65,5.0,31.7,4969.56,1,4.8,0,2026-08,Wednesday,High Satisfaction
+ORD-11113,2026-06-23,Bengaluru,Electronics,Web,46,3.0,34.7,3936.8,4,4.2,0,2026-06,Tuesday,High Satisfaction
+ORD-11142,2024-02-12,Mumbai,Electronics,App,42,3.0,6.8,6811.49,2,4.9,0,2024-02,Monday,High Satisfaction
+ORD-11012,2026-12-09,Surat,Electronics,App,43,6.0,9.6,11394.3,4,4.65,0,2026-12,Wednesday,High Satisfaction
+ORD-10798,2025-02-11,Ahmedabad,Apparel,Web,67,6.0,20.8,2136.28,4,4.2,0,2025-02,Tuesday,High Satisfaction
+ORD-10672,2024-11-03,Surat,Electronics,Web,56,6.0,20.1,9261.6,5,4.5,0,2024-11,Sunday,High Satisfaction
+ORD-11203,2025-07-20,Bengaluru,Electronics,App,34,5.0,0.5,10035.68,2,4.4,0,2025-07,Sunday,High Satisfaction
+ORD-10399,2026-10-27,Mumbai,Sports,Web,28,4.5,11.4,1683.52,4,4.3,0,2026-10,Tuesday,High Satisfaction
+ORD-11061,2024-05-27,Jaipur,Home & Kitchen,App,41,7.0,1.8,5239.19,5,4.5,0,2024-05,Monday,High Satisfaction
+ORD-10551,2025-09-12,New Delhi,Electronics,App,61,5.0,30.7,6302.1,3,4.7,0,2025-09,Friday,High Satisfaction
+ORD-10564,2025-01-16,Jaipur,Electronics,App,38,6.0,34.2,6924.24,4,5.0,0,2025-01,Thursday,High Satisfaction
+ORD-10174,2025-01-15,Bengaluru,Apparel,App,61,6.0,16.1,1703.8,4,4.3,0,2025-01,Wednesday,High Satisfaction
+ORD-10320,2026-04-06,Ahmedabad,Electronics,App,35,5.0,0.3,9191.54,6,3.8,0,2026-04,Monday,High Satisfaction
+ORD-10524,2025-02-27,Hyderabad,Apparel,App,39,2.0,6.3,2064.84,5,4.3,0,2025-02,Thursday,High Satisfaction
+ORD-10469,2026-08-14,Surat,Home & Kitchen,Web,45,6.0,29.1,2989.03,6,4.2,0,2026-08,Friday,High Satisfaction
+ORD-11393,,Bengaluru,Apparel,App,35,3.0,17.15,1456.97,7,3.4,0,,,High Satisfaction
+ORD-11494,2025-06-05,Hyderabad,Electronics,App,49,7.0,18.5,9607.18,4,4.9,0,2025-06,Thursday,High Satisfaction
+ORD-10910,2024-04-11,Ahmedabad,Apparel,Web,21,6.0,31.7,1505.5,3,3.9,,2024-04,Thursday,High Satisfaction
+ORD-10079,2026-12-09,Surat,Electronics,App,22,6.0,7.5,8836.37,3,4.6,0,2026-12,Wednesday,High Satisfaction
+ORD-10533,2025-08-02,Surat,Sports,Web,33,5.0,23.9,2762.37,5,4.4,0,2025-08,Saturday,High Satisfaction
+ORD-11089,2026-09-26,Pune,Home & Kitchen,App,52,7.0,5.6,4917.63,3,4.2,No,2026-09,Saturday,High Satisfaction
+ORD-10457,2026-03-26,Ahmedabad,Electronics,Web,23,5.0,16.25,5827.47,5,4.2,0,2026-03,Thursday,High Satisfaction
+ORD-10290,2025-07-08,Delhi,Apparel,Web,69,2.0,16.4,1553.08,5,4.4,0,2025-07,Tuesday,High Satisfaction
+ORD-10370,2024-05-19,"Surat, Gj",Electronics,Web,58,4.0,32.9,4531.4,1,4.6,0,2024-05,Sunday,High Satisfaction
+ORD-10265,2026-02-23,Bengaluru,Home & Kitchen,Web,59,3.0,31.8,2016.86,3,4.2,0,2026-02,Monday,High Satisfaction
+ORD-10588,2024-02-10,Hyderabad,Electronics,Web,48,4.0,11.7,5827.47,6,4.3,0,2024-02,Saturday,High Satisfaction
+ORD-10477,2026-02-06,Pune,Electronics,App,35,7.0,27.9,5827.47,1,5.0,0,2026-02,Friday,High Satisfaction
+ORD-10164,2025-06-26,Jaipur,Electronics,Web,32,2.0,30.4,3195.64,3,3.7,0,2025-06,Thursday,High Satisfaction
+ORD-11345,2025-05-08,Delhi,Home & Kitchen,Web,61,5.0,5.6,3867.93,3,3.2,0,2025-05,Thursday,High Satisfaction
+ORD-10093,2024-11-04,Mumbai,Apparel,App,53,2.0,1.9,1701.91,5,4.3,0,2024-11,Monday,High Satisfaction
+ORD-10473,2026-06-18,Bengaluru,Electronics,App,51,6.0,0.7,12076.95,5,3.7,0,2026-06,Thursday,High Satisfaction
+ORD-10197,2025-08-22,Jaipur,Home & Kitchen,Web,45,4.0,4.4,4273.47,3,5.0,0,2025-08,Friday,High Satisfaction
+ORD-10185,2026-03-10,Pune,Apparel,Web,42,6.0,26.2,2248.5,5,5.0,,2026-03,Tuesday,High Satisfaction
+ORD-11053,,Hyderabad,Sports,App,41,6.0,32.6,3493.56,1,4.6,0,,,High Satisfaction
+ORD-10421,2024-02-25,Surat,Apparel,App,27,5.0,30.6,1971.61,2,4.3,1,2024-02,Sunday,High Satisfaction
+ORD-10451,2025-01-24,Delhi,Home & Kitchen,Web,28,3.0,7.4,3345.03,4,3.3,0,2025-01,Friday,High Satisfaction
+ORD-10256,2025-12-27,Ahmedabad,Apparel,App,37,7.0,18.8,2766.21,3,4.3,0,2025-12,Saturday,High Satisfaction
+ORD-10135,,Bengaluru,Apparel,Web,42,5.0,21.2,2031.96,3,4.6,0,,,High Satisfaction
+ORD-11298,2025-02-12,Hyderabad,Apparel,App,43,3.0,7.8,2085.14,5,4.4,0,2025-02,Wednesday,High Satisfaction
+ORD-11219,2026-11-11,Delhi,Apparel,App,28,7.0,29.3,2072.91,4,4.9,0,2026-11,Wednesday,High Satisfaction
+ORD-10051,,Hyderabad,Home & Kitchen,App,38,7.0,14.3,5213.85,5,3.7,No,,,High Satisfaction
+ORD-11136,2026-06-12,Mumbai,Apparel,App,66,6.0,14.3,2687.2,4,3.8,0,2026-06,Friday,High Satisfaction
+ORD-11431,2025-02-25,Pune,Electronics,Web,66,2.0,9.6,4118.7,4,3.4,0,2025-02,Tuesday,High Satisfaction
+ORD-10583,,Hyderabad,Electronics,App,29,3.0,20.9,5593.8,3,4.6,No,,,High Satisfaction
+ORD-10866,2026-12-23,Mumbai,Apparel,App,33,2.0,2.1,1485.78,7,3.7,1,2026-12,Wednesday,High Satisfaction
+ORD-11155,2024-05-10,Jaipur,Home & Kitchen,Web,64,2.0,16.6,2047.91,6,4.1,0,2024-05,Friday,High Satisfaction
+ORD-11416,2026-02-12,Hyderabad,Beauty,Web,41,2.0,0.5,741.04,5,5.0,0,2026-02,Thursday,High Satisfaction
+ORD-11464,2026-04-22,Surat,Electronics,App,46,7.0,6.4,10231.9,4,3.9,0,2026-04,Wednesday,High Satisfaction
+ORD-10505,2025-09-28,Ahmedabad,Apparel,App,46,4.0,17.15,999999.0,5,4.7,0,2025-09,Sunday,High Satisfaction
+ORD-10049,2024-03-18,Delhi,Apparel,Web,32,6.0,24.9,1897.01,2,4.9,0,2024-03,Monday,High Satisfaction
+ORD-10341,2026-11-15,Pune,Beauty,App,31,6.0,31.9,1708.75,8,4.25,,2026-11,Sunday,High Satisfaction
+ORD-10797,2026-07-14,Delhi,Electronics,App,20,4.0,3.5,7492.32,6,4.2,0,2026-07,Tuesday,High Satisfaction
+ORD-10992,2026-02-28,Hyderabad,Apparel,Web,38,3.0,14.9,1222.76,5,4.3,0,2026-02,Saturday,High Satisfaction
+ORD-10526,,Hyderabad,Beauty,App,39,4.0,3.1,1589.54,5,4.25,0,,,High Satisfaction
+ORD-10452,2026-05-07,Surat,Electronics,Web,52,3.0,16.25,5318.92,6,4.2,0,2026-05,Thursday,High Satisfaction
+ORD-11312,2024-12-10,Ahmedabad,Beauty,App,24,5.0,25.0,1529.82,4,4.2,0,2024-12,Tuesday,High Satisfaction
+ORD-10682,2024-04-11,Jaipur,Apparel,Web,25,3.0,11.5,1576.43,5,3.9,0,2024-04,Thursday,High Satisfaction
+ORD-10462,2024-09-16,Jaipur,Home & Kitchen,Web,26,4.0,3.6,3977.14,7,4.4,0,2024-09,Monday,High Satisfaction
+ORD-10959,2025-11-11,Mumbai,Electronics,App,46,4.0,2.2,7820.18,3,4.0,0,2025-11,Tuesday,High Satisfaction
+ORD-11030,,Hyderabad,Apparel,Web,42,5.0,12.0,2538.51,1,4.3,0,,,High Satisfaction
+ORD-11348,2024-06-07,Ahmedabad,Sports,App,36,3.0,6.4,3254.64,6,4.2,0,2024-06,Friday,High Satisfaction
+ORD-10468,,Pune,Sports,App,47,4.5,23.0,4539.77,5,3.0,0,,,High Satisfaction
+ORD-10647,2026-02-15,Surat,Beauty,Web,28,5.0,9.8,1510.52,4,3.8,0,2026-02,Sunday,High Satisfaction
+ORD-11230,2024-04-14,Jaipur,Sports,Web,34,1.0,4.7,1311.17,4,4.2,0,2024-04,Sunday,High Satisfaction
+ORD-10033,2024-07-25,Delhi,Home & Kitchen,Web,45,7.0,5.7,5799.31,5,4.3,0,2024-07,Thursday,High Satisfaction
+ORD-10416,2026-03-05,Hyderabad,Home & Kitchen,Web,41,4.0,6.4,4376.17,3,4.6,0,2026-03,Thursday,High Satisfaction
+ORD-10809,2026-06-08,Pune,Home & Kitchen,Web,20,4.0,2.3,3927.16,3,3.6,1,2026-06,Monday,High Satisfaction
+ORD-10859,2026-05-05,Surat,Electronics,Web,69,1.0,28.9,2288.55,4,5.0,0,2026-05,Tuesday,High Satisfaction
+ORD-10247,2025-11-28,Pune,Electronics,Web,69,5.0,33.3,6825.92,3,4.2,No,2025-11,Friday,High Satisfaction
+ORD-10937,,Jaipur,Electronics,App,55,5.0,28.4,6297.31,3,5.0,0,,,High Satisfaction
+ORD-10912,2025-03-22,Hyderabad,Electronics,Web,61,4.0,9.3,7020.27,6,4.3,0,2025-03,Saturday,High Satisfaction
+ORD-10439,2025-08-04,Ahmedabad,Sports,Web,56,1.0,22.4,965.62,1,5.0,0,2025-08,Monday,High Satisfaction
+ORD-11403,2025-10-24,Delhi,Apparel,Web,45,2.0,12.3,1604.53,5,4.2,0,2025-10,Friday,High Satisfaction
+ORD-11198,,Hyderabad,Electronics,Web,43,4.0,23.1,3292.57,4,4.5,0,,,High Satisfaction
+ORD-10216,2026-04-18,Bengaluru,Home & Kitchen,Web,40,3.0,9.5,2768.92,3,4.9,0,2026-04,Saturday,High Satisfaction
+ORD-11352,2025-11-18,Delhi,Home & Kitchen,App,45,1.0,7.4,1370.7,3,4.2,0,2025-11,Tuesday,High Satisfaction
+ORD-10543,2025-08-10,Hyderabad,Home & Kitchen,Web,18,2.0,22.6,2315.97,2,3.7,0,2025-08,Sunday,High Satisfaction
+ORD-11172,,Hyderabad,Sports,Web,34,4.5,4.0,1960.38,1,4.3,0,,,High Satisfaction
+ORD-11190,2025-12-23,Pune,Electronics,App,31,6.0,11.7,499999.0,6,4.0,0,2025-12,Tuesday,High Satisfaction
+ORD-11413,2024-12-25,Mumbai,Electronics,Web,62,2.0,0.8,3522.39,5,4.0,0,2024-12,Wednesday,High Satisfaction
+ORD-10493,,Bengaluru,Sports,App,68,1.0,15.6,1383.09,3,4.4,0,,,High Satisfaction
+ORD-11256,2025-01-09,Ahmedabad,Electronics,App,54,1.0,4.5,3216.08,6,3.9,1,2025-01,Thursday,High Satisfaction
+ORD-10464,,Jaipur,Apparel,App,56,7.0,32.0,1897.01,4,3.7,0,,,High Satisfaction
+ORD-10391,2025-08-18,New Delhi,Electronics,Web,26,5.0,16.3,6826.83,2,5.0,0,2025-08,Monday,High Satisfaction
+ORD-11372,,Mumbai,Beauty,App,68,6.0,1.6,2721.51,5,4.35,0,,,High Satisfaction
+ORD-10438,2024-04-09,Delhi,Apparel,Web,67,4.0,17.8,1897.01,3,4.2,0,2024-04,Tuesday,High Satisfaction
+ORD-10582,2026-01-14,Surat,Electronics,App,43,4.0,6.5,8848.72,4,3.7,0,2026-01,Wednesday,High Satisfaction
+ORD-10860,2026-12-24,Delhi,Apparel,App,25,3.0,25.3,1118.36,6,4.3,0,2026-12,Thursday,High Satisfaction
+ORD-10326,2026-10-25,Delhi,Apparel,App,42,6.0,10.6,3324.84,3,5.0,0,2026-10,Sunday,High Satisfaction
+ORD-10226,2024-04-10,Mumbai,Home & Kitchen,Web,27,6.0,34.0,2553.77,4,3.95,0,2024-04,Wednesday,High Satisfaction
+ORD-11315,2025-04-13,Bengaluru,Sports,App,41,5.0,16.3,3113.1,2,3.7,0,2025-04,Sunday,High Satisfaction
+ORD-10465,2026-04-18,Surat,Beauty,Web,58,2.0,3.4,786.4,2,4.0,0,2026-04,Saturday,High Satisfaction
+ORD-10061,2026-12-15,Hyderabad,Apparel,Web,54,7.0,18.6,1897.01,4,4.3,0,2026-12,Tuesday,High Satisfaction
+ORD-11341,2024-10-19,Jaipur,Electronics,App,34,6.0,3.8,13212.79,3,4.2,0,2024-10,Saturday,High Satisfaction
+ORD-10418,2024-06-03,Surat,Electronics,App,24,4.0,10.6,6912.16,3,4.5,0,2024-06,Monday,High Satisfaction
+ORD-11161,2026-03-14,Mumbai,Home & Kitchen,Web,37,1.0,29.3,1603.41,7,2.9,1,2026-03,Saturday,Low Satisfaction
+ORD-10708,2025-08-23,Hyderabad,Apparel,Web,49,4.0,0.3,2831.58,6,4.3,0,2025-08,Saturday,High Satisfaction
+ORD-11415,2024-11-16,Pune,Apparel,App,27,2.0,23.9,499999.0,4,4.4,0,2024-11,Saturday,High Satisfaction
+ORD-10538,2024-09-18,Ahmedabad,Apparel,App,31,6.0,3.5,2466.78,3,4.0,0,2024-09,Wednesday,High Satisfaction
+ORD-11284,2025-04-18,Jaipur,Home & Kitchen,App,22,2.0,16.6,2550.08,3,5.0,0,2025-04,Friday,High Satisfaction
+ORD-10155,2026-07-04,Mumbai,Electronics,App,68,4.0,1.2,6710.15,3,4.3,0,2026-07,Saturday,High Satisfaction
+ORD-10796,2025-05-24,Ahmedabad,Sports,App,48,7.0,19.35,2689.57,4,4.1,0,2025-05,Saturday,High Satisfaction
+ORD-11275,2025-07-10,New Delhi,Electronics,App,43,4.0,12.7,12077.05,5,5.0,0,2025-07,Thursday,High Satisfaction
+ORD-11035,2025-07-22,Surat,Beauty,Web,35,6.0,20.2,1511.68,3,4.1,0,2025-07,Tuesday,High Satisfaction
+ORD-11249,2025-05-12,Surat,Home & Kitchen,App,40,7.0,3.9,3830.0,4,4.5,0,2025-05,Monday,High Satisfaction
+ORD-10082,2025-11-13,Pune,Sports,Web,41,4.5,14.6,2945.48,4,4.4,0,2025-11,Thursday,High Satisfaction
+ORD-10998,,Mumbai,Beauty,Web,21,2.0,6.9,923.14,3,3.9,0,,,High Satisfaction
+ORD-10366,2025-06-10,Mumbai,Sports,Web,18,4.5,12.5,2994.34,4,3.9,0,2025-06,Tuesday,High Satisfaction
+ORD-11104,2024-01-20,Mumbai,Sports,App,66,3.0,10.8,2643.8199999999997,3,3.8,No,2024-01,Saturday,High Satisfaction
+ORD-10861,2024-05-15,Delhi,Apparel,App,58,4.0,9.8,1867.64,3,4.8,0,2024-05,Wednesday,High Satisfaction
+ORD-11296,2025-02-24,Bengaluru,Home & Kitchen,Web,63,2.0,5.3,2065.22,3,3.7,0,2025-02,Monday,High Satisfaction
+ORD-10611,2026-11-15,Bengaluru,Sports,App,50,5.0,2.3,3317.76,5,4.3,No,2026-11,Sunday,High Satisfaction
+ORD-10348,2026-04-04,Delhi,Electronics,Web,61,5.0,7.8,6959.42,7,4.2,0,2026-04,Saturday,High Satisfaction
+ORD-11259,2026-10-04,Hyderabad,Home & Kitchen,App,62,1.0,15.0,1590.9,4,4.7,0,2026-10,Sunday,High Satisfaction
+ORD-11427,2026-11-09,Pune,Apparel,App,54,2.0,16.5,992.83,4,3.9,0,2026-11,Monday,High Satisfaction
+ORD-10166,2025-01-15,Ahmedabad,Electronics,Web,58,5.0,7.3,7525.46,4,4.2,0,2025-01,Wednesday,High Satisfaction
+ORD-10856,2025-07-19,Delhi,Home & Kitchen,Web,32,3.0,19.7,3062.76,1,4.7,0,2025-07,Saturday,High Satisfaction
+ORD-11253,2026-03-08,Mumbai,Beauty,App,63,7.0,16.6,1945.94,6,4.0,0,2026-03,Sunday,High Satisfaction
+ORD-10943,2026-02-14,Bengaluru,Apparel,Web,50,5.0,13.8,2159.57,4,3.4,Yes,2026-02,Saturday,High Satisfaction
+ORD-11493,2025-05-16,Ahmedabad,Sports,App,23,6.0,27.0,2648.71,4,3.6,0,2025-05,Friday,High Satisfaction
+ORD-10546,2026-09-21,Jaipur,Apparel,Web,56,7.0,15.3,999999.0,3,3.3,0,2026-09,Monday,High Satisfaction
+ORD-10204,2025-05-15,Hyderabad,Electronics,Web,24,4.0,30.7,4342.55,3,4.0,0,2025-05,Thursday,High Satisfaction
+ORD-11232,2024-06-03,Jaipur,Beauty,App,41,3.0,32.8,797.67,4,4.1,0,2024-06,Monday,High Satisfaction
+ORD-10709,2026-10-01,Mumbai,Home & Kitchen,App,45,6.0,6.3,3655.85,3,4.2,0,2026-10,Thursday,High Satisfaction
+ORD-10906,2024-09-08,Delhi,Sports,Web,53,5.0,33.8,2196.36,4,4.2,0,2024-09,Sunday,High Satisfaction
+ORD-10913,2025-07-01,Delhi,Electronics,App,28,7.0,29.2,10066.44,3,4.1,0,2025-07,Tuesday,High Satisfaction
+ORD-10605,2026-03-05,Bengaluru,Apparel,Web,42,7.0,33.3,2180.17,3,4.9,0,2026-03,Thursday,High Satisfaction
+ORD-11449,2024-12-20,Bengaluru,Apparel,Web,59,1.0,11.4,1085.57,6,4.6,0,2024-12,Friday,High Satisfaction
+ORD-10186,2026-06-11,Surat,Beauty,App,67,1.0,26.6,778.06,2,4.8,Yes,2026-06,Thursday,High Satisfaction
+ORD-10777,2025-05-27,Jaipur,Beauty,App,65,7.0,14.7,2428.34,3,3.9,1,2025-05,Tuesday,High Satisfaction
+ORD-11333,2026-10-03,Bengaluru,Home & Kitchen,App,32,2.0,11.3,3230.26,5,4.3,0,2026-10,Saturday,High Satisfaction
+ORD-10009,2026-06-09,Mumbai,Sports,App,28,2.0,32.4,1430.19,5,3.1,0,2026-06,Tuesday,High Satisfaction
+ORD-10010,2026-04-11,Hyderabad,Apparel,App,42,2.0,12.6,1740.8,4,4.0,0,2026-04,Saturday,High Satisfaction
+ORD-10445,2026-07-22,Bengaluru,Home & Kitchen,Web,49,2.0,16.6,750000.0,5,3.5,0,2026-07,Wednesday,High Satisfaction
+ORD-11194,2026-06-24,Mumbai,Apparel,Web,46,4.0,7.0,2739.04,4,3.3,0,2026-06,Wednesday,High Satisfaction
+ORD-10721,2025-02-10,Jaipur,Apparel,App,63,4.0,17.15,1607.7,5,4.1,0,2025-02,Monday,High Satisfaction
+ORD-10630,2026-07-06,Bengaluru,Electronics,App,48,7.0,8.5,12780.45,5,3.8,0,2026-07,Monday,High Satisfaction
+ORD-11039,2026-08-13,Delhi,Apparel,Web,32,1.0,17.15,1156.85,1,5.0,1,2026-08,Thursday,High Satisfaction
+ORD-10746,,Ahmedabad,Apparel,App,33,7.0,25.6,2296.17,6,4.7,0,,,High Satisfaction
+ORD-11327,,Hyderabad,Home & Kitchen,App,45,1.0,27.2,1518.57,4,3.4,0,,,High Satisfaction
+ORD-10972,2025-06-17,Delhi,Apparel,Web,53,3.0,29.1,1290.62,4,4.5,0,2025-06,Tuesday,High Satisfaction
+ORD-10555,,Jaipur,Sports,Web,56,1.0,1.6,1755.49,1,4.9,0,,,High Satisfaction
+ORD-10289,2024-05-03,Delhi,Apparel,Web,39,6.0,17.15,1897.01,3,3.5,0,2024-05,Friday,High Satisfaction
+ORD-10728,2026-05-13,Bengaluru,Home & Kitchen,Web,47,4.0,16.6,2673.87,5,4.3,0,2026-05,Wednesday,High Satisfaction
+ORD-10427,2025-09-02,Bengaluru,Apparel,App,28,4.0,14.7,1897.01,5,3.5,0,2025-09,Tuesday,High Satisfaction
+ORD-10561,2026-08-02,Mumbai,Apparel,App,42,4.0,23.7,2037.6,3,4.7,0,2026-08,Sunday,High Satisfaction
+ORD-10793,2025-06-28,Ahmedabad,Sports,Web,64,7.0,19.35,3262.97,1,4.75,0,2025-06,Saturday,High Satisfaction
+ORD-11170,,Ahmedabad,Electronics,App,46,4.0,32.5,499999.0,1,5.0,0,,,High Satisfaction
+ORD-11052,2026-04-24,Mumbai,Apparel,Web,34,2.0,17.15,1733.45,4,5.0,0,2026-04,Friday,High Satisfaction
+ORD-11492,2025-04-19,Delhi,Electronics,App,53,2.0,16.25,4806.03,2,4.1,0,2025-04,Saturday,High Satisfaction
+ORD-10121,2025-01-17,Ahmedabad,Beauty,App,63,5.0,0.4,499999.0,4,5.0,0,2025-01,Friday,High Satisfaction
+ORD-11164,2025-09-09,Ahmedabad,Beauty,App,42,5.0,0.5,2245.95,4,3.0,0,2025-09,Tuesday,High Satisfaction
+ORD-10767,,New Delhi,Beauty,App,29,5.0,16.6,1660.2,6,4.2,0,,,High Satisfaction
+ORD-10151,2025-05-15,Surat,Beauty,Web,41,6.0,26.2,1543.76,5,4.0,0,2025-05,Thursday,High Satisfaction
+ORD-11213,2026-10-08,Surat,Sports,Web,33,3.0,20.4,2533.09,4,4.4,0,2026-10,Thursday,High Satisfaction
+ORD-10112,2026-05-01,Jaipur,Home & Kitchen,App,52,3.0,16.6,1800.32,3,3.9,0,2026-05,Friday,High Satisfaction
+ORD-10833,2025-11-22,Surat,Beauty,App,37,4.0,1.7,1197.28,4,4.5,0,2025-11,Saturday,High Satisfaction
+ORD-10423,2024-11-14,Surat,Apparel,Web,39,7.0,27.7,2458.38,4,3.2,0,2024-11,Thursday,High Satisfaction
+ORD-10872,2024-07-19,Surat,Sports,Web,65,4.5,25.2,2330.79,4,4.6,0,2024-07,Friday,High Satisfaction
+ORD-10914,2026-12-18,Jaipur,Electronics,Web,44,1.0,15.6,3374.72,3,4.3,0,2026-12,Friday,High Satisfaction
+ORD-10918,2026-05-16,Delhi,Sports,Web,25,4.0,28.8,2604.52,3,3.4,1,2026-05,Saturday,High Satisfaction
+ORD-11405,2026-02-17,Bengaluru,Beauty,App,63,1.0,19.3,1010.76,4,4.8,0,2026-02,Tuesday,High Satisfaction
+ORD-11041,2025-08-11,Ahmedabad,Electronics,Web,22,5.0,7.2,7542.14,3,4.4,No,2025-08,Monday,High Satisfaction
+ORD-10850,2026-03-05,Pune,Beauty,App,21,5.0,18.3,1063.8,2,4.7,0,2026-03,Thursday,High Satisfaction
+ORD-10133,2026-01-01,Surat,Apparel,App,56,3.0,6.8,1958.18,5,3.7,0,2026-01,Thursday,High Satisfaction
+ORD-10000,2025-02-05,Surat,Sports,App,41,6.0,3.1,4317.89,2,4.4,0,2025-02,Wednesday,High Satisfaction
+ORD-11139,2024-06-08,Mumbai,Electronics,Web,51,3.0,11.3,5046.28,3,3.5,No,2024-06,Saturday,High Satisfaction
+ORD-11261,,Mumbai,Electronics,App,49,7.0,33.5,7456.17,4,4.3,0,,,High Satisfaction
+ORD-11502,2024-08-04,Ahmedabad,Apparel,App,59,3.0,12.2,1532.71,5,4.2,0,2024-08,Sunday,High Satisfaction
+ORD-11251,2024-11-04,Hyderabad,Home & Kitchen,Web,26,3.0,22.8,1964.47,4,3.3,0,2024-11,Monday,High Satisfaction
+ORD-10699,2026-01-19,Ahmedabad,Beauty,Web,60,6.0,19.2,1820.93,3,4.3,0,2026-01,Monday,High Satisfaction
+ORD-11043,,Bengaluru,Apparel,App,47,4.0,34.6,1282.07,5,3.5,0,,,High Satisfaction
+ORD-11050,2024-01-26,Surat,Beauty,Web,36,5.0,16.0,1587.33,4,4.8,0,2024-01,Friday,High Satisfaction
+ORD-11358,2025-09-19,Mumbai,Apparel,Web,63,4.0,6.6,2559.55,2,4.6,0,2025-09,Friday,High Satisfaction
+ORD-10411,2025-06-19,Mumbai,Sports,App,57,7.0,30.4,2402.97,6,4.9,0,2025-06,Thursday,High Satisfaction
+ORD-10322,2024-08-12,Delhi,Apparel,App,51,7.0,9.1,2961.25,4,4.2,0,2024-08,Monday,High Satisfaction
+ORD-10001,2026-07-24,Hyderabad,Electronics,App,43,2.0,16.25,4277.31,5,3.75,0,2026-07,Friday,High Satisfaction
+ORD-10111,2026-12-26,New Delhi,Electronics,Web,65,2.0,16.25,3566.56,3,4.85,0,2026-12,Saturday,High Satisfaction
+ORD-10435,2026-07-24,Jaipur,Apparel,App,41,3.0,9.5,2389.83,4,4.7,No,2026-07,Friday,High Satisfaction
+ORD-10956,2024-06-21,Ahmedabad,Electronics,Web,43,1.0,8.3,2397.07,1,4.7,No,2024-06,Friday,High Satisfaction
+ORD-10183,2026-06-09,Pune,Apparel,App,62,3.0,1.5,1939.31,7,4.2,0,2026-06,Tuesday,High Satisfaction
+ORD-11064,2026-12-03,Ahmedabad,Electronics,App,23,7.0,23.9,5827.47,5,3.9,0,2026-12,Thursday,High Satisfaction
+ORD-10306,2024-07-23,Hyderabad,Electronics,App,57,4.0,11.9,5771.22,3,4.7,0,2024-07,Tuesday,High Satisfaction
+ORD-10729,2025-10-09,Hyderabad,Beauty,App,34,4.0,12.3,1731.16,1,4.4,0,2025-10,Thursday,High Satisfaction
+ORD-11009,2024-11-10,Mumbai,Home & Kitchen,Web,37,6.0,7.3,4140.34,6,4.2,0,2024-11,Sunday,High Satisfaction
+ORD-10549,2024-04-23,Ahmedabad,Beauty,App,53,5.0,9.7,1993.32,5,4.6,0,2024-04,Tuesday,High Satisfaction
+ORD-10969,2024-12-20,Delhi,Home & Kitchen,App,53,4.0,10.7,3345.8,1,5.0,1,2024-12,Friday,High Satisfaction
+ORD-10110,2025-07-05,Pune,Apparel,Web,42,6.0,30.0,1816.72,4,4.5,0,2025-07,Saturday,High Satisfaction
+ORD-11224,,Surat,Electronics,Web,43,3.0,17.5,6474.86,4,3.9,1,,,High Satisfaction
+ORD-10888,2026-05-07,Delhi,Home & Kitchen,App,24,7.0,28.7,3899.64,5,4.5,0,2026-05,Thursday,High Satisfaction
+ORD-11191,2026-05-05,Hyderabad,Sports,App,56,7.0,11.1,4790.13,5,4.4,0,2026-05,Tuesday,High Satisfaction
+ORD-10915,2026-11-28,Ahmedabad,Apparel,App,62,1.0,17.15,1346.82,2,4.3,0,2026-11,Saturday,High Satisfaction
+ORD-11269,2025-07-26,Bengaluru,Home & Kitchen,App,22,3.0,6.2,3062.76,1,5.0,0,2025-07,Saturday,High Satisfaction
+ORD-10926,,Hyderabad,Home & Kitchen,App,57,1.0,19.5,1514.4,3,4.2,0,,,High Satisfaction
+ORD-10745,2024-06-13,Jaipur,Apparel,Web,63,6.0,22.7,2276.78,4,4.2,0,2024-06,Thursday,High Satisfaction
+ORD-10775,2024-11-08,Jaipur,Beauty,App,61,1.0,17.6,880.35,5,5.0,0,2024-11,Friday,High Satisfaction
+ORD-11060,2025-10-21,Jaipur,Electronics,Web,31,4.0,27.1,499999.0,7,4.1,0,2025-10,Tuesday,High Satisfaction
+ORD-11440,2026-12-04,Jaipur,Apparel,Web,38,4.0,5.5,1799.97,4,4.3,0,2026-12,Friday,High Satisfaction
+ORD-10577,2024-02-22,Bengaluru,Sports,App,31,3.0,13.6,2645.71,4,5.0,1,2024-02,Thursday,High Satisfaction
+ORD-10263,2026-05-05,Hyderabad,Electronics,Web,57,2.0,21.1,4182.34,4,3.0,0,2026-05,Tuesday,High Satisfaction
+ORD-10302,2024-03-21,Delhi,Electronics,Web,21,3.0,26.8,5175.18,6,3.1,No,2024-03,Thursday,High Satisfaction
+ORD-10927,2026-03-26,Surat,Sports,Web,34,3.0,27.0,1823.17,2,5.0,0,2026-03,Thursday,High Satisfaction
+ORD-11196,2024-08-14,Bengaluru,Home & Kitchen,App,19,4.0,17.2,4930.8,5,4.6,0,2024-08,Wednesday,High Satisfaction
+ORD-10149,2024-11-19,Pune,Electronics,Web,38,3.0,11.0,5932.19,5,3.8,0,2024-11,Tuesday,High Satisfaction
+ORD-11108,2025-04-23,Hyderabad,Beauty,Web,38,5.0,25.9,1217.82,4,3.7,1,2025-04,Wednesday,High Satisfaction
+ORD-10071,2026-03-16,Delhi,Electronics,App,55,5.0,29.1,6359.69,4,4.0,0,2026-03,Monday,High Satisfaction
+ORD-10455,2025-12-24,Pune,Apparel,App,42,2.0,3.9,1897.01,5,3.2,0,2025-12,Wednesday,High Satisfaction
+ORD-10089,2026-08-02,Bengaluru,Apparel,Web,47,6.0,24.4,2240.14,4,4.2,0,2026-08,Sunday,High Satisfaction
+ORD-10117,2025-06-09,Surat,Apparel,Web,39,4.0,25.0,2387.3,3,4.4,0,2025-06,Monday,High Satisfaction
+ORD-10321,2024-06-02,Mumbai,Apparel,App,32,5.0,1.7,2730.2,6,4.3,1,2024-06,Sunday,High Satisfaction
+ORD-10459,2024-10-26,Hyderabad,Electronics,App,43,4.0,25.2,5513.64,3,3.4,0,2024-10,Saturday,High Satisfaction
+ORD-11149,2025-07-27,Ahmedabad,Beauty,App,41,5.0,2.7,999999.0,3,3.6,1,2025-07,Sunday,High Satisfaction
+ORD-10241,2025-07-27,Jaipur,Electronics,Web,32,6.0,29.4,499999.0,4,5.0,0,2025-07,Sunday,High Satisfaction
+ORD-10698,2025-03-11,Delhi,Sports,App,34,7.0,13.7,3119.57,4,5.0,0,2025-03,Tuesday,High Satisfaction
+ORD-10841,,Hyderabad,Apparel,App,28,4.0,18.1,2140.87,1,5.0,No,,,High Satisfaction
+ORD-11133,2024-02-06,Pune,Beauty,App,45,7.0,10.3,2597.35,5,5.0,0,2024-02,Tuesday,High Satisfaction
+ORD-10702,2025-11-21,Surat,Electronics,App,44,1.0,3.3,5827.47,7,3.85,0,2025-11,Friday,High Satisfaction
+ORD-11193,2025-06-18,Ahmedabad,Sports,App,34,4.0,21.5,2746.1,5,5.0,0,2025-06,Wednesday,High Satisfaction
+ORD-10584,2024-03-09,Mumbai,Beauty,App,19,4.0,16.6,1132.49,6,4.1,No,2024-03,Saturday,High Satisfaction
+ORD-10979,2025-01-09,Hyderabad,Electronics,App,36,4.0,3.6,8075.31,5,4.2,0,2025-01,Thursday,High Satisfaction
+ORD-10692,2025-03-02,Pune,Electronics,Web,50,3.0,19.3,5115.37,3,4.2,0,2025-03,Sunday,High Satisfaction
+ORD-10270,2025-11-15,Surat,Sports,App,51,7.0,6.2,4438.45,4,5.0,0,2025-11,Saturday,High Satisfaction
+ORD-10595,,Ahmedabad,Electronics,Web,50,3.0,16.25,4341.96,2,4.5,0,,,High Satisfaction
+ORD-10785,2025-08-28,Surat,Apparel,App,47,7.0,16.7,1897.01,4,4.0,0,2025-08,Thursday,High Satisfaction
+ORD-10496,,Surat,Electronics,App,66,4.0,31.7,4925.16,4,4.2,0,,,High Satisfaction
+ORD-10220,2026-01-09,Pune,Apparel,App,30,7.0,5.1,4058.49,5,4.9,0,2026-01,Friday,High Satisfaction
+ORD-11331,2025-06-05,Surat,Electronics,App,54,6.0,11.6,5827.47,4,4.4,0,2025-06,Thursday,High Satisfaction
+ORD-10877,2024-05-19,Jaipur,Beauty,App,41,2.0,13.0,1024.9,4,5.0,1,2024-05,Sunday,High Satisfaction
+ORD-10920,2026-06-14,Pune,Sports,Web,38,1.0,19.35,1185.64,4,4.8,0,2026-06,Sunday,High Satisfaction
+ORD-11290,2024-03-04,Bengaluru,Home & Kitchen,App,45,6.0,5.2,5013.9,7,3.4,0,2024-03,Monday,High Satisfaction
+ORD-10984,2024-02-26,Ahmedabad,Sports,Web,47,1.0,0.6,1195.48,5,3.1,0,2024-02,Monday,High Satisfaction
+ORD-11205,2026-11-03,Mumbai,Apparel,Web,27,7.0,17.15,2392.05,4,3.6,0,2026-11,Tuesday,High Satisfaction
+ORD-10312,2024-02-26,Mumbai,Apparel,Web,43,6.0,13.4,2278.38,2,5.0,0,2024-02,Monday,High Satisfaction
+ORD-11273,2025-03-04,Hyderabad,Beauty,App,24,5.0,35.0,1245.0,2,4.8,0,2025-03,Tuesday,High Satisfaction
+ORD-10507,2025-07-09,Mumbai,Home & Kitchen,Web,60,7.0,13.8,4006.48,4,4.0,1,2025-07,Wednesday,High Satisfaction
+ORD-10393,2025-02-20,Delhi,Apparel,Web,56,1.0,23.2,1897.01,2,4.8,0,2025-02,Thursday,High Satisfaction
+ORD-10409,2024-12-28,Pune,Electronics,App,30,7.0,22.4,8622.01,3,5.0,1,2024-12,Saturday,High Satisfaction
+ORD-10677,,Delhi,Apparel,App,69,6.0,2.6,3242.24,2,5.0,No,,,High Satisfaction
+ORD-10952,2024-08-10,Jaipur,Sports,App,39,5.0,8.5,2818.15,2,4.9,0,2024-08,Saturday,High Satisfaction
+ORD-11490,2026-07-14,Mumbai,Home & Kitchen,Web,47,7.0,34.9,3198.42,5,4.65,0,2026-07,Tuesday,High Satisfaction
+ORD-10328,2025-01-01,Ahmedabad,Sports,Web,30,1.0,3.2,1641.98,4,4.3,0,2025-01,Wednesday,High Satisfaction
+ORD-11036,2024-12-25,Mumbai,Electronics,Web,53,3.0,16.25,5402.01,4,4.1,0,2024-12,Wednesday,High Satisfaction
+ORD-10085,2025-12-06,Surat,Apparel,App,37,7.0,25.8,2297.79,4,4.4,0,2025-12,Saturday,High Satisfaction
+ORD-10206,2024-03-08,New Delhi,Beauty,App,52,4.0,34.3,809.75,3,4.2,0,2024-03,Friday,High Satisfaction
+ORD-10103,2025-07-25,Bengaluru,Beauty,Web,19,5.0,8.9,1718.03,3,5.0,0,2025-07,Friday,High Satisfaction
+ORD-10734,,Pune,Beauty,App,58,3.0,18.0,1053.51,5,3.9,,,,High Satisfaction
+ORD-10694,2025-12-19,Jaipur,Home & Kitchen,Web,58,7.0,16.6,4473.7,4,4.9,0,2025-12,Friday,High Satisfaction
+ORD-10497,2026-03-19,Bengaluru,Beauty,Web,44,4.0,8.9,1141.15,5,4.5,0,2026-03,Thursday,High Satisfaction
+ORD-10327,,Jaipur,Beauty,App,42,2.0,28.7,866.07,6,4.25,1,,,High Satisfaction
+ORD-10660,2024-04-02,Hyderabad,Electronics,Web,55,4.0,8.9,7157.98,4,4.5,0,2024-04,Tuesday,High Satisfaction
+ORD-10346,2025-08-04,"Surat, Gj",Apparel,App,48,2.0,17.15,999.6,5,4.5,0,2025-08,Monday,High Satisfaction
+ORD-10210,2025-07-19,Surat,Electronics,App,43,6.0,12.7,8061.23,6,3.4,1,2025-07,Saturday,High Satisfaction
+ORD-10567,2025-05-21,Ahmedabad,Electronics,App,32,5.0,29.4,5618.89,4,3.7,0,2025-05,Wednesday,High Satisfaction
+ORD-10142,2024-11-24,Bengaluru,Electronics,App,52,3.0,2.9,4595.56,5,3.8,1,2024-11,Sunday,High Satisfaction
+ORD-10514,2026-04-12,Bengaluru,Electronics,Web,69,7.0,23.5,9311.16,4,4.2,0,2026-04,Sunday,High Satisfaction
+ORD-11028,2024-12-17,Bengaluru,Sports,App,63,1.0,21.2,1383.64,3,5.0,0,2024-12,Tuesday,High Satisfaction
+ORD-11068,2025-02-09,Bengaluru,Beauty,App,26,2.0,12.6,830.31,1,5.0,0,2025-02,Sunday,High Satisfaction
+ORD-10864,2024-02-07,Delhi,Apparel,Web,30,2.0,17.15,1352.94,5,3.4,0,2024-02,Wednesday,High Satisfaction
+ORD-10891,,Delhi,Beauty,App,41,4.0,33.2,816.99,5,4.3,0,,,High Satisfaction
+ORD-10814,,Ahmedabad,Apparel,Web,61,2.0,17.15,1218.62,3,4.3,0,,,High Satisfaction
+ORD-11489,2026-07-20,Surat,Home & Kitchen,App,34,5.0,0.5,5866.38,2,4.2,0,2026-07,Monday,High Satisfaction
+ORD-10563,2026-04-22,Jaipur,Home & Kitchen,App,34,7.0,27.9,3321.86,4,4.2,0,2026-04,Wednesday,High Satisfaction
+ORD-11127,2024-10-02,Delhi,Apparel,Web,36,7.0,4.2,3091.61,1,5.0,0,2024-10,Wednesday,High Satisfaction
+ORD-11011,2025-04-06,Mumbai,Electronics,App,50,1.0,2.6,4025.65,4,3.7,0,2025-04,Sunday,High Satisfaction
+ORD-10890,2026-09-24,Jaipur,Apparel,App,42,4.0,17.15,2844.16,3,4.1,0,2026-09,Thursday,High Satisfaction
+ORD-11291,2024-03-10,Bengaluru,Beauty,App,25,1.0,24.8,716.22,4,4.5,0,2024-03,Sunday,High Satisfaction
+ORD-10683,2025-01-12,Bengaluru,Electronics,Web,35,5.0,16.0,7421.56,4,4.2,0,2025-01,Sunday,High Satisfaction
+ORD-10194,2026-04-20,Jaipur,Apparel,App,28,2.0,31.6,1134.92,4,4.65,No,2026-04,Monday,High Satisfaction
+ORD-10513,2024-12-26,Bengaluru,Electronics,App,26,4.0,32.3,4893.59,4,4.0,1,2024-12,Thursday,High Satisfaction
+ORD-10209,2025-07-28,Hyderabad,Electronics,App,69,2.0,8.5,5715.94,3,4.2,0,2025-07,Monday,High Satisfaction
+ORD-11000,2025-01-07,Delhi,Electronics,Web,56,2.0,27.6,3829.05,4,4.2,0,2025-01,Tuesday,High Satisfaction
+ORD-10635,2026-02-27,Jaipur,Electronics,Web,43,7.0,30.9,6557.68,5,4.3,1,2026-02,Friday,High Satisfaction
+ORD-11288,2025-01-26,Mumbai,Electronics,Web,19,4.0,15.5,9420.25,5,4.1,0,2025-01,Sunday,High Satisfaction
+ORD-10087,2026-02-13,Pune,Apparel,App,41,1.0,19.3,1177.76,3,3.8,No,2026-02,Friday,High Satisfaction
+ORD-11236,2026-06-17,Bengaluru,Electronics,App,59,6.0,7.4,5827.47,7,4.6,0,2026-06,Wednesday,High Satisfaction
+ORD-10909,2025-08-26,Surat,Sports,Web,44,4.0,26.4,2437.9,3,4.4,0,2025-08,Tuesday,High Satisfaction
+ORD-10190,2025-01-25,Mumbai,Apparel,Web,57,2.0,17.15,1395.44,2,5.0,0,2025-01,Saturday,High Satisfaction
+ORD-10178,2025-05-22,Jaipur,Electronics,App,53,1.0,12.9,3996.75,5,4.3,0,2025-05,Thursday,High Satisfaction
+ORD-10556,,Pune,Electronics,Web,26,7.0,11.0,10307.69,5,4.1,0,,,High Satisfaction
+ORD-11189,2024-10-11,Mumbai,Apparel,App,45,3.0,34.0,1259.0,4,3.6,0,2024-10,Friday,High Satisfaction
+ORD-10181,2025-04-12,Ahmedabad,Beauty,Web,41,1.0,30.1,649.64,2,4.7,0,2025-04,Saturday,High Satisfaction
+ORD-11169,2025-09-12,Pune,Sports,Web,20,5.0,25.6,2800.28,6,3.5,0,2025-09,Friday,High Satisfaction
+ORD-10744,2025-05-26,Ahmedabad,Home & Kitchen,App,61,3.0,6.0,3766.21,6,4.3,0,2025-05,Monday,High Satisfaction
+ORD-11128,2024-03-23,Jaipur,Electronics,App,68,3.0,33.8,4539.46,2,4.6,0,2024-03,Saturday,High Satisfaction
+ORD-11159,2025-10-08,Bengaluru,Sports,Web,49,3.0,13.4,2045.19,1,5.0,0,2025-10,Wednesday,High Satisfaction
+ORD-11097,2025-06-26,Hyderabad,Electronics,App,30,5.0,16.25,8316.8,4,3.9,0,2025-06,Thursday,High Satisfaction
+ORD-10511,2026-12-02,Pune,Home & Kitchen,App,45,5.0,23.8,4155.73,5,4.2,No,2026-12,Wednesday,High Satisfaction
+ORD-11313,2025-09-17,Pune,Beauty,App,56,7.0,32.1,1262.42,4,4.0,0,2025-09,Wednesday,High Satisfaction
+ORD-10471,2025-08-09,Surat,Apparel,App,57,6.0,3.3,2507.1,3,4.6,0,2025-08,Saturday,High Satisfaction
+ORD-10398,,Hyderabad,Home & Kitchen,App,52,6.0,20.2,4827.86,2,4.2,0,,,High Satisfaction
+ORD-10035,2026-07-05,Mumbai,Home & Kitchen,App,45,3.0,32.1,2081.41,4,4.6,0,2026-07,Sunday,High Satisfaction
+ORD-10205,2024-04-24,Ahmedabad,Electronics,App,28,1.0,9.2,3597.2,4,5.0,0,2024-04,Wednesday,High Satisfaction
+ORD-10608,2024-06-12,Jaipur,Electronics,Web,60,5.0,11.1,6147.11,3,4.7,0,2024-06,Wednesday,High Satisfaction
+ORD-11174,2026-12-20,Pune,Sports,App,41,1.0,19.35,990.3,1,5.0,0,2026-12,Sunday,High Satisfaction
+ORD-11067,2026-11-26,Bengaluru,Home & Kitchen,App,56,4.0,5.5,5414.72,4,4.2,0,2026-11,Thursday,High Satisfaction
+ORD-10429,2026-10-10,New Delhi,Apparel,App,27,4.0,26.9,499999.0,4,4.2,0,2026-10,Saturday,High Satisfaction
+ORD-11303,2024-10-19,Ahmedabad,Home & Kitchen,Web,20,5.0,33.4,3133.45,4,4.7,0,2024-10,Saturday,High Satisfaction
+ORD-10228,2026-09-09,Pune,Electronics,Web,27,2.0,27.8,3891.24,4,3.3,0,2026-09,Wednesday,High Satisfaction
+ORD-11003,2024-04-27,Surat,Beauty,App,24,3.0,12.5,1316.48,4,3.7,,2024-04,Saturday,High Satisfaction
+ORD-11029,2026-03-26,Surat,Sports,App,20,1.0,2.9,1858.55,4,4.1,1,2026-03,Thursday,High Satisfaction
+ORD-10823,2026-01-14,Pune,Home & Kitchen,Web,54,7.0,5.8,4604.82,4,5.0,0,2026-01,Wednesday,High Satisfaction
+ORD-10727,2026-10-16,Bengaluru,Apparel,App,36,3.0,17.15,2184.03,4,4.4,0,2026-10,Friday,High Satisfaction
+ORD-10318,2026-05-20,Pune,Electronics,App,49,2.0,6.4,4475.04,1,5.0,No,2026-05,Wednesday,High Satisfaction
+ORD-10629,2024-11-14,Ahmedabad,Apparel,App,50,3.0,8.7,2077.62,4,4.6,0,2024-11,Thursday,High Satisfaction
+ORD-10925,2025-06-22,Jaipur,Home & Kitchen,App,45,1.0,0.7,1770.37,5,3.9,0,2025-06,Sunday,High Satisfaction
+ORD-10893,,Surat,Electronics,Web,50,1.0,21.6,3482.93,5,3.6,0,,,High Satisfaction
+ORD-11019,2026-12-15,Hyderabad,Electronics,App,43,4.0,30.3,8013.91,3,4.5,0,2026-12,Tuesday,High Satisfaction
+ORD-11455,2024-03-16,Hyderabad,Electronics,App,27,6.0,33.0,7030.97,5,3.8,0,2024-03,Saturday,High Satisfaction
+ORD-10034,2026-09-18,Hyderabad,Sports,App,55,5.0,17.3,3657.7,4,4.1,0,2026-09,Friday,High Satisfaction
+ORD-10075,2025-01-08,Jaipur,Beauty,App,55,7.0,5.5,1262.42,5,4.25,0,2025-01,Wednesday,High Satisfaction
+ORD-10173,2024-02-01,Jaipur,Apparel,Web,52,5.0,9.0,750000.0,4,4.5,0,2024-02,Thursday,High Satisfaction
+ORD-11442,2025-10-23,Surat,Apparel,App,25,2.0,18.8,1370.21,3,4.4,0,2025-10,Thursday,High Satisfaction
+ORD-11075,2024-04-11,Delhi,Electronics,Web,55,1.0,29.1,5827.47,3,4.1,0,2024-04,Thursday,High Satisfaction
+ORD-11270,2026-03-08,Ahmedabad,Apparel,Web,64,2.0,17.15,1083.45,4,4.0,0,2026-03,Sunday,High Satisfaction
+ORD-11401,2024-09-20,Delhi,Electronics,App,43,4.0,15.8,3421.07,7,3.0,0,2024-09,Friday,High Satisfaction
+ORD-11503,2026-07-20,Ahmedabad,Electronics,App,39,5.0,16.25,8959.35,3,4.6,0,2026-07,Monday,High Satisfaction
+ORD-10747,2025-09-16,Surat,Electronics,Web,45,4.0,9.3,4828.96,3,4.4,0,2025-09,Tuesday,High Satisfaction
+ORD-11458,2025-12-08,Jaipur,Sports,Web,69,5.0,20.2,2471.1,3,4.0,0,2025-12,Monday,High Satisfaction
+ORD-10508,2026-10-18,Mumbai,Sports,Web,18,4.0,12.7,2561.01,2,4.9,0,2026-10,Sunday,High Satisfaction
+ORD-10710,2025-08-19,Pune,Sports,App,25,6.0,5.9,2881.25,5,4.3,0,2025-08,Tuesday,High Satisfaction
+ORD-11359,2025-05-13,Hyderabad,Electronics,Web,43,3.0,17.0,5354.04,2,4.3,No,2025-05,Tuesday,High Satisfaction
+ORD-10607,,Delhi,Beauty,Web,68,6.0,27.5,1213.97,3,3.8,0,,,High Satisfaction
+ORD-10387,2024-05-13,Bengaluru,Beauty,App,57,4.0,33.0,967.92,3,4.5,0,2024-05,Monday,High Satisfaction
+ORD-11117,2026-12-12,Surat,Home & Kitchen,App,42,6.0,21.0,3397.58,6,3.6,0,2026-12,Saturday,High Satisfaction
+ORD-10751,2024-06-25,Surat,Electronics,App,18,7.0,28.6,9381.39,5,4.5,1,2024-06,Tuesday,High Satisfaction
+ORD-10911,2026-11-02,Hyderabad,Beauty,App,25,3.0,14.3,1213.26,4,4.6,0,2026-11,Monday,High Satisfaction
+ORD-10148,2025-01-21,Surat,Home & Kitchen,App,62,3.0,13.8,1991.99,3,4.3,0,2025-01,Tuesday,High Satisfaction
+ORD-10753,2024-12-27,Mumbai,Apparel,Web,69,2.0,30.4,1186.13,4,3.9,0,2024-12,Friday,High Satisfaction
+ORD-10402,2025-01-17,Jaipur,Home & Kitchen,App,38,4.0,16.6,2374.44,3,3.2,0,2025-01,Friday,High Satisfaction
+ORD-10340,2024-01-28,Hyderabad,Apparel,App,52,2.0,33.6,1897.01,5,3.8,0,2024-01,Sunday,High Satisfaction
+ORD-11302,2025-05-11,"Surat, Gj",Electronics,App,34,4.0,16.25,5827.47,5,3.0,0,2025-05,Sunday,High Satisfaction
+ORD-10987,2025-01-15,Jaipur,Home & Kitchen,Web,46,4.0,6.1,2629.67,3,4.6,0,2025-01,Wednesday,High Satisfaction
+ORD-10200,2026-06-01,Jaipur,Electronics,App,28,3.0,30.8,4494.98,4,4.4,0,2026-06,Monday,High Satisfaction
+ORD-11115,,Pune,Apparel,Web,65,2.0,17.15,1576.47,3,2.9,0,,,Low Satisfaction
+ORD-10732,2025-11-21,Ahmedabad,Sports,Web,32,4.0,13.2,2876.85,4,5.0,0,2025-11,Friday,High Satisfaction
+ORD-10540,2024-03-03,Ahmedabad,Home & Kitchen,App,45,1.0,32.2,1668.38,3,4.9,0,2024-03,Sunday,High Satisfaction
+ORD-10691,2025-10-09,Hyderabad,Sports,App,43,3.0,10.7,1884.89,6,3.8,0,2025-10,Thursday,High Satisfaction
+ORD-10609,2024-09-27,Jaipur,Electronics,App,43,7.0,2.6,14398.28,3,4.75,0,2024-09,Friday,High Satisfaction
+ORD-10955,2024-11-26,Delhi,Apparel,App,47,1.0,11.1,1458.37,3,4.4,0,2024-11,Tuesday,High Satisfaction
+ORD-10280,,Pune,Home & Kitchen,App,64,5.0,18.1,3560.8,6,4.5,,,,High Satisfaction
+ORD-10410,2026-10-26,Delhi,Beauty,Web,57,3.0,0.7,1403.41,9,3.3,0,2026-10,Monday,High Satisfaction
+ORD-11350,2024-01-24,Pune,Sports,App,66,4.5,30.0,2442.66,1,4.7,No,2024-01,Wednesday,High Satisfaction
+ORD-11237,2024-01-25,Pune,Beauty,App,18,6.0,26.1,1262.42,1,4.25,0,2024-01,Thursday,High Satisfaction
+ORD-10335,2026-04-12,Jaipur,Home & Kitchen,Web,65,5.0,9.0,3855.96,4,4.0,0,2026-04,Sunday,High Satisfaction
+ORD-10642,2024-12-05,Hyderabad,Apparel,Web,25,5.0,17.15,1897.01,3,4.8,0,2024-12,Thursday,High Satisfaction
+ORD-10782,2026-05-05,Bengaluru,Electronics,Web,59,7.0,24.2,9777.0,5,2.9,0,2026-05,Tuesday,Low Satisfaction
+ORD-11508,2025-02-11,Hyderabad,Beauty,App,41,3.0,1.4,1461.82,4,5.0,0,2025-02,Tuesday,High Satisfaction
+ORD-11371,2025-08-05,Ahmedabad,Electronics,App,64,7.0,19.0,9938.96,4,3.1,0,2025-08,Tuesday,High Satisfaction
+ORD-10092,2025-04-07,Pune,Beauty,Web,41,5.0,18.4,1262.42,4,4.5,0,2025-04,Monday,High Satisfaction
+ORD-10834,2025-11-02,Pune,Home & Kitchen,App,57,1.0,21.9,1970.31,2,4.1,0,2025-11,Sunday,High Satisfaction
+ORD-10592,2025-12-17,Pune,Electronics,Web,18,7.0,6.6,4982.33,6,4.5,0,2025-12,Wednesday,High Satisfaction
+ORD-10394,2024-06-03,Mumbai,Beauty,App,34,5.0,13.3,1735.17,4,3.9,0,2024-06,Monday,High Satisfaction
+ORD-11362,2025-08-15,Delhi,Home & Kitchen,App,32,4.0,14.5,3191.55,5,3.3,No,2025-08,Friday,High Satisfaction
+ORD-11069,2024-04-05,Hyderabad,Home & Kitchen,App,59,6.0,16.6,4052.4,4,4.9,0,2024-04,Friday,High Satisfaction
+ORD-10575,2025-09-01,Delhi,Beauty,Web,55,7.0,3.3,1740.92,3,4.7,0,2025-09,Monday,High Satisfaction
+ORD-10573,2025-10-13,Mumbai,Electronics,App,45,4.0,26.8,6273.51,3,3.3,0,2025-10,Monday,High Satisfaction
+ORD-11453,2026-04-19,Hyderabad,Beauty,App,20,1.0,4.1,978.03,6,3.4,0,2026-04,Sunday,High Satisfaction
+ORD-10735,2026-01-28,Hyderabad,Home & Kitchen,Web,23,3.0,21.0,2104.36,5,4.0,0,2026-01,Wednesday,High Satisfaction
+ORD-11407,2026-09-19,Surat,Apparel,App,57,6.0,24.6,2960.13,1,4.3,0,2026-09,Saturday,High Satisfaction
+ORD-10279,2024-08-05,Jaipur,Sports,Web,65,1.0,25.3,1193.02,6,4.4,0,2024-08,Monday,High Satisfaction
+ORD-10337,2024-05-15,Pune,Apparel,Web,37,1.0,25.4,899.73,5,4.5,No,2024-05,Wednesday,High Satisfaction
+ORD-10227,2024-08-03,Pune,Beauty,App,41,6.0,11.6,2150.06,4,3.4,1,2024-08,Saturday,High Satisfaction
+ORD-10008,2025-05-23,Hyderabad,Sports,App,46,3.0,6.1,2245.7,4,4.05,No,2025-05,Friday,High Satisfaction
+ORD-11109,2025-04-28,Ahmedabad,Apparel,App,28,3.0,24.5,1554.36,6,3.4,0,2025-04,Monday,High Satisfaction
+ORD-11363,2025-09-09,Surat,Electronics,App,43,4.0,7.7,7934.48,4,3.8,0,2025-09,Tuesday,High Satisfaction
+ORD-11238,2025-01-14,Delhi,Beauty,Web,29,5.0,1.6,1397.83,3,4.25,0,2025-01,Tuesday,High Satisfaction
+ORD-10068,2024-01-10,Bengaluru,Electronics,App,32,3.0,2.9,499999.0,3,4.2,0,2024-01,Wednesday,High Satisfaction
+ORD-11441,2024-01-12,Bengaluru,Home & Kitchen,App,63,5.0,25.5,3484.51,4,4.7,0,2024-01,Friday,High Satisfaction
+ORD-11120,2025-04-21,Hyderabad,Home & Kitchen,Web,38,1.0,18.4,1280.06,6,4.7,0,2025-04,Monday,High Satisfaction
+ORD-11145,2025-07-05,Pune,Beauty,App,24,2.0,30.6,715.77,5,3.5,0,2025-07,Saturday,High Satisfaction
+ORD-11180,2025-02-09,Hyderabad,Home & Kitchen,App,29,1.0,26.2,2170.73,4,2.9,No,2025-02,Sunday,Low Satisfaction
+ORD-11365,2025-04-26,Hyderabad,Beauty,App,68,6.0,0.4,1262.42,4,4.25,0,2025-04,Saturday,High Satisfaction
+ORD-11262,2025-10-03,Pune,Electronics,App,20,3.0,0.7,6848.34,4,4.55,0,2025-10,Friday,High Satisfaction
+ORD-10024,2025-08-23,New Delhi,Beauty,App,55,4.0,21.4,870.79,6,3.55,0,2025-08,Saturday,High Satisfaction
+ORD-10633,2025-05-04,Hyderabad,Beauty,App,19,6.0,26.0,1262.42,4,4.0,0,2025-05,Sunday,High Satisfaction
+ORD-10470,2025-04-27,Bengaluru,Electronics,Web,67,1.0,16.25,3215.84,3,3.55,0,2025-04,Sunday,High Satisfaction
+ORD-10557,,Delhi,Home & Kitchen,Web,63,2.0,22.3,1772.68,5,3.6,0,,,High Satisfaction
+ORD-10293,2026-07-19,Bengaluru,Home & Kitchen,Web,56,7.0,9.1,4538.19,5,4.6,Yes,2026-07,Sunday,High Satisfaction
+ORD-10772,2025-07-16,Delhi,Electronics,Web,43,4.0,16.25,4223.41,4,4.2,0,2025-07,Wednesday,High Satisfaction
+ORD-11497,2026-02-12,Jaipur,Electronics,Web,43,3.0,31.1,2689.48,6,3.9,0,2026-02,Thursday,High Satisfaction
+ORD-11188,,Hyderabad,Sports,App,69,7.0,31.3,2721.1,4,3.2,0,,,High Satisfaction
+ORD-11022,2025-08-20,Jaipur,Home & Kitchen,App,39,2.0,25.7,1540.74,2,5.0,0,2025-08,Wednesday,High Satisfaction
+ORD-10120,,Jaipur,Beauty,Web,59,2.0,16.6,833.68,4,4.6,0,,,High Satisfaction
+ORD-10905,2026-01-02,Bengaluru,Apparel,Web,56,3.0,17.15,1448.01,2,4.6,0,2026-01,Friday,High Satisfaction
+ORD-10510,2024-12-12,Ahmedabad,Home & Kitchen,App,45,1.0,12.2,1876.29,7,3.3,0,2024-12,Thursday,High Satisfaction
+ORD-10179,2024-05-16,Mumbai,Apparel,App,42,2.0,19.5,1283.92,5,3.7,0,2024-05,Thursday,High Satisfaction
+ORD-11093,2024-10-15,Pune,Home & Kitchen,App,44,5.0,33.6,3569.39,5,3.7,0,2024-10,Tuesday,High Satisfaction
+ORD-11183,2024-06-20,Delhi,Electronics,App,46,6.0,7.0,10411.79,4,3.4,0,2024-06,Thursday,High Satisfaction
+ORD-10863,2026-08-05,Bengaluru,Electronics,Web,61,7.0,13.3,7667.68,2,4.4,0,2026-08,Wednesday,High Satisfaction
+ORD-11082,2026-10-28,Jaipur,Electronics,App,60,3.0,3.4,5624.03,3,4.6,0,2026-10,Wednesday,High Satisfaction
+ORD-11208,2026-06-13,Ahmedabad,Electronics,App,62,3.0,28.5,4362.46,2,4.8,0,2026-06,Saturday,High Satisfaction
+ORD-11382,2026-04-26,Surat,Beauty,App,32,1.0,25.1,1262.42,2,3.7,,2026-04,Sunday,High Satisfaction
+ORD-10380,2025-09-23,Mumbai,Beauty,Web,63,7.0,4.4,1934.97,4,4.25,No,2025-09,Tuesday,High Satisfaction
+ORD-10604,2024-09-15,Surat,Electronics,Web,41,6.0,16.25,7473.68,4,4.2,0,2024-09,Sunday,High Satisfaction
+ORD-11297,2026-11-06,Pune,Home & Kitchen,App,25,4.0,8.3,3368.33,4,4.2,0,2026-11,Friday,High Satisfaction
+ORD-11378,,Ahmedabad,Apparel,Web,38,7.0,2.3,2979.32,5,4.0,1,,,High Satisfaction
+ORD-10550,,Jaipur,Apparel,Web,21,6.0,28.5,1711.32,4,4.0,0,,,High Satisfaction
+ORD-11171,2025-04-07,Jaipur,Apparel,Web,23,6.0,16.9,2346.22,2,4.8,0,2025-04,Monday,High Satisfaction
+ORD-10251,,Pune,Apparel,Web,18,3.0,13.2,1405.35,4,4.1,0,,,High Satisfaction
+ORD-11465,2026-09-04,Bengaluru,Sports,App,41,6.0,32.1,750000.0,3,5.0,0,2026-09,Friday,High Satisfaction
+ORD-10212,2025-03-23,Delhi,Electronics,Web,26,3.0,0.3,6107.34,4,4.6,0,2025-03,Sunday,High Satisfaction
+ORD-11482,2025-07-28,"Surat, Gj",Home & Kitchen,Web,45,5.0,16.6,3470.84,6,3.5,0,2025-07,Monday,High Satisfaction
+ORD-10330,2025-10-08,Surat,Electronics,App,68,5.0,7.9,750000.0,5,4.1,0,2025-10,Wednesday,High Satisfaction
+ORD-10432,2026-04-27,Jaipur,Home & Kitchen,App,67,6.0,33.1,3882.06,4,4.0,0,2026-04,Monday,High Satisfaction
+ORD-10276,2024-05-23,Jaipur,Sports,App,69,7.0,34.5,3136.44,5,4.7,0,2024-05,Thursday,High Satisfaction
+ORD-11406,2026-07-23,Ahmedabad,Sports,App,30,6.0,2.2,4418.19,1,5.0,0,2026-07,Thursday,High Satisfaction
+ORD-10291,2026-07-19,Pune,Apparel,App,69,1.0,14.7,1130.3,3,4.3,0,2026-07,Sunday,High Satisfaction
+ORD-10901,2025-06-14,Bengaluru,Sports,App,46,2.0,29.3,1731.43,4,4.4,0,2025-06,Saturday,High Satisfaction
+ORD-10448,2026-12-12,Delhi,Sports,App,20,5.0,27.2,2547.21,4,4.4,0,2026-12,Saturday,High Satisfaction
+ORD-11324,2024-07-25,Pune,Beauty,App,43,1.0,24.8,1262.42,5,4.4,0,2024-07,Thursday,High Satisfaction
+ORD-11374,2025-04-05,Mumbai,Beauty,App,41,5.0,27.7,1750.03,5,3.6,0,2025-04,Saturday,High Satisfaction
+ORD-10303,2025-10-07,Bengaluru,Beauty,Web,18,2.0,32.8,576.12,4,4.25,0,2025-10,Tuesday,High Satisfaction
+ORD-11353,2024-07-09,Bengaluru,Sports,Web,48,2.0,29.5,1237.78,6,3.4,0,2024-07,Tuesday,High Satisfaction
+ORD-11479,2026-07-12,Pune,Electronics,App,42,1.0,12.3,3587.75,5,2.9,0,2026-07,Sunday,Low Satisfaction
+ORD-10940,2024-03-12,Jaipur,Beauty,App,59,5.0,10.4,1422.02,4,3.8,0,2024-03,Tuesday,High Satisfaction
+ORD-10067,,Mumbai,Apparel,App,28,2.0,15.7,1386.73,6,4.1,0,,,High Satisfaction
+ORD-10019,2024-05-11,Pune,Electronics,App,33,4.0,16.25,8026.95,5,3.3,0,2024-05,Saturday,High Satisfaction
+ORD-10324,2024-09-21,Delhi,Apparel,App,62,2.0,6.3,1788.33,5,4.3,0,2024-09,Saturday,High Satisfaction
+ORD-11445,2026-02-26,Hyderabad,Home & Kitchen,Web,37,5.0,11.3,4038.88,3,4.6,0,2026-02,Thursday,High Satisfaction
+ORD-10054,2026-12-12,Pune,Electronics,Web,51,3.0,16.25,4934.07,5,4.7,0,2026-12,Saturday,High Satisfaction
+ORD-10963,2026-08-15,Ahmedabad,Home & Kitchen,Web,35,6.0,19.5,3462.88,5,4.5,0,2026-08,Saturday,High Satisfaction
+ORD-10931,2026-07-19,Hyderabad,Home & Kitchen,Web,20,3.0,21.9,2324.54,3,4.2,0,2026-07,Sunday,High Satisfaction
+ORD-10150,2024-02-27,Bengaluru,Apparel,App,42,7.0,0.6,2728.64,5,4.4,0,2024-02,Tuesday,High Satisfaction
+ORD-11373,2026-03-18,Pune,Home & Kitchen,App,45,3.0,16.6,3062.76,3,4.2,,2026-03,Wednesday,High Satisfaction
+ORD-11121,2024-04-11,Bengaluru,Apparel,App,22,6.0,17.15,2679.46,4,4.3,0,2024-04,Thursday,High Satisfaction
+ORD-11323,2026-05-18,Hyderabad,Beauty,Web,25,5.0,12.0,499999.0,5,5.0,0,2026-05,Monday,High Satisfaction
+ORD-11130,2024-01-12,Mumbai,Apparel,App,30,7.0,5.9,4617.79,4,5.0,0,2024-01,Friday,High Satisfaction
+ORD-10743,2026-03-01,Surat,Beauty,App,24,4.0,16.6,1571.93,7,3.9,0,2026-03,Sunday,High Satisfaction
+ORD-10749,2024-07-14,Pune,Apparel,App,34,5.0,20.3,2542.97,3,4.2,1,2024-07,Sunday,High Satisfaction
+ORD-10755,2024-11-21,Surat,Home & Kitchen,App,45,3.0,34.1,2722.92,4,4.4,No,2024-11,Thursday,High Satisfaction
+ORD-11048,2024-09-10,Pune,Home & Kitchen,Web,69,6.0,17.9,3062.76,5,4.1,0,2024-09,Tuesday,High Satisfaction
+ORD-10811,2026-05-09,Mumbai,Beauty,App,38,4.0,34.4,1098.65,2,4.25,0,2026-05,Saturday,High Satisfaction
+ORD-10661,2025-11-23,Hyderabad,Electronics,App,38,1.0,26.1,3540.11,7,3.6,,2025-11,Sunday,High Satisfaction
+ORD-11444,2025-02-11,Mumbai,Apparel,App,69,6.0,18.7,3372.65,1,4.6,0,2025-02,Tuesday,High Satisfaction
+ORD-11106,2024-04-26,Ahmedabad,Electronics,Web,48,2.0,5.2,4705.79,4,4.8,0,2024-04,Friday,High Satisfaction
+ORD-10255,2026-06-23,Bengaluru,Electronics,Web,37,1.0,11.5,3368.53,4,3.6,0,2026-06,Tuesday,High Satisfaction
+ORD-10934,2025-03-13,Delhi,Home & Kitchen,Web,69,7.0,31.9,2793.67,4,4.1,0,2025-03,Thursday,High Satisfaction
+ORD-10869,2026-02-14,Bengaluru,Home & Kitchen,App,45,7.0,16.6,4644.41,2,4.2,0,2026-02,Saturday,High Satisfaction
+ORD-11459,2024-09-06,Pune,Apparel,Web,50,3.0,0.5,2232.91,3,5.0,0,2024-09,Friday,High Satisfaction
+ORD-10892,2026-07-18,Jaipur,Beauty,App,32,7.0,10.9,2339.31,8,3.2,,2026-07,Saturday,High Satisfaction
+ORD-10873,2024-03-03,Ahmedabad,Home & Kitchen,Web,54,4.0,7.6,3265.07,3,3.9,Yes,2024-03,Sunday,High Satisfaction
+ORD-10613,2026-05-08,Delhi,Home & Kitchen,Web,50,3.0,10.5,2880.06,3,3.6,0,2026-05,Friday,High Satisfaction
+ORD-11100,2025-07-05,Pune,Home & Kitchen,Web,30,5.0,32.5,2561.58,6,3.2,0,2025-07,Saturday,High Satisfaction
+ORD-10388,,Delhi,Apparel,Web,33,7.0,17.15,1897.01,3,4.3,0,,,High Satisfaction
+ORD-10936,2024-06-06,Jaipur,Home & Kitchen,Web,44,2.0,10.2,1608.72,4,4.2,0,2024-06,Thursday,High Satisfaction
+ORD-10406,2026-12-12,Mumbai,Sports,App,36,4.0,0.5,2800.22,5,3.9,0,2026-12,Saturday,High Satisfaction
+ORD-10794,,Bengaluru,Sports,Web,55,4.0,19.9,2138.54,4,3.7,0,,,High Satisfaction
+ORD-10715,2024-01-03,Ahmedabad,Home & Kitchen,Web,47,3.0,16.6,2385.7,5,2.9,0,2024-01,Wednesday,Low Satisfaction
+ORD-11134,2025-04-14,Delhi,Home & Kitchen,App,43,3.0,16.6,3660.48,4,3.9,0,2025-04,Monday,High Satisfaction
+ORD-11023,2026-01-08,Pune,Sports,Web,68,4.5,9.4,1726.71,3,4.4,0,2026-01,Thursday,High Satisfaction
+ORD-11055,2025-09-01,Bengaluru,Beauty,App,31,3.0,30.2,773.58,2,4.4,0,2025-09,Monday,High Satisfaction
+ORD-11383,2025-03-18,Delhi,Beauty,Web,62,7.0,5.3,2750.21,2,4.3,0,2025-03,Tuesday,High Satisfaction
+ORD-10246,2025-03-22,Delhi,Apparel,App,61,2.0,17.15,499999.0,5,3.3,0,2025-03,Saturday,High Satisfaction
+ORD-10145,2026-12-04,Jaipur,Electronics,App,39,1.0,13.8,3888.09,5,2.6,0,2026-12,Friday,Low Satisfaction
+ORD-11472,2025-02-15,Pune,Home & Kitchen,Web,46,7.0,13.4,4714.06,1,4.8,1,2025-02,Saturday,High Satisfaction
+ORD-11152,2025-02-28,Pune,Beauty,App,46,4.0,34.1,1698.86,2,5.0,1,2025-02,Friday,High Satisfaction
+ORD-10622,,Hyderabad,Apparel,App,42,3.0,29.5,1412.1,4,4.25,0,,,High Satisfaction
+ORD-10460,2026-03-14,Mumbai,Apparel,App,33,2.0,33.0,999999.0,2,4.1,0,2026-03,Saturday,High Satisfaction
+ORD-10486,2024-03-01,Pune,Sports,Web,20,7.0,30.7,3483.11,1,4.6,0,2024-03,Friday,High Satisfaction
+ORD-11499,2026-09-04,Delhi,Beauty,App,32,3.0,16.6,1241.51,4,4.0,0,2026-09,Friday,High Satisfaction
+ORD-10090,2024-06-27,Delhi,Home & Kitchen,Web,43,7.0,17.6,3062.76,5,4.6,0,2024-06,Thursday,High Satisfaction
+ORD-11229,2024-04-06,Hyderabad,Electronics,Web,43,3.0,19.3,6501.6,4,4.2,0,2024-04,Saturday,High Satisfaction
+ORD-10492,2025-06-17,Surat,Apparel,Web,66,4.0,20.3,1648.26,5,3.4,0,2025-06,Tuesday,High Satisfaction
+ORD-10170,2026-02-11,Hyderabad,Electronics,App,43,1.0,33.2,3298.91,7,3.6,0,2026-02,Wednesday,High Satisfaction
+ORD-10056,2025-02-04,Jaipur,Beauty,Web,26,7.0,16.5,1840.22,4,3.3,1,2025-02,Tuesday,High Satisfaction
+ORD-10404,2026-01-16,Pune,Apparel,Web,25,5.0,31.5,1955.04,4,3.4,0,2026-01,Friday,High Satisfaction
+ORD-11265,2026-12-20,Hyderabad,Apparel,App,37,4.0,32.0,1897.01,3,4.1,0,2026-12,Sunday,High Satisfaction
+ORD-10599,2025-07-06,Ahmedabad,Electronics,App,36,3.0,30.6,4778.87,5,3.4,0,2025-07,Sunday,High Satisfaction
+ORD-11015,2025-03-23,Jaipur,Apparel,App,48,3.0,34.0,1507.35,3,4.2,0,2025-03,Sunday,High Satisfaction
+ORD-10097,2024-04-17,Jaipur,Sports,App,51,7.0,10.3,750000.0,1,4.6,0,2024-04,Wednesday,High Satisfaction
+ORD-10826,2026-08-02,New Delhi,Apparel,App,42,5.0,9.9,2746.75,2,3.85,0,2026-08,Sunday,High Satisfaction
+ORD-11140,2026-07-20,Jaipur,Beauty,Web,36,1.0,30.3,465.93,5,3.6,No,2026-07,Monday,High Satisfaction
+ORD-11225,2026-02-09,Ahmedabad,Sports,App,69,7.0,22.6,4135.43,4,4.1,0,2026-02,Monday,High Satisfaction
+ORD-10479,2026-05-25,Jaipur,Electronics,App,33,4.0,18.1,7620.82,3,3.6,0,2026-05,Monday,High Satisfaction
+ORD-10323,2026-03-16,Bengaluru,Sports,Web,23,6.0,17.2,2643.8199999999997,2,4.8,No,2026-03,Monday,High Satisfaction
+ORD-11217,2025-01-24,Mumbai,Electronics,Web,65,2.0,16.25,4227.88,5,4.0,0,2025-01,Friday,High Satisfaction
+ORD-11410,2025-11-02,Pune,Home & Kitchen,Web,45,4.0,15.4,2251.26,5,3.6,0,2025-11,Sunday,High Satisfaction
+ORD-10098,2024-01-25,Jaipur,Apparel,App,24,4.0,8.1,2793.3,4,4.4,0,2024-01,Thursday,High Satisfaction
+ORD-10424,2024-05-23,Delhi,Beauty,App,35,2.0,4.2,1064.27,6,2.8,0,2024-05,Thursday,Low Satisfaction
+ORD-10296,2025-01-17,Mumbai,Apparel,Web,43,1.0,12.9,1399.01,5,3.5,0,2025-01,Friday,High Satisfaction
+ORD-10737,2024-10-14,Delhi,Beauty,App,66,4.0,9.0,1262.42,3,4.5,0,2024-10,Monday,High Satisfaction
+ORD-11491,2024-12-16,Surat,Sports,Web,57,1.0,17.2,1367.74,3,5.0,0,2024-12,Monday,High Satisfaction
+ORD-10902,2026-11-13,Jaipur,Electronics,Web,38,2.0,16.25,3914.91,4,3.3,0,2026-11,Friday,High Satisfaction
+ORD-10601,2024-08-18,Mumbai,Apparel,Web,42,6.0,27.3,1989.77,2,4.5,0,2024-08,Sunday,High Satisfaction
+ORD-10999,2026-09-07,Hyderabad,Beauty,App,40,2.0,2.4,1227.96,3,4.6,0,2026-09,Monday,High Satisfaction
+ORD-11425,2025-08-20,Hyderabad,Beauty,App,41,6.0,16.6,1844.47,6,4.1,0,2025-08,Wednesday,High Satisfaction
+ORD-10395,2025-01-18,Jaipur,Sports,App,66,6.0,19.35,3142.17,4,3.7,0,2025-01,Saturday,High Satisfaction
+ORD-10426,2026-09-13,Bengaluru,Home & Kitchen,Web,62,5.0,16.6,4427.91,6,4.2,0,2026-09,Sunday,High Satisfaction
+ORD-11422,2025-11-01,Hyderabad,Apparel,App,20,7.0,24.0,1897.01,1,4.3,0,2025-11,Saturday,High Satisfaction
+ORD-11038,2026-12-21,Hyderabad,Apparel,Web,46,3.0,30.8,1527.29,4,4.6,0,2026-12,Monday,High Satisfaction
+ORD-10252,2026-02-24,Bengaluru,Apparel,App,67,5.0,17.15,2488.08,3,4.5,0,2026-02,Tuesday,High Satisfaction
+ORD-10238,2025-09-13,"Surat, Gj",Apparel,Web,63,3.0,24.8,1394.12,3,4.1,0,2025-09,Saturday,High Satisfaction
+ORD-11144,2025-08-06,Ahmedabad,Home & Kitchen,Web,19,1.0,18.0,1581.67,4,4.1,0,2025-08,Wednesday,High Satisfaction
+ORD-10844,2026-11-23,Jaipur,Home & Kitchen,App,66,4.0,16.6,2123.23,3,4.8,0,2026-11,Monday,High Satisfaction
+ORD-11309,2025-07-25,Hyderabad,Sports,App,62,5.0,19.35,2760.64,5,3.5,0,2025-07,Friday,High Satisfaction
+ORD-10845,2024-11-08,Bengaluru,Apparel,Web,23,6.0,25.2,2287.45,4,3.3,0,2024-11,Friday,High Satisfaction
+ORD-10554,2024-08-20,Bengaluru,Electronics,App,31,5.0,19.2,8053.32,5,4.6,0,2024-08,Tuesday,High Satisfaction
+ORD-11220,,Mumbai,Sports,Web,57,1.0,33.4,1138.34,2,4.2,0,,,High Satisfaction
+ORD-10545,2025-12-08,Surat,Electronics,App,50,3.0,7.2,6581.77,5,4.7,1,2025-12,Monday,High Satisfaction
+ORD-10250,2025-05-23,Surat,Apparel,App,52,1.0,27.1,696.67,3,4.7,0,2025-05,Friday,High Satisfaction
+ORD-10739,2025-02-18,Bengaluru,Home & Kitchen,App,40,1.0,12.1,1871.6,4,4.1,0,2025-02,Tuesday,High Satisfaction
+ORD-10964,2024-07-20,Ahmedabad,Electronics,App,44,5.0,14.7,7748.01,6,4.3,,2024-07,Saturday,High Satisfaction
+ORD-10198,2025-06-02,Delhi,Home & Kitchen,Web,68,7.0,16.6,4968.23,1,5.0,0,2025-06,Monday,High Satisfaction
+ORD-10897,2024-10-07,Jaipur,Electronics,App,68,5.0,9.1,6967.75,2,4.4,0,2024-10,Monday,High Satisfaction
+ORD-11398,2025-08-13,Jaipur,Electronics,App,43,1.0,26.9,3943.37,4,4.1,0,2025-08,Wednesday,High Satisfaction
+ORD-11379,2026-06-24,Surat,Beauty,App,42,3.0,13.8,1262.42,5,3.8,0,2026-06,Wednesday,High Satisfaction
+ORD-11314,2026-02-16,Mumbai,Home & Kitchen,Web,54,1.0,14.7,1786.47,4,4.0,No,2026-02,Monday,High Satisfaction
+ORD-10989,2024-08-28,Hyderabad,Home & Kitchen,Web,37,5.0,9.6,3023.74,5,4.2,0,2024-08,Wednesday,High Satisfaction
+ORD-11040,2024-11-26,Hyderabad,Electronics,App,61,1.0,25.8,3852.15,7,3.6,0,2024-11,Tuesday,High Satisfaction
+ORD-11182,2024-10-15,Surat,Beauty,App,35,4.0,16.0,1137.27,3,5.0,0,2024-10,Tuesday,High Satisfaction
+ORD-10243,2024-04-07,Mumbai,Electronics,Web,63,1.0,33.5,2936.92,4,4.7,0,2024-04,Sunday,High Satisfaction
+ORD-10066,2025-12-18,Jaipur,Electronics,Web,31,1.0,21.7,3284.52,3,4.4,1,2025-12,Thursday,High Satisfaction
+ORD-11513,,Hyderabad,Home & Kitchen,Web,22,3.0,7.0,2312.47,5,4.1,0,,,High Satisfaction
+ORD-10933,,"Surat, Gj",Sports,App,19,7.0,0.2,4745.98,5,4.9,0,,,High Satisfaction
+ORD-10359,2024-05-02,Mumbai,Home & Kitchen,Web,29,7.0,16.4,4457.91,4,4.2,0,2024-05,Thursday,High Satisfaction
+ORD-10095,2025-05-22,Jaipur,Home & Kitchen,App,49,6.0,16.6,2588.97,3,3.9,0,2025-05,Thursday,High Satisfaction
+ORD-10521,2024-09-09,Mumbai,Sports,App,50,2.0,28.0,1694.53,6,3.4,No,2024-09,Monday,High Satisfaction
+ORD-11500,2025-03-14,Mumbai,Electronics,App,67,4.0,30.6,5827.47,6,4.4,0,2025-03,Friday,High Satisfaction
+ORD-10974,2024-10-16,Pune,Beauty,App,32,4.0,18.3,1299.58,3,4.0,0,2024-10,Wednesday,High Satisfaction
+ORD-10665,,Hyderabad,Apparel,Web,63,1.0,23.0,873.37,4,5.0,0,,,High Satisfaction
+ORD-10361,2025-03-17,Surat,Sports,App,30,1.0,16.9,1507.93,4,5.0,0,2025-03,Monday,High Satisfaction
+ORD-10484,2026-05-16,Hyderabad,Apparel,App,39,2.0,10.1,499999.0,3,4.8,0,2026-05,Saturday,High Satisfaction
+ORD-11175,2024-09-08,Jaipur,Home & Kitchen,Web,56,7.0,34.6,3941.34,5,3.7,0,2024-09,Sunday,High Satisfaction
+ORD-11351,2024-08-09,Surat,Beauty,App,58,7.0,34.2,1586.53,3,4.1,0,2024-08,Friday,High Satisfaction
+ORD-11280,2025-08-04,Pune,Beauty,Web,22,3.0,16.6,1119.44,4,4.6,0,2025-08,Monday,High Satisfaction
+ORD-10311,2024-10-13,Bengaluru,Apparel,App,54,4.0,34.5,1383.04,4,4.9,0,2024-10,Sunday,High Satisfaction
+ORD-11328,2025-01-18,Delhi,Apparel,Web,42,7.0,22.2,1897.01,4,3.8,0,2025-01,Saturday,High Satisfaction
+ORD-10842,2024-04-03,Bengaluru,Electronics,App,43,2.0,31.5,3087.74,2,4.4,1,2024-04,Wednesday,High Satisfaction
+ORD-10413,2026-07-19,Surat,Home & Kitchen,App,21,2.0,9.5,2959.29,3,4.9,1,2026-07,Sunday,High Satisfaction
+ORD-11157,2026-12-26,Delhi,Sports,App,42,6.0,28.1,3035.4,5,4.3,0,2026-12,Saturday,High Satisfaction
+ORD-10031,2025-10-23,Mumbai,Apparel,Web,42,3.0,9.4,1671.87,6,4.05,No,2025-10,Thursday,High Satisfaction
+ORD-10765,,Bengaluru,Electronics,Web,45,6.0,29.8,5503.21,4,3.8,0,,,High Satisfaction
+ORD-10458,2026-02-15,Hyderabad,Electronics,App,38,3.0,6.2,4019.75,6,2.8,0,2026-02,Sunday,Low Satisfaction
+ORD-11185,2025-03-28,Bengaluru,Apparel,Web,64,6.0,28.7,2266.11,5,4.1,0,2025-03,Friday,High Satisfaction
+ORD-10339,2026-09-14,Hyderabad,Apparel,App,29,2.0,33.7,904.8,4,4.0,0,2026-09,Monday,High Satisfaction
+ORD-10286,2025-10-16,Delhi,Electronics,App,44,2.0,16.25,5314.84,2,4.7,0,2025-10,Thursday,High Satisfaction
+ORD-11272,2024-02-06,Jaipur,Electronics,App,33,7.0,31.8,8085.79,4,4.8,0,2024-02,Tuesday,High Satisfaction
+ORD-10949,2025-10-14,Surat,Apparel,Web,25,1.0,14.8,1125.89,3,4.3,0,2025-10,Tuesday,High Satisfaction
+ORD-10139,2024-09-28,Bengaluru,Apparel,App,21,7.0,29.6,2990.13,3,4.6,0,2024-09,Saturday,High Satisfaction
+ORD-10848,,Bengaluru,Electronics,Web,37,2.0,32.6,3712.83,4,3.9,0,,,High Satisfaction
+ORD-11025,2026-04-07,Pune,Electronics,App,37,4.0,29.9,7285.52,4,4.2,0,2026-04,Tuesday,High Satisfaction
+ORD-11231,2024-04-23,Ahmedabad,Apparel,Web,42,5.0,7.1,2040.08,3,4.9,0,2024-04,Tuesday,High Satisfaction
+ORD-11138,2024-06-01,Ahmedabad,Electronics,App,46,6.0,16.25,11840.57,4,4.2,0,2024-06,Saturday,High Satisfaction
+ORD-10900,,Jaipur,Apparel,App,43,6.0,15.2,2277.31,7,4.3,0,,,High Satisfaction
+ORD-10731,2024-05-03,Surat,Sports,Web,40,7.0,1.2,4464.0,3,5.0,0,2024-05,Friday,High Satisfaction
+ORD-10264,2025-09-16,Hyderabad,Electronics,Web,43,6.0,25.7,4696.0,4,4.5,0,2025-09,Tuesday,High Satisfaction
+ORD-10274,2025-11-03,Mumbai,Electronics,Web,69,3.0,17.4,5867.81,3,4.3,0,2025-11,Monday,High Satisfaction
+ORD-11094,2025-12-16,Ahmedabad,Sports,App,20,4.0,19.35,2695.36,2,3.7,1,2025-12,Tuesday,High Satisfaction
+ORD-10444,2025-02-20,Surat,Beauty,App,22,7.0,27.4,1876.28,4,4.8,0,2025-02,Thursday,High Satisfaction
+ORD-10039,2024-04-19,Hyderabad,Electronics,Web,25,1.0,29.2,2291.89,4,3.3,0,2024-04,Friday,High Satisfaction
+ORD-11122,2026-05-09,Ahmedabad,Home & Kitchen,Web,69,5.0,20.1,2414.26,5,3.8,0,2026-05,Saturday,High Satisfaction
+ORD-11264,2026-06-23,Pune,Sports,Web,49,1.0,23.2,1345.79,2,4.3,0,2026-06,Tuesday,High Satisfaction
+ORD-10021,2025-03-28,Pune,Sports,Web,39,5.0,24.1,2945.92,4,3.7,1,2025-03,Friday,High Satisfaction
+ORD-10705,2026-11-24,Surat,Electronics,App,22,7.0,13.6,9567.56,3,4.6,0,2026-11,Tuesday,High Satisfaction
+ORD-10517,2026-03-01,Delhi,Sports,Web,56,6.0,9.6,3319.46,4,4.9,0,2026-03,Sunday,High Satisfaction
+ORD-11173,2026-10-12,Mumbai,Apparel,App,39,7.0,22.1,2612.43,7,4.9,0,2026-10,Monday,High Satisfaction
+ORD-10354,2024-01-19,Delhi,Electronics,App,46,6.0,14.0,9400.92,5,3.8,0,2024-01,Friday,High Satisfaction
+ORD-10297,2026-05-20,Ahmedabad,Beauty,Web,25,2.0,16.6,835.49,9,3.4,0,2026-05,Wednesday,High Satisfaction
+ORD-11076,2025-07-24,Ahmedabad,Home & Kitchen,App,45,7.0,29.3,3741.47,4,3.9,0,2025-07,Thursday,High Satisfaction
+ORD-10839,2026-11-26,Delhi,Home & Kitchen,App,51,6.0,34.2,4665.15,4,3.0,No,2026-11,Thursday,High Satisfaction
+ORD-11222,2026-06-20,Ahmedabad,Sports,Web,41,6.0,25.3,2475.74,3,4.4,0,2026-06,Saturday,High Satisfaction
+ORD-10924,2025-04-01,Pune,Electronics,App,48,3.0,3.8,5515.72,4,3.2,0,2025-04,Tuesday,High Satisfaction
+ORD-11227,2024-10-08,Pune,Electronics,App,24,1.0,0.3,4269.16,5,4.0,0,2024-10,Tuesday,High Satisfaction
+ORD-11091,,Delhi,Beauty,Web,28,5.0,16.6,1243.71,3,4.25,0,,,High Satisfaction
+ORD-11247,,Ahmedabad,Apparel,Web,60,5.0,29.3,2033.07,4,4.8,0,,,High Satisfaction
+ORD-11151,2026-12-11,Pune,Apparel,App,50,4.0,19.9,1759.6,4,3.5,0,2026-12,Friday,High Satisfaction
+ORD-11163,2024-03-17,Hyderabad,Electronics,App,28,6.0,0.8,9925.85,4,5.0,0,2024-03,Sunday,High Satisfaction
+ORD-10417,2025-10-01,Jaipur,Electronics,App,19,4.0,7.1,5540.61,6,4.2,0,2025-10,Wednesday,High Satisfaction
+ORD-10966,2025-01-14,Pune,Home & Kitchen,Web,45,3.0,16.6,2257.96,3,4.2,0,2025-01,Tuesday,High Satisfaction
+ORD-11242,2025-10-03,Hyderabad,Electronics,App,50,1.0,19.5,4343.31,8,3.8,0,2025-10,Friday,High Satisfaction
+ORD-10157,2024-11-08,Surat,Apparel,App,31,5.0,29.3,750000.0,4,4.3,0,2024-11,Friday,High Satisfaction
+ORD-11118,2026-04-13,Bengaluru,Home & Kitchen,App,45,6.0,11.9,4385.18,5,4.6,0,2026-04,Monday,High Satisfaction
+ORD-11279,2024-03-09,Bengaluru,Sports,Web,35,3.0,12.3,2058.69,4,5.0,0,2024-03,Saturday,High Satisfaction
+ORD-11063,2026-09-15,Hyderabad,Apparel,Web,42,4.0,20.5,2166.57,1,4.1,0,2026-09,Tuesday,High Satisfaction
+ORD-11154,2025-07-10,Jaipur,Beauty,Web,47,6.0,16.2,1262.42,3,3.8,0,2025-07,Thursday,High Satisfaction
+ORD-10189,2025-10-10,Mumbai,Electronics,Web,19,5.0,9.7,6979.15,5,2.7,0,2025-10,Friday,Low Satisfaction
+ORD-10589,,Ahmedabad,Home & Kitchen,App,27,1.0,19.6,1687.66,5,4.4,0,,,High Satisfaction
+ORD-11426,2025-12-27,Jaipur,Beauty,Web,53,5.0,0.8,1524.14,6,4.25,No,2025-12,Saturday,High Satisfaction
+ORD-10760,2024-07-26,Jaipur,Home & Kitchen,App,42,1.0,7.9,2515.8,4,4.0,0,2024-07,Friday,High Satisfaction
+ORD-11062,2024-03-22,Mumbai,Beauty,App,26,2.0,33.3,789.59,6,4.25,0,2024-03,Friday,High Satisfaction
+ORD-10242,2024-03-24,Pune,Apparel,Web,52,7.0,19.2,2431.45,5,3.6,,2024-03,Sunday,High Satisfaction
+ORD-10884,2024-12-20,Pune,Apparel,App,42,1.0,5.0,1327.4,4,4.5,0,2024-12,Friday,High Satisfaction
+ORD-11377,2024-02-04,Ahmedabad,Apparel,Web,24,3.0,25.0,1445.76,4,4.3,0,2024-02,Sunday,High Satisfaction
+ORD-10620,2026-11-11,Mumbai,Beauty,App,27,4.0,16.6,1068.86,1,5.0,1,2026-11,Wednesday,High Satisfaction
+ORD-10650,2024-03-02,Ahmedabad,Electronics,App,65,7.0,30.2,7568.6,3,5.0,No,2024-03,Saturday,High Satisfaction
+ORD-10503,2025-08-24,Bengaluru,Home & Kitchen,App,58,1.0,9.8,999999.0,3,4.8,0,2025-08,Sunday,High Satisfaction
+ORD-10922,2024-03-26,Surat,Beauty,App,50,4.0,20.0,1140.97,1,4.25,No,2024-03,Tuesday,High Satisfaction
+ORD-10159,2025-06-14,Pune,Electronics,App,48,1.0,13.0,3808.3,4,3.3,0,2025-06,Saturday,High Satisfaction
+ORD-11418,2025-03-25,Bengaluru,Beauty,Web,41,1.0,31.4,586.07,4,4.4,,2025-03,Tuesday,High Satisfaction
+ORD-10882,2026-05-07,Mumbai,Apparel,App,25,4.0,4.5,499999.0,1,4.3,0,2026-05,Thursday,High Satisfaction
+ORD-10537,2024-04-01,Pune,Home & Kitchen,App,36,1.0,19.2,1514.48,3,4.5,0,2024-04,Monday,High Satisfaction
+ORD-10240,2024-03-01,Bengaluru,Beauty,App,26,6.0,12.8,1996.06,6,4.7,0,2024-03,Friday,High Satisfaction
+ORD-10013,,Bengaluru,Apparel,Web,66,1.0,22.6,1042.15,2,5.0,0,,,High Satisfaction
+ORD-10475,2024-08-08,Mumbai,Home & Kitchen,Web,58,5.0,15.3,3554.88,6,3.55,0,2024-08,Thursday,High Satisfaction
+ORD-11504,2026-09-16,Surat,Electronics,App,44,4.0,13.9,6859.64,3,5.0,0,2026-09,Wednesday,High Satisfaction
+ORD-11477,2025-11-19,Bengaluru,Beauty,Web,19,7.0,18.8,1498.26,6,4.4,0,2025-11,Wednesday,High Satisfaction
+ORD-10928,2025-09-09,Pune,Sports,Web,34,2.0,33.0,1349.76,3,3.6,0,2025-09,Tuesday,High Satisfaction
+ORD-11338,2026-11-23,Bengaluru,Home & Kitchen,Web,18,4.0,14.2,2609.69,3,4.8,1,2026-11,Monday,High Satisfaction
+ORD-11385,2026-03-10,Delhi,Apparel,App,32,6.0,16.1,2892.08,1,4.4,0,2026-03,Tuesday,High Satisfaction
+ORD-11344,2025-08-07,Bengaluru,Electronics,App,30,7.0,16.9,5827.47,3,3.9,,2025-08,Thursday,High Satisfaction
+ORD-10795,2024-04-06,Bengaluru,Beauty,App,41,6.0,20.9,1921.63,5,4.2,0,2024-04,Saturday,High Satisfaction
+ORD-10355,2026-03-11,Jaipur,Beauty,App,24,1.0,28.7,606.72,5,3.6,0,2026-03,Wednesday,High Satisfaction
+ORD-11058,2025-12-02,Delhi,Home & Kitchen,App,29,4.0,28.3,2549.88,2,4.7,0,2025-12,Tuesday,High Satisfaction
+ORD-10334,2026-12-06,New Delhi,Electronics,Web,63,2.0,28.8,5037.87,4,4.2,No,2026-12,Sunday,High Satisfaction
+ORD-10688,2024-09-24,Delhi,Electronics,Web,60,6.0,19.7,5827.47,3,3.7,0,2024-09,Tuesday,High Satisfaction
+ORD-11400,,Surat,Electronics,App,39,4.0,6.1,8523.87,2,4.2,0,,,High Satisfaction
+ORD-10184,2025-01-06,Delhi,Beauty,App,58,1.0,10.7,881.23,2,4.9,0,2025-01,Monday,High Satisfaction
+ORD-11447,2026-09-16,Bengaluru,Sports,App,62,5.0,19.3,3921.34,4,4.2,0,2026-09,Wednesday,High Satisfaction
+ORD-11485,2024-06-03,Delhi,Home & Kitchen,App,52,7.0,22.4,4147.31,3,4.5,0,2024-06,Monday,High Satisfaction
+ORD-11349,2026-02-12,Pune,Electronics,Web,39,1.0,16.25,2381.35,3,4.9,0,2026-02,Thursday,High Satisfaction
+ORD-11001,2024-03-01,Bengaluru,Home & Kitchen,App,55,1.0,31.0,1434.95,4,3.8,0,2024-03,Friday,High Satisfaction
+ORD-10187,2024-09-14,Ahmedabad,Electronics,Web,29,4.0,8.2,5741.19,4,4.2,0,2024-09,Saturday,High Satisfaction
+ORD-10941,2026-06-14,Delhi,Electronics,App,43,4.0,22.5,5992.66,3,4.1,0,2026-06,Sunday,High Satisfaction
+ORD-10284,2025-04-18,Mumbai,Home & Kitchen,App,32,3.0,3.8,999999.0,5,4.2,No,2025-04,Friday,High Satisfaction
+ORD-10899,2026-02-22,Bengaluru,Electronics,Web,65,7.0,21.3,10416.37,4,4.6,0,2026-02,Sunday,High Satisfaction
+ORD-10165,2024-12-23,Surat,Beauty,App,31,1.0,28.1,705.99,4,3.5,0,2024-12,Monday,High Satisfaction
+ORD-10347,2026-05-06,Ahmedabad,Sports,App,24,2.0,27.1,1876.18,4,3.9,0,2026-05,Wednesday,High Satisfaction
+ORD-10298,2024-11-28,Ahmedabad,Electronics,App,39,1.0,15.1,2924.26,6,3.7,0,2024-11,Thursday,High Satisfaction
+ORD-10535,2025-07-13,Jaipur,Beauty,App,59,2.0,13.6,1133.31,4,3.9,0,2025-07,Sunday,High Satisfaction
+ORD-10229,2024-02-18,Bengaluru,Home & Kitchen,App,27,4.0,5.0,4240.73,4,4.8,0,2024-02,Sunday,High Satisfaction
+ORD-10041,2025-07-23,Surat,Apparel,Web,31,2.0,9.4,1198.16,4,3.85,0,2025-07,Wednesday,High Satisfaction
+ORD-10868,2026-08-09,Ahmedabad,Electronics,Web,65,3.0,8.7,5881.08,4,3.9,0,2026-08,Sunday,High Satisfaction
+ORD-10748,2025-01-23,Ahmedabad,Beauty,Web,21,4.0,8.9,1452.64,5,4.1,0,2025-01,Thursday,High Satisfaction
+ORD-10446,2024-11-23,Jaipur,Apparel,Web,42,3.0,25.1,1102.79,4,5.0,0,2024-11,Saturday,High Satisfaction
+ORD-11471,2026-01-26,Jaipur,Sports,Web,65,2.0,19.35,1547.73,6,3.8,0,2026-01,Monday,High Satisfaction
+ORD-10349,2026-04-12,Bengaluru,Electronics,Web,31,5.0,7.9,6481.33,3,4.2,0,2026-04,Sunday,High Satisfaction
+ORD-10045,2026-05-05,Surat,Home & Kitchen,App,65,4.0,9.1,4281.33,3,5.0,0,2026-05,Tuesday,High Satisfaction
+ORD-10108,,Surat,Electronics,App,20,5.0,14.5,8290.74,3,4.7,0,,,High Satisfaction
+ORD-10029,2026-01-07,Jaipur,Electronics,App,35,2.0,9.7,4435.84,5,4.4,0,2026-01,Wednesday,High Satisfaction
+ORD-10621,2025-02-04,Surat,Beauty,Web,47,2.0,18.8,546.53,1,4.5,0,2025-02,Tuesday,High Satisfaction
+ORD-11443,2026-09-01,Delhi,Home & Kitchen,Web,45,2.0,19.5,1486.17,3,5.0,0,2026-09,Tuesday,High Satisfaction
+ORD-10634,2026-07-03,Delhi,Electronics,Web,35,2.0,30.4,4635.88,4,3.4,0,2026-07,Friday,High Satisfaction
+ORD-10104,2025-03-15,Jaipur,Electronics,Web,60,3.0,19.8,5440.05,5,4.5,0,2025-03,Saturday,High Satisfaction
+ORD-10060,2024-10-02,Hyderabad,Apparel,Web,35,2.0,16.4,1124.15,3,4.3,0,2024-10,Wednesday,High Satisfaction
+ORD-10658,2025-09-05,Bengaluru,Apparel,App,46,2.0,32.4,1897.01,3,4.3,No,2025-09,Friday,High Satisfaction
+ORD-11107,2025-01-16,Bengaluru,Electronics,Web,56,2.0,3.4,5992.7,2,4.2,0,2025-01,Thursday,High Satisfaction
+ORD-10490,2025-01-17,Hyderabad,Electronics,App,61,1.0,21.2,3321.91,6,3.6,0,2025-01,Friday,High Satisfaction
+ORD-10315,2026-02-09,Bengaluru,Electronics,App,41,4.0,28.0,5616.41,3,3.6,0,2026-02,Monday,High Satisfaction
+ORD-11474,2025-05-26,Hyderabad,Electronics,App,43,4.0,34.9,2206.34,6,3.9,0,2025-05,Monday,High Satisfaction
+ORD-10381,,Bengaluru,Home & Kitchen,Web,45,1.0,16.6,1782.18,7,4.2,0,,,High Satisfaction
+ORD-10422,,Ahmedabad,Sports,App,30,1.0,24.9,1324.18,4,4.65,1,,,High Satisfaction
+ORD-10663,2025-12-21,Hyderabad,Sports,Web,68,1.0,19.35,1452.87,4,3.6,0,2025-12,Sunday,High Satisfaction
+ORD-11024,2026-07-06,Delhi,Electronics,Web,44,5.0,28.5,7057.01,6,3.8,0,2026-07,Monday,High Satisfaction
+ORD-10779,2026-05-22,Mumbai,Electronics,Web,57,5.0,32.6,6579.96,5,3.4,0,2026-05,Friday,High Satisfaction
+ORD-10626,2026-06-27,Ahmedabad,Home & Kitchen,App,39,2.0,27.4,1628.24,4,3.4,0,2026-06,Saturday,High Satisfaction
+ORD-11481,2026-01-12,Bengaluru,Beauty,App,64,1.0,8.8,853.22,2,4.2,1,2026-01,Monday,High Satisfaction
+ORD-11512,,Bengaluru,Home & Kitchen,App,45,5.0,2.3,5709.83,6,3.3,0,,,High Satisfaction
+ORD-11112,2024-12-26,Delhi,Apparel,App,62,2.0,25.3,1392.72,3,4.4,0,2024-12,Thursday,High Satisfaction
+ORD-11507,,Mumbai,Apparel,Web,47,7.0,25.8,2245.53,4,4.5,0,,,High Satisfaction
+ORD-11484,2024-04-15,Hyderabad,Apparel,Web,45,4.0,8.6,2206.48,2,5.0,0,2024-04,Monday,High Satisfaction
+ORD-11101,2026-03-08,Delhi,Electronics,App,18,1.0,1.5,4731.67,3,4.0,0,2026-03,Sunday,High Satisfaction
+ORD-10268,2025-07-08,Pune,Electronics,App,52,3.0,16.25,6665.03,3,4.2,0,2025-07,Tuesday,High Satisfaction
+ORD-10929,2024-11-16,Pune,Home & Kitchen,Web,19,4.0,23.1,4489.49,5,3.3,0,2024-11,Saturday,High Satisfaction
+ORD-11147,2026-07-25,Ahmedabad,Sports,App,37,6.0,21.9,3349.73,5,4.2,0,2026-07,Saturday,High Satisfaction
+ORD-11321,2026-01-13,Jaipur,Apparel,App,23,7.0,16.1,3644.24,1,4.8,0,2026-01,Tuesday,High Satisfaction
+ORD-10011,2025-07-05,"Surat, Gj",Home & Kitchen,App,59,2.0,2.7,499999.0,3,4.0,0,2025-07,Saturday,High Satisfaction
+ORD-10843,2026-05-22,Bengaluru,Home & Kitchen,App,22,2.0,9.2,2132.6,3,4.6,0,2026-05,Friday,High Satisfaction
+ORD-11452,,Mumbai,Home & Kitchen,Web,21,5.0,5.9,3461.82,4,4.0,0,,,High Satisfaction
+ORD-11281,,Hyderabad,Electronics,App,27,1.0,14.8,5827.47,2,4.6,,,,High Satisfaction
+ORD-10352,2026-12-11,Jaipur,Sports,Web,46,4.0,13.7,2863.77,4,3.8,0,2026-12,Friday,High Satisfaction
+ORD-10773,2024-07-23,Surat,Beauty,Web,24,3.0,3.6,872.71,4,5.0,0,2024-07,Tuesday,High Satisfaction
+ORD-10690,2025-06-18,Jaipur,Sports,App,27,3.0,32.2,1499.01,3,4.1,0,2025-06,Wednesday,High Satisfaction
+ORD-10790,2026-07-17,Surat,Electronics,Web,32,6.0,16.25,8947.47,4,4.2,0,2026-07,Friday,High Satisfaction
+ORD-10531,2026-10-01,Jaipur,Home & Kitchen,App,41,2.0,7.0,2576.26,5,3.7,0,2026-10,Thursday,High Satisfaction
+ORD-10867,2024-02-15,Mumbai,Electronics,App,43,1.0,3.9,4821.46,3,3.7,0,2024-02,Thursday,High Satisfaction
+ORD-10169,2025-09-09,Ahmedabad,Home & Kitchen,Web,29,4.0,2.6,4442.66,3,4.2,0,2025-09,Tuesday,High Satisfaction
+ORD-11301,2025-03-21,Bengaluru,Apparel,App,47,4.0,13.7,1806.42,3,4.5,0,2025-03,Friday,High Satisfaction
+ORD-11184,2024-07-20,Bengaluru,Home & Kitchen,App,45,6.0,4.1,4343.43,3,4.5,0,2024-07,Saturday,High Satisfaction
+ORD-10073,2025-04-24,Jaipur,Home & Kitchen,App,24,6.0,11.8,6217.26,1,4.7,0,2025-04,Thursday,High Satisfaction
+ORD-11086,2026-01-15,Jaipur,Home & Kitchen,Web,23,3.0,27.6,3062.76,6,4.2,0,2026-01,Thursday,High Satisfaction
+ORD-10761,2026-04-16,Pune,Electronics,Web,43,5.0,30.8,6155.88,3,4.0,0,2026-04,Thursday,High Satisfaction
+ORD-11516,2024-04-17,Pune,Home & Kitchen,App,54,6.0,18.6,3214.98,3,4.0,0,2024-04,Wednesday,High Satisfaction
+ORD-10740,2026-09-03,Bengaluru,Electronics,App,46,2.0,16.25,999999.0,4,4.5,0,2026-09,Thursday,High Satisfaction
+ORD-10750,2026-12-25,Pune,Apparel,App,24,4.0,16.0,1897.01,5,4.1,0,2026-12,Friday,High Satisfaction
+ORD-10741,2026-08-05,Ahmedabad,Sports,Web,27,6.0,33.5,2593.2,2,5.0,0,2026-08,Wednesday,High Satisfaction
+ORD-10830,2025-02-10,Surat,Apparel,Web,23,4.0,17.15,2010.43,5,4.7,1,2025-02,Monday,High Satisfaction
+ORD-10047,2025-06-26,Jaipur,Apparel,Web,64,4.0,23.4,1002.38,3,4.5,0,2025-06,Thursday,High Satisfaction
+ORD-10762,2025-07-25,Pune,Sports,App,46,3.0,13.9,2075.26,4,3.6,1,2025-07,Friday,High Satisfaction
+ORD-10591,2024-01-02,Delhi,Apparel,Web,59,7.0,29.3,2633.08,5,4.2,,2024-01,Tuesday,High Satisfaction
+ORD-10807,2025-10-26,Hyderabad,Apparel,Web,18,6.0,5.4,999999.0,3,5.0,0,2025-10,Sunday,High Satisfaction
+ORD-11083,2024-04-28,Ahmedabad,Electronics,App,43,1.0,17.4,3377.98,2,4.7,No,2024-04,Sunday,High Satisfaction
+ORD-11044,2024-02-02,Hyderabad,Apparel,App,53,2.0,24.6,1425.66,2,3.6,0,2024-02,Friday,High Satisfaction
+ORD-11448,2024-12-15,Mumbai,Apparel,Web,61,4.0,2.6,2780.66,3,4.45,0,2024-12,Sunday,High Satisfaction
+ORD-10652,2025-05-27,Ahmedabad,Apparel,Web,29,5.0,17.15,1897.01,4,4.2,0,2025-05,Tuesday,High Satisfaction
+ORD-10192,2025-04-18,Ahmedabad,Sports,App,27,1.0,25.1,1489.46,4,4.9,0,2025-04,Friday,High Satisfaction
+ORD-11239,2026-11-17,Pune,Apparel,App,21,7.0,12.3,2578.67,5,3.4,0,2026-11,Tuesday,High Satisfaction
+ORD-10244,,Ahmedabad,Beauty,App,64,4.0,21.5,1096.75,4,4.9,0,,,High Satisfaction
+ORD-11387,2024-11-14,Bengaluru,Beauty,App,47,2.0,3.6,1067.42,3,5.0,0,2024-11,Thursday,High Satisfaction
+ORD-10059,2025-05-17,Delhi,Electronics,Web,43,3.0,27.5,4627.03,2,4.5,0,2025-05,Saturday,High Satisfaction
+ORD-11245,2025-09-26,Ahmedabad,Electronics,App,29,4.0,8.0,8350.9,5,4.7,0,2025-09,Friday,High Satisfaction
+ORD-10176,2025-10-14,Jaipur,Home & Kitchen,App,47,4.0,1.8,2150.62,4,3.9,0,2025-10,Tuesday,High Satisfaction
+ORD-10449,,Jaipur,Apparel,App,38,1.0,9.8,1666.75,5,3.2,No,,,High Satisfaction
+ORD-10055,,Jaipur,Electronics,Web,64,7.0,12.6,9734.42,3,4.3,0,,,High Satisfaction
+ORD-11278,2025-01-09,Delhi,Electronics,Web,43,6.0,2.8,499999.0,3,3.9,0,2025-01,Thursday,High Satisfaction
+ORD-10919,2025-03-08,Pune,Home & Kitchen,App,62,6.0,1.3,6211.25,1,4.7,0,2025-03,Saturday,High Satisfaction
+ORD-11409,2026-06-25,Mumbai,Sports,App,30,5.0,34.8,1531.48,2,4.9,0,2026-06,Thursday,High Satisfaction
+ORD-11221,2025-07-05,Surat,Home & Kitchen,Web,21,2.0,28.0,1888.12,4,4.2,0,2025-07,Saturday,High Satisfaction
+ORD-11092,2024-07-22,Pune,Electronics,Web,62,7.0,17.0,10607.36,4,4.2,0,2024-07,Monday,High Satisfaction
+ORD-11192,2025-04-08,Jaipur,Electronics,Web,64,5.0,0.7,6682.42,4,3.7,0,2025-04,Tuesday,High Satisfaction
+ORD-11209,2025-12-02,Mumbai,Apparel,App,41,6.0,30.2,2005.04,4,4.0,0,2025-12,Tuesday,High Satisfaction
+ORD-11059,2024-06-21,Pune,Home & Kitchen,Web,32,1.0,23.9,1344.91,4,3.9,0,2024-06,Friday,High Satisfaction
+ORD-10641,2024-08-21,Mumbai,Beauty,App,21,3.0,15.5,884.59,5,3.8,0,2024-08,Wednesday,High Satisfaction
